@@ -2,9 +2,9 @@
 
 [首页](README.md) · [按素材](inputs.md) · [项目文档](read.md) · [X 作品](browse.md) · [作者回复](replies.md) · [抖音](douyin.md) · [B 站](bilibili.md) · [发现更多](discover.md) · [来源](sources.md)
 
-[解说与剪辑 38](browse.md#解说与剪辑) · [品牌与界面 40](browse.md#品牌与界面) · [机械交通 37](browse.md#机械交通) · [城市建筑 59](browse.md#城市建筑) · [音画与动效 46](browse.md#音画与动效) · [自然与摄影 47](browse.md#自然与摄影) · [角色与故事 44](browse.md#角色与故事) · [三维实验 46](browse.md#三维实验)
+[解说与剪辑 38](browse.md#解说与剪辑) · [品牌与界面 40](browse.md#品牌与界面) · [机械交通 37](browse.md#机械交通) · [城市建筑 59](browse.md#城市建筑) · [音画与动效 46](browse.md#音画与动效) · [自然与摄影 46](browse.md#自然与摄影) · [角色与故事 44](browse.md#角色与故事) · [三维实验 46](browse.md#三维实验)
 
-**357 条原帖，294 个发布账号**。点作品名看展示，点第三列看材料。原帖可见的文字可能只是一部分。输入未核实的作品也可能需要原片、图片或现成项目。
+**356 条原帖，293 个发布账号**。点作品名看展示，点第三列看材料。原帖可见的文字可能只是一部分。输入未核实的作品也可能需要原片、图片或现成项目。
 
 | 题材 | 指令或节选 | 模板与版本 | 任务或过程 | 待核 | 合计 | 更多线索 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,10 +13,10 @@
 | [机械交通](browse.md#机械交通) | 19 | 0 | 18 | 0 | **37** | [114](more-places.md#机械交通) |
 | [城市建筑](browse.md#城市建筑) | 31 | 6 | 22 | 0 | **59** | [168](more-places.md#城市建筑) |
 | [音画与动效](browse.md#音画与动效) | 26 | 2 | 16 | 2 | **46** | [295](more-motion.md#音画与动效) |
-| [自然与摄影](browse.md#自然与摄影) | 17 | 6 | 23 | 1 | **47** | [121](more-motion.md#自然与摄影) |
+| [自然与摄影](browse.md#自然与摄影) | 16 | 6 | 23 | 1 | **46** | [121](more-motion.md#自然与摄影) |
 | [角色与故事](browse.md#角色与故事) | 22 | 4 | 18 | 0 | **44** | [174](more-stories.md#角色与故事) |
 | [三维实验](browse.md#三维实验) | 14 | 3 | 29 | 0 | **46** | [301](more-stories.md#三维实验) |
-| **合计** | 168 | 24 | 162 | 3 | **357** | **1,665** |
+| **合计** | 167 | 24 | 162 | 3 | **356** | **1,665** |
 
 ## 解说与剪辑
 
@@ -25,21 +25,21 @@
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
 | [网球与火焰特效](https://x.com/senyorfont/status/2133185719900278946) | senyorfont | [作者回复](https://x.com/senyorfont/status/2133195137182298562) | 口述指令 | 网球视频 |
-| [采访里的压力信号](https://x.com/HoodieFade_/status/2132107860725145939) · [读原词](post.md#p-2132107860725145939) | HoodieFade_ | [作者回复](https://x.com/HoodieFade_/status/2132107932074393919) | 视频与文字 | 采访录像 |
+| [采访里的压力信号](https://x.com/HoodieFade_/status/2132107860725145939) · [看指令](post.md#p-2132107860725145939) | HoodieFade_ | [作者回复](https://x.com/HoodieFade_/status/2132107932074393919) | 视频与文字 | 采访录像 |
 | [舞蹈中心位追踪](https://x.com/khajochi/status/2131992222027702494) | khajochi | [作者回复](https://x.com/khajochi/status/2131993077304938792) | 视频与文字 | 舞蹈录像 |
 | [舞蹈队形跟练](https://x.com/khajochi/status/2131963981061669166) | khajochi | [作者回复](https://x.com/khajochi/status/2131963983854981390) | 视频与文字 | 舞蹈录像 |
 | [家电原理拆解](https://x.com/amirhossein693/status/2131840301811548196) | amirhossein693 | [作者回复](https://x.com/amirhossein693/status/2131840304785621204) | 链接与文字 | 产品页面 |
-| [面部信号与慢放](https://x.com/HoodieFade_/status/2131672469563965539) · [读原词](post.md#p-2131672469563965539) | HoodieFade_ | [作者回复](https://x.com/HoodieFade_/status/2131672562304156136) | 视频与文字 | 采访录像 |
+| [面部信号与慢放](https://x.com/HoodieFade_/status/2131672469563965539) · [看指令](post.md#p-2131672469563965539) | HoodieFade_ | [作者回复](https://x.com/HoodieFade_/status/2131672562304156136) | 视频与文字 | 采访录像 |
 | [国足比赛的箭头与解说](https://x.com/TqMiracle18260/status/2131562369449161098) | TqMiracle18260 | [作者回复](https://x.com/TqMiracle18260/status/2131562434871820662) | 视频与文字 | 比赛录像 |
 | [演奏画面的指板标注](https://x.com/gakonst/status/2131513729556815971) | gakonst | [作者回复](https://x.com/gakonst/status/2131516434417398239) | 文字可见 | 演奏素材 |
 | [用程序解释一段音乐](https://x.com/IronSteveZhou/status/2131879416968212689) | IronSteveZhou | [正文](https://x.com/IronSteveZhou/status/2131879416968212689) | 文字可见 | Python |
-| [综艺表情标注](https://x.com/leaf_sanren/status/2131743769091535250) · [读原词](post.md#p-2131743769091535250) | leaf_sanren | [正文](https://x.com/leaf_sanren/status/2131743769091535250) | 作者标明原指令 | 52 秒原片 |
-| [乐谱画面同步](https://x.com/nu__cappella/status/2131679480427184314) · [读原词](post.md#p-2131679480427184314) | nu__cappella | [正文](https://x.com/nu__cappella/status/2131679480427184314) | 视频与文字 | 演奏视频 |
-| [解说片如何拆成多人任务](https://x.com/ohouhou717/status/2131616535735111974) · [读原词](post.md#p-2131616535735111974) | ohouhou717 | [正文](https://x.com/ohouhou717/status/2131616535735111974) | 局部指令 | 参考片、Grok、分工要求 |
+| [综艺表情标注](https://x.com/leaf_sanren/status/2131743769091535250) · [看指令](post.md#p-2131743769091535250) | leaf_sanren | [正文](https://x.com/leaf_sanren/status/2131743769091535250) | 作者标明原指令 | 52 秒原片 |
+| [乐谱画面同步](https://x.com/nu__cappella/status/2131679480427184314) · [看指令](post.md#p-2131679480427184314) | nu__cappella | [正文](https://x.com/nu__cappella/status/2131679480427184314) | 视频与文字 | 演奏视频 |
+| [解说片如何拆成多人任务](https://x.com/ohouhou717/status/2131616535735111974) · [看指令](post.md#p-2131616535735111974) | ohouhou717 | [正文](https://x.com/ohouhou717/status/2131616535735111974) | 局部指令 | 参考片、Grok、分工要求 |
 | [采访画面仪表特效](https://x.com/dotey/status/2131604945707397377) | dotey | [正文](https://x.com/dotey/status/2131604945707397377) | 文字可见 | 采访片段 |
-| [注意力机制图解](https://x.com/omarsar0/status/2131836634903801925) · [读原词](post.md#p-2131836634903801925) | omarsar0 | [正文](https://x.com/omarsar0/status/2131836634903801925) | 文字可见 | 未核实 |
-| [技术奇点主题剪辑](https://x.com/1337isnot1337/status/2131622011835154889) · [读原词](post.md#p-2131622011835154889) | 1337isnot1337 | [正文](https://x.com/1337isnot1337/status/2131622011835154889) | 短指令 | 未核实 |
-| [两个航天题材的 30 秒短片](https://x.com/objboya/status/2131615851174412378) · [读原词](post.md#p-2131615851174412378) | objboya | [正文](https://x.com/objboya/status/2131615851174412378) | 作者标明原指令 | 未核实 |
+| [注意力机制图解](https://x.com/omarsar0/status/2131836634903801925) · [看指令](post.md#p-2131836634903801925) | omarsar0 | [正文](https://x.com/omarsar0/status/2131836634903801925) | 文字可见 | 未核实 |
+| [技术奇点主题剪辑](https://x.com/1337isnot1337/status/2131622011835154889) · [看指令](post.md#p-2131622011835154889) | 1337isnot1337 | [正文](https://x.com/1337isnot1337/status/2131622011835154889) | 短指令 | 未核实 |
+| [两个航天题材的 30 秒短片](https://x.com/objboya/status/2131615851174412378) · [看指令](post.md#p-2131615851174412378) | objboya | [正文](https://x.com/objboya/status/2131615851174412378) | 作者标明原指令 | 未核实 |
 
 **任务或过程 · 22**
 
@@ -76,29 +76,29 @@
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
-| [界面工具链对比](https://x.com/vikktorrrre/status/2135358567465013699) · [读原词](post.md#p-2135358567465013699) | vikktorrrre | [作者回复](https://x.com/vikktorrrre/status/2135358799720411338) | 工具与文字 | MCP 和设计技能 |
-| [虚构产品发布会](https://x.com/just_nikhil01/status/2132100460861628887) · [读原词](post.md#p-2132100460861628887) | just_nikhil01 | [作者回复](https://x.com/just_nikhil01/status/2132185382108442897) | 视频与文字 | 参考片 |
-| [桌面系统作品集](https://x.com/tcballard/status/2131674156655951949) · [读原词](post.md#p-2131674156655951949) | tcballard | [作者回复](https://x.com/tcballard/status/2131721642850279834) | 文字可见 | 矢量图形 |
+| [界面工具链对比](https://x.com/vikktorrrre/status/2135358567465013699) · [看指令](post.md#p-2135358567465013699) | vikktorrrre | [作者回复](https://x.com/vikktorrrre/status/2135358799720411338) | 工具与文字 | MCP 和设计技能 |
+| [虚构产品发布会](https://x.com/just_nikhil01/status/2132100460861628887) · [看指令](post.md#p-2132100460861628887) | just_nikhil01 | [作者回复](https://x.com/just_nikhil01/status/2132185382108442897) | 视频与文字 | 参考片 |
+| [Omarchy 宣传片 · 指定代码](https://x.com/tcballard/status/2131674156655951949) · [看指令](post.md#p-2131674156655951949) | tcballard | [作者回复](https://x.com/tcballard/status/2131721642850279834) | 文字可见 | 矢量图形 |
 | [界面制作速度对照](https://x.com/0xaditin/status/2131508917721251855) | 0xaditin | [作者回复](https://x.com/0xaditin/status/2131510036719624389) | 工具与文字 | 设计工具和技能 |
 | [液态玻璃欢迎页](https://x.com/jaimintf/status/2131503341771645090) | jaimintf | [作者回复](https://x.com/jaimintf/status/2131504810549711274) | 工具与文字 | 界面设计工具 |
-| [桌面系统开场片](https://x.com/tcballard/status/2131486801106002023) · [读原词](post.md#p-2131486801106002023) | tcballard | [作者回复](https://x.com/tcballard/status/2131486848061214883) | 工具与文字 | 矢量素材 |
+| [Omarchy 宣传片 · 开放工具](https://x.com/tcballard/status/2131486801106002023) · [看指令](post.md#p-2131486801106002023) | tcballard | [作者回复](https://x.com/tcballard/status/2131486848061214883) | 工具与文字 | 矢量素材 |
 | [网页三维世界](https://x.com/ytiskw/status/2132383645084299631) | ytiskw | [作者回复](https://x.com/ytiskw/status/2132385176642822269) | 文字可见 | 未核实 |
 | [航天主题宣传片](https://x.com/Bhavani_00007/status/2131791562455785732) | Bhavani_00007 | [作者回复](https://x.com/Bhavani_00007/status/2131794947154264065) | 文字可见 | 未核实 |
-| [浓缩咖啡近景](https://x.com/manxlab/status/2131690517624971515) · [读原词](camera.md#p-2131690517624971515) | manxlab | [作者回复](https://x.com/manxlab/status/2131903157236089145) | 文字可见 | 未核实 |
-| [六版网页视觉](https://x.com/hadi_hlk/status/2131528580433866837) · [读原词](post.md#p-2131528580433866837) | hadi_hlk | [作者回复](https://x.com/hadi_hlk/status/2131528753075662988) | 分步指令 | 未核实 |
+| [浓缩咖啡 · Astra 与 Gemini 4 Neon](https://x.com/manxlab/status/2131690517624971515) · [看指令](camera.md#p-2131690517624971515) | manxlab | [作者回复](https://x.com/manxlab/status/2131903157236089145) | 文字可见 | 未核实 |
+| [六版网页视觉](https://x.com/hadi_hlk/status/2131528580433866837) · [看指令](post.md#p-2131528580433866837) | hadi_hlk | [作者回复](https://x.com/hadi_hlk/status/2131528753075662988) | 分步指令 | 未核实 |
 | [模型的自我介绍](https://x.com/gabrielchua/status/2131468189033021740) | gabrielchua | [作者回复](https://x.com/gabrielchua/status/2131468192241565812) | 文字可见 | 未核实 |
 | [两款产品一起登场](https://x.com/covachong/status/2132089260417466743) | covachong | [正文](https://x.com/covachong/status/2132089260417466743) | 短指令 | 品牌资料 |
-| [理财产品界面](https://x.com/freddyfvng/status/2135519407141224744) · [读原词](post.md#p-2135519407141224744) | freddyfvng | [正文](https://x.com/freddyfvng/status/2135519407141224744) | 对照用词 | 未核实 |
+| [理财产品界面](https://x.com/freddyfvng/status/2135519407141224744) · [看指令](post.md#p-2135519407141224744) | freddyfvng | [正文](https://x.com/freddyfvng/status/2135519407141224744) | 对照用词 | 未核实 |
 | [计算器界面](https://x.com/nicbstme/status/2134041262596751472) | nicbstme | [正文](https://x.com/nicbstme/status/2134041262596751472) | 局部指令 | 未核实 |
 | [科技品牌动态图形](https://x.com/EHuanglu/status/2132165087683371222) | EHuanglu | [正文](https://x.com/EHuanglu/status/2132165087683371222) | 短指令 | 未核实 |
-| [数码产品广告](https://x.com/mr_mofun/status/2132144531709874258) · [读原词](post.md#p-2132144531709874258) | mr_mofun | [正文](https://x.com/mr_mofun/status/2132144531709874258) | 短指令 | 未核实 |
+| [数码产品广告](https://x.com/mr_mofun/status/2132144531709874258) · [看指令](post.md#p-2132144531709874258) | mr_mofun | [正文](https://x.com/mr_mofun/status/2132144531709874258) | 短指令 | 未核实 |
 | [围棋短广告](https://x.com/playgoYuki/status/2132080604263145796) | playgoYuki | [正文](https://x.com/playgoYuki/status/2132080604263145796) | 短指令 | 未核实 |
 | [手机发布会视觉](https://x.com/0xBenniee/status/2131980677218509107) | 0xBenniee | [正文](https://x.com/0xBenniee/status/2131980677218509107) | 短指令 | 未核实 |
-| [个人简介动效](https://x.com/baran__robin/status/2131832887301329112) · [读原词](post.md#p-2131832887301329112) | baran__robin | [正文](https://x.com/baran__robin/status/2131832887301329112) | 短指令 | 未核实 |
-| [一镜到底的自我介绍](https://x.com/swhan0329/status/2131630724000399759) · [读原词](camera.md#p-2131630724000399759) | swhan0329 | [正文](https://x.com/swhan0329/status/2131630724000399759) | 作者标明原指令 | 未核实 |
-| [用动态图形做自我介绍](https://x.com/Mayuu_France/status/2131584861492089278) · [读原词](post.md#p-2131584861492089278) | Mayuu_France | [正文](https://x.com/Mayuu_France/status/2131584861492089278) | 文字可见 | 未核实 |
-| [100KB 以内的单文件创作](https://x.com/gabrielchua/status/2131581548998840666) · [读原词](post.md#p-2131581548998840666) | gabrielchua | [正文](https://x.com/gabrielchua/status/2131581548998840666) | 文字可见 | 未核实 |
-| [冰咖啡广告](https://x.com/shenfanlaogou/status/2131550071242281022) · [读原词](post.md#p-2131550071242281022) | shenfanlaogou | [正文](https://x.com/shenfanlaogou/status/2131550071242281022) | 文字可见 | 未核实 |
+| [个人简介动效](https://x.com/baran__robin/status/2131832887301329112) · [看指令](post.md#p-2131832887301329112) | baran__robin | [正文](https://x.com/baran__robin/status/2131832887301329112) | 短指令 | 未核实 |
+| [一镜到底的自我介绍](https://x.com/swhan0329/status/2131630724000399759) · [看指令](camera.md#p-2131630724000399759) | swhan0329 | [正文](https://x.com/swhan0329/status/2131630724000399759) | 作者标明原指令 | 未核实 |
+| [用动态图形做自我介绍](https://x.com/Mayuu_France/status/2131584861492089278) · [看指令](post.md#p-2131584861492089278) | Mayuu_France | [正文](https://x.com/Mayuu_France/status/2131584861492089278) | 文字可见 | 未核实 |
+| [100KB 以内的单文件创作](https://x.com/gabrielchua/status/2131581548998840666) · [看指令](post.md#p-2131581548998840666) | gabrielchua | [正文](https://x.com/gabrielchua/status/2131581548998840666) | 文字可见 | 未核实 |
+| [冰咖啡广告](https://x.com/shenfanlaogou/status/2131550071242281022) · [看指令](post.md#p-2131550071242281022) | shenfanlaogou | [正文](https://x.com/shenfanlaogou/status/2131550071242281022) | 文字可见 | 未核实 |
 
 **模板与版本 · 3**
 
@@ -106,7 +106,7 @@
 | --- | --- | --- | --- | --- |
 | [把个人主页做成短片](https://x.com/LerSentAI/status/2135242913789477340) | LerSentAI | [作者回复](https://x.com/LerSentAI/status/2135283757787615535) | 可替换模板 | 公开主页地址 |
 | [品牌发布片与模板](https://x.com/baran__robin/status/2131546810984603878) | baran__robin | [作者回复](https://x.com/baran__robin/status/2131575518336008331) | 可替换模板 | 品牌名和网址 |
-| [十五秒作品集 · 三款模型](https://x.com/Zh_Crypto517/status/2131642574918328474) · [读原词](camera.md#p-2131642574918328474) | Zh_Crypto517 | [正文](https://x.com/Zh_Crypto517/status/2131642574918328474) | 版本对照 | 未核实 |
+| [十五秒作品集 · 三款模型](https://x.com/Zh_Crypto517/status/2131642574918328474) · [看指令](camera.md#p-2131642574918328474) | Zh_Crypto517 | [正文](https://x.com/Zh_Crypto517/status/2131642574918328474) | 版本对照 | 未核实 |
 
 **任务或过程 · 14**
 
@@ -135,25 +135,25 @@
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
-| [湾区飞行演示](https://x.com/diegocabezas01/status/2134635931940401166) · [读原词](camera.md#p-2134635931940401166) | diegocabezas01 | [作者回复](https://x.com/diegocabezas01/status/2134635935568429338) | 项目与文字 | 公开项目 |
-| [列车车厢的灯光和质感](https://x.com/semichenkko/status/2134801075806830611) · [读原词](camera.md#p-2134801075806830611) | semichenkko | [作者回复](https://x.com/semichenkko/status/2134801503160345040) | 文字可见 | 未核实 |
-| [赛车外观与引擎](https://x.com/rednaxelafx_alt/status/2132678193048154287) · [读原词](camera.md#p-2132678193048154287) | rednaxelafx_alt | [作者回复](https://x.com/rednaxelafx_alt/status/2132861905220047163) | 局部指令 | 未核实 |
-| [电脑机箱内部导览](https://x.com/Mmdrezafl/status/2132379695299571739) · [读原词](camera.md#p-2132379695299571739) | Mmdrezafl | [作者回复](https://x.com/Mmdrezafl/status/2132844777443926229) | 文字可见 | 未核实 |
+| [湾区飞行模拟器](https://x.com/diegocabezas01/status/2134635931940401166) · [看指令](camera.md#p-2134635931940401166) | diegocabezas01 | [作者回复](https://x.com/diegocabezas01/status/2134635935568429338) | 项目与文字 | 公开项目 |
+| [列车车厢的灯光和质感](https://x.com/semichenkko/status/2134801075806830611) · [看指令](camera.md#p-2134801075806830611) | semichenkko | [作者回复](https://x.com/semichenkko/status/2134801503160345040) | 文字可见 | 未核实 |
+| [赛车外观与引擎](https://x.com/rednaxelafx_alt/status/2132678193048154287) · [看指令](camera.md#p-2132678193048154287) | rednaxelafx_alt | [作者回复](https://x.com/rednaxelafx_alt/status/2132861905220047163) | 局部指令 | 未核实 |
+| [电脑机箱内部交互导览](https://x.com/Mmdrezafl/status/2132379695299571739) · [看指令](camera.md#p-2132379695299571739) | Mmdrezafl | [作者回复](https://x.com/Mmdrezafl/status/2132844777443926229) | 文字可见 | 未核实 |
 | [海上列车的镜头设计](https://x.com/alin_zone/status/2131582405899419696) | alin_zone | [作者回复](https://x.com/alin_zone/status/2131588082101297499) | 文字可见 | 未核实 |
-| [雪景蒸汽机车](https://x.com/charliejhills/status/2135755252200825019) · [读原词](camera.md#p-2135755252200825019) | charliejhills | [正文](https://x.com/charliejhills/status/2135755252200825019) | 对照用词 | Blender |
-| [陀飞轮机械](https://x.com/athensxbt/status/2134325367271829713) · [读原词](camera.md#p-2134325367271829713) | athensxbt | [正文](https://x.com/athensxbt/status/2134325367271829713) | 局部指令 | Three.js |
+| [雪景蒸汽机车](https://x.com/charliejhills/status/2135755252200825019) · [看指令](camera.md#p-2135755252200825019) | charliejhills | [正文](https://x.com/charliejhills/status/2135755252200825019) | 对照用词 | Blender |
+| [陀飞轮机械](https://x.com/athensxbt/status/2134325367271829713) · [看指令](camera.md#p-2134325367271829713) | athensxbt | [正文](https://x.com/athensxbt/status/2134325367271829713) | 局部指令 | Three.js |
 | [像素风 911 发动机](https://x.com/kuri_matsu1/status/2132109001873870912) | kuri_matsu1 | [正文](https://x.com/kuri_matsu1/status/2132109001873870912) | 视频与文字 | 参考视频 |
-| [冰路夜间拉力](https://x.com/0chob/status/2131729096291889653) · [读原词](camera.md#p-2131729096291889653) | 0chob | [正文](https://x.com/0chob/status/2131729096291889653) | 对照用词 | Three.js |
-| [宝马 M4 建模和棚拍广告](https://x.com/xueyu1125/status/2131707615122169903) · [读原词](camera.md#p-2131707615122169903) | xueyu1125 | [正文](https://x.com/xueyu1125/status/2131707615122169903) | 作者标明原指令 | GLB、Three.js |
-| [法拉利 458 环车镜头](https://x.com/GuntherWrite/status/2131526622432096632) · [读原词](camera.md#p-2131526622432096632) | GuntherWrite | [正文](https://x.com/GuntherWrite/status/2131526622432096632) | 文字可见 | 本地 Blender |
-| [雪中高架列车](https://x.com/athensxbt/status/2131474505310577138) · [读原词](camera.md#p-2131474505310577138) | athensxbt | [正文](https://x.com/athensxbt/status/2131474505310577138) | 局部指令 | Three.js |
-| [软糖汽车碰撞](https://x.com/0xRhinoX/status/2135465712537997500) · [读原词](camera.md#p-2135465712537997500) | 0xRhinoX | [正文](https://x.com/0xRhinoX/status/2135465712537997500) | 对照用词 | 未核实 |
+| [冰路夜间拉力](https://x.com/0chob/status/2131729096291889653) · [看指令](camera.md#p-2131729096291889653) | 0chob | [正文](https://x.com/0chob/status/2131729096291889653) | 对照用词 | Three.js |
+| [宝马 M4 建模和棚拍广告](https://x.com/xueyu1125/status/2131707615122169903) · [看指令](camera.md#p-2131707615122169903) | xueyu1125 | [正文](https://x.com/xueyu1125/status/2131707615122169903) | 作者标明原指令 | GLB、Three.js |
+| [法拉利 458 环车镜头](https://x.com/GuntherWrite/status/2131526622432096632) · [看指令](camera.md#p-2131526622432096632) | GuntherWrite | [正文](https://x.com/GuntherWrite/status/2131526622432096632) | 文字可见 | 本地 Blender |
+| [雪中高架列车](https://x.com/athensxbt/status/2131474505310577138) · [看指令](camera.md#p-2131474505310577138) | athensxbt | [正文](https://x.com/athensxbt/status/2131474505310577138) | 局部指令 | Three.js |
+| [软糖汽车碰撞](https://x.com/0xRhinoX/status/2135465712537997500) · [看指令](camera.md#p-2135465712537997500) | 0xRhinoX | [正文](https://x.com/0xRhinoX/status/2135465712537997500) | 对照用词 | 未核实 |
 | [法拉利发动机展示](https://x.com/NaTanail_ohdm/status/2131771968193990992) | NaTanail_ohdm | [正文](https://x.com/NaTanail_ohdm/status/2131771968193990992) | 短指令 | 未核实 |
-| [林中驾驶视角](https://x.com/VORTEX_Promos/status/2131755623943377378) · [读原词](camera.md#p-2131537806073684464) | VORTEX_Promos | [正文](https://x.com/VORTEX_Promos/status/2131755623943377378) | 作者标明原指令 | 未核实 |
+| [林中驾驶视角](https://x.com/VORTEX_Promos/status/2131755623943377378) · [看指令](camera.md#p-2131537806073684464) | VORTEX_Promos | [正文](https://x.com/VORTEX_Promos/status/2131755623943377378) | 作者标明原指令 | 未核实 |
 | [雨中方程式赛车](https://x.com/EpiphanyFall/status/2131694236802416728) | EpiphanyFall | [正文](https://x.com/EpiphanyFall/status/2131694236802416728) | 文字可见 | 未核实 |
-| [跑车 V8 建模](https://x.com/Melothemyth777/status/2131670599596650608) · [读原词](camera.md#p-2131670599596650608) | Melothemyth777 | [正文](https://x.com/Melothemyth777/status/2131670599596650608) | 作者标明原指令 | 未核实 |
-| [海面上的金色机械环](https://x.com/themianoo/status/2131567462026183012) · [读原词](camera.md#p-2131567462026183012) | themianoo | [正文](https://x.com/themianoo/status/2131567462026183012) | 短指令 | 未核实 |
-| [沿日落林道驾驶](https://x.com/dkundel/status/2131537806073684464) · [读原词](camera.md#p-2131537806073684464) | dkundel | [正文](https://x.com/dkundel/status/2131537806073684464) | 文字可见 | 未核实 |
+| [跑车 V8 建模](https://x.com/Melothemyth777/status/2131670599596650608) · [看指令](camera.md#p-2131670599596650608) | Melothemyth777 | [正文](https://x.com/Melothemyth777/status/2131670599596650608) | 作者标明原指令 | 未核实 |
+| [海面上的金色机械环](https://x.com/themianoo/status/2131567462026183012) · [看指令](camera.md#p-2131567462026183012) | themianoo | [正文](https://x.com/themianoo/status/2131567462026183012) | 短指令 | 未核实 |
+| [沿日落林道驾驶](https://x.com/dkundel/status/2131537806073684464) · [看指令](camera.md#p-2131537806073684464) | dkundel | [正文](https://x.com/dkundel/status/2131537806073684464) | 文字可见 | 未核实 |
 
 **任务或过程 · 18**
 
@@ -187,36 +187,36 @@
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
 | [爱丁堡老城的十四个机位](https://x.com/w1379_/status/2133134972399784318) | w1379_ | [项目文档](https://github.com/w1379/Edinburgh-Through-the-Lens/blob/main/docs/prompt.md) | 作者标明原指令 | Blender、参考机位 |
-| [照片与日式古寺](https://x.com/0xCodder/status/2132235484935954437) · [读原词](camera.md#p-2132235484935954437) | 0xCodder | [作者回复](https://x.com/0xCodder/status/2132235574736048236) | 图片与文字 | 建筑参考图 |
-| [苏州地标航拍](https://x.com/Mulight/status/2132084621676630219) · [读原词](camera.md#p-2132084621676630219) | Mulight | [作者回复](https://x.com/Mulight/status/2132084625812095359) | 视频与文字 | 航拍视频 |
+| [日式古寺 · 两版同参照](https://x.com/0xCodder/status/2132235484935954437) · [看指令](camera.md#p-2132235484935954437) | 0xCodder | [作者回复](https://x.com/0xCodder/status/2132235574736048236) | 三维参考 | 已有模型与 Blender MCP |
+| [苏州地标航拍](https://x.com/Mulight/status/2132084621676630219) · [看指令](camera.md#p-2132084621676630219) | Mulight | [作者回复](https://x.com/Mulight/status/2132084625812095359) | 视频与文字 | 航拍视频 |
 | [议会建筑预告](https://x.com/senyorfont/status/2132025965081415921) | senyorfont | [作者回复](https://x.com/senyorfont/status/2132060167235666276) | 文字可见 | 建筑资料 |
-| [城堡动画的参考图](https://x.com/HaileyAILabs/status/2131968506891505923) · [读原词](camera.md#p-2131968506891505923) | HaileyAILabs | [作者回复](https://x.com/HaileyAILabs/status/2132063083959042348) | 图片与文字 | 场景参考图 |
-| [户型图变成看房镜头](https://x.com/venturetwins/status/2131605814012154240) · [读原词](camera.md#p-2131605814012154240) | venturetwins | [作者回复](https://x.com/venturetwins/status/2131638049901822442) | 分轮指令 | 房间照片与平面图 |
-| [酒店线上看房](https://x.com/HamidoAI1/status/2135181975854199081) · [读原词](camera.md#p-2135181975854199081) | HamidoAI1 | [作者回复](https://x.com/HamidoAI1/status/2135182422354362645) | 项目与文字 | 未核实 |
-| [会重建自己的机械生物](https://x.com/pradeepXkapoor/status/2134374777490141628) · [读原词](camera.md#p-2134374777490141628) | pradeepXkapoor | [作者回复](https://x.com/pradeepXkapoor/status/2134374782204547406) | 分轮指令 | 未核实 |
+| [城堡动画的参考图](https://x.com/HaileyAILabs/status/2131968506891505923) · [看指令](camera.md#p-2131968506891505923) | HaileyAILabs | [作者回复](https://x.com/HaileyAILabs/status/2132063083959042348) | 图片与文字 | 场景参考图 |
+| [户型图变成看房镜头](https://x.com/venturetwins/status/2131605814012154240) · [看指令](camera.md#p-2131605814012154240) | venturetwins | [作者回复](https://x.com/venturetwins/status/2131638049901822442) | 分轮指令 | 房间照片与平面图 |
+| [酒店交互式看房](https://x.com/HamidoAI1/status/2135181975854199081) · [看指令](camera.md#p-2135181975854199081) | HamidoAI1 | [作者回复](https://x.com/HamidoAI1/status/2135182422354362645) | 项目与文字 | 未核实 |
+| [会重建自己的机械生物](https://x.com/pradeepXkapoor/status/2134374777490141628) · [看指令](camera.md#p-2134374777490141628) | pradeepXkapoor | [作者回复](https://x.com/pradeepXkapoor/status/2134374782204547406) | 分轮指令 | 未核实 |
 | [软体岛上的东京](https://x.com/vib3coded/status/2133164968040440050) | vib3coded | [作者回复](https://x.com/vib3coded/status/2133165690072780813) | 文字可见 | 未核实 |
-| [半山芭历史建筑漫游](https://x.com/bytebot/status/2133080447458628048) · [读原词](camera.md#p-2133080447458628048) | bytebot | [作者回复](https://x.com/bytebot/status/2133096290217259217) | 文字可见 | 未核实 |
-| [古罗马镜头](https://x.com/ausaf_rashid/status/2132953562137416146) · [读原词](camera.md#p-2132953562137416146) | ausaf_rashid | [作者回复](https://x.com/ausaf_rashid/status/2132953910013050942) | 文字可见 | 未核实 |
+| [半山芭历史建筑漫游](https://x.com/bytebot/status/2133080447458628048) · [看指令](camera.md#p-2133080447458628048) | bytebot | [作者回复](https://x.com/bytebot/status/2133096290217259217) | 文字可见 | 未核实 |
+| [古罗马镜头](https://x.com/ausaf_rashid/status/2132953562137416146) · [看指令](camera.md#p-2132953562137416146) | ausaf_rashid | [作者回复](https://x.com/ausaf_rashid/status/2132953910013050942) | 文字可见 | 未核实 |
 | [空中花园的第一轮](https://x.com/ARTiV3RSE/status/2131848350781620703) | ARTiV3RSE | [作者回复](https://x.com/ARTiV3RSE/status/2131870435193082243) | 仅首轮 | 未核实 |
 | [旧车站第一人称漫游](https://x.com/max7dev/status/2131820088084906209) | max7dev | [作者回复](https://x.com/max7dev/status/2131824568675213817) | 文字可见 | 未核实 |
-| [城堡长镜头](https://x.com/haydenbleasel/status/2131798038519967754) · [读原词](camera.md#p-2131798038519967754) | haydenbleasel | [作者回复](https://x.com/haydenbleasel/status/2131798147118866682) | 文字可见 | 未核实 |
+| [魔法学院的多镜航拍](https://x.com/haydenbleasel/status/2131798038519967754) · [看指令](camera.md#p-2131798038519967754) | haydenbleasel | [作者回复](https://x.com/haydenbleasel/status/2131798147118866682) | 文字可见 | 未核实 |
 | [白宫内外景](https://x.com/Layton_Gott/status/2131790647367786527) | Layton_Gott | [作者回复](https://x.com/Layton_Gott/status/2131791579882926404) | 作者标明原指令 | 未核实 |
 | [水晶宫开幕日](https://x.com/AndrewGinns/status/2131772820065763656) | AndrewGinns | [作者回复](https://x.com/AndrewGinns/status/2131774533363175697) | 仅首轮 | 未核实 |
-| [清明上河图的城市群像](https://x.com/CuiMao/status/2131624880613577041) · [读原词](camera.md#p-2131624880613577041) | CuiMao | [作者回复](https://x.com/CuiMao/status/2131649324849537478) | 原指令与干预 | 未核实 |
-| [节日市集漫游](https://x.com/FlorianGallwitz/status/2131504954884112869) · [读原词](camera.md#p-2131504954884112869) | FlorianGallwitz | [作者回复](https://x.com/FlorianGallwitz/status/2131506759256654309) | 文字可见 | 未核实 |
-| [夏日小镇引擎对照](https://x.com/AstroDuckAiEng/status/2135490562535170344) · [读原词](camera.md#p-2135490562535170344) | AstroDuckAiEng | [正文](https://x.com/AstroDuckAiEng/status/2135490562535170344) | 局部指令 | 三种渲染环境 |
-| [镰仓铁路道口](https://x.com/norio/status/2132485780388073814) · [读原词](camera.md#p-2132485780388073814) | norio | [正文](https://x.com/norio/status/2132485780388073814) | 图片与文字 | 参考照片 |
-| [重庆城市宣传片](https://x.com/Yj0029/status/2132316768463184161) · [读原词](camera.md#p-2132316768463184161) | Yj0029 | [正文](https://x.com/Yj0029/status/2132316768463184161) | 短指令 | 宣传片参考 |
-| [室内挂画预览](https://x.com/enginozoren/status/2132224649237078322) · [读原词](camera.md#p-2132224649237078322) | enginozoren | [正文](https://x.com/enginozoren/status/2132224649237078322) | 视频与文字 | 横屏室内原片 |
-| [印度神庙场景](https://x.com/deedydas/status/2131683559375081789) · [读原词](camera.md#p-2131683559375081789) | deedydas | [正文](https://x.com/deedydas/status/2131683559375081789) | 对照用词 | 考古资料 |
-| [圆明园旧景漫游](https://x.com/Delroy715/status/2131678339857625329) · [读原词](camera.md#p-2131678339857625329) | Delroy715 | [正文](https://x.com/Delroy715/status/2131678339857625329) | 文字可见 | 历史资料 |
-| [风暴中的尖塔](https://x.com/emollick/status/2131606595498893821) · [读原词](camera.md#p-2131606595498893821) | emollick | [正文](https://x.com/emollick/status/2131606595498893821) | 分轮指令 | 着色器环境 |
+| [清明上河图的城市群像](https://x.com/CuiMao/status/2131624880613577041) · [看指令](camera.md#p-2131624880613577041) | CuiMao | [作者回复](https://x.com/CuiMao/status/2131649324849537478) | 原指令与干预 | 未核实 |
+| [节日市集漫游](https://x.com/FlorianGallwitz/status/2131504954884112869) · [看指令](camera.md#p-2131504954884112869) | FlorianGallwitz | [作者回复](https://x.com/FlorianGallwitz/status/2131506759256654309) | 文字可见 | 未核实 |
+| [夏日小镇引擎对照](https://x.com/AstroDuckAiEng/status/2135490562535170344) · [看指令](camera.md#p-2135490562535170344) | AstroDuckAiEng | [正文](https://x.com/AstroDuckAiEng/status/2135490562535170344) | 局部指令 | 三种渲染环境 |
+| [镰仓铁路道口](https://x.com/norio/status/2132485780388073814) · [看指令](camera.md#p-2132485780388073814) | norio | [正文](https://x.com/norio/status/2132485780388073814) | 图片与文字 | 参考照片 |
+| [重庆城市宣传片](https://x.com/Yj0029/status/2132316768463184161) · [看指令](camera.md#p-2132316768463184161) | Yj0029 | [正文](https://x.com/Yj0029/status/2132316768463184161) | 短指令 | 宣传片参考 |
+| [室内挂画预览](https://x.com/enginozoren/status/2132224649237078322) · [看指令](camera.md#p-2132224649237078322) | enginozoren | [正文](https://x.com/enginozoren/status/2132224649237078322) | 视频与文字 | 横屏室内原片 |
+| [印度神庙场景](https://x.com/deedydas/status/2131683559375081789) · [看指令](camera.md#p-2131683559375081789) | deedydas | [正文](https://x.com/deedydas/status/2131683559375081789) | 对照用词 | 考古资料 |
+| [圆明园旧景漫游](https://x.com/Delroy715/status/2131678339857625329) · [看指令](camera.md#p-2131678339857625329) | Delroy715 | [正文](https://x.com/Delroy715/status/2131678339857625329) | 文字可见 | 历史资料 |
+| [风暴中的尖塔](https://x.com/emollick/status/2131606595498893821) · [看指令](camera.md#p-2131606595498893821) | emollick | [正文](https://x.com/emollick/status/2131606595498893821) | 分轮指令 | 着色器环境 |
 | [印尼地标建筑](https://x.com/ridark_eth/status/2135035073749790824) | ridark_eth | [正文](https://x.com/ridark_eth/status/2135035073749790824) | 对照用词 | 未核实 |
-| [枫桥夜泊课堂演示](https://x.com/laoxiongAI/status/2132311514300436766) · [读原词](camera.md#p-2132311514300436766) | laoxiongAI | [正文](https://x.com/laoxiongAI/status/2132311514300436766) | 短指令 | 未核实 |
-| [历史战场推演](https://x.com/tomiyasu16/status/2131950039425745268) · [读原词](camera.md#p-2131950039425745268) | tomiyasu16 | [正文](https://x.com/tomiyasu16/status/2131950039425745268) | 短指令 | 未核实 |
+| [枫桥夜泊课堂演示](https://x.com/laoxiongAI/status/2132311514300436766) · [看指令](camera.md#p-2132311514300436766) | laoxiongAI | [正文](https://x.com/laoxiongAI/status/2132311514300436766) | 短指令 | 未核实 |
+| [历史战场推演](https://x.com/tomiyasu16/status/2131950039425745268) · [看指令](camera.md#p-2131950039425745268) | tomiyasu16 | [正文](https://x.com/tomiyasu16/status/2131950039425745268) | 短指令 | 未核实 |
 | [伦敦塔桥夕照](https://x.com/charliejhills/status/2131775565275570571) | charliejhills | [正文](https://x.com/charliejhills/status/2131775565275570571) | 对照用词 | 未核实 |
-| [城市推广片 · 深圳](https://x.com/AIPracticalNote/status/2131724048728236310) · [读原词](camera.md#p-2131724048728236310) | AIPracticalNote | [正文](https://x.com/AIPracticalNote/status/2131724048728236310) | 短指令 | 未核实 |
-| [城市推广片 · 杭州](https://x.com/leonyann777/status/2131636809595850906) · [读原词](camera.md#p-2131636809595850906) | leonyann777 | [正文](https://x.com/leonyann777/status/2131636809595850906) | 短指令 | 未核实 |
+| [城市推广片 · 深圳](https://x.com/AIPracticalNote/status/2131724048728236310) · [看指令](camera.md#p-2131724048728236310) | AIPracticalNote | [正文](https://x.com/AIPracticalNote/status/2131724048728236310) | 短指令 | 未核实 |
+| [城市推广片 · 杭州](https://x.com/leonyann777/status/2131636809595850906) · [看指令](camera.md#p-2131636809595850906) | leonyann777 | [正文](https://x.com/leonyann777/status/2131636809595850906) | 短指令 | 未核实 |
 
 **模板与版本 · 6**
 
@@ -225,9 +225,9 @@
 | [庭院的十五段对话](https://x.com/NawafAi_/status/2131899404621922799) | NawafAi_ | [项目文档](https://github.com/n201n/bustan-al-naseem/blob/main/prompts/history.md) | 会话选编 | 项目历史 |
 | [里约狂欢节浮岛](https://x.com/RezAIT00/status/2131478128111354271) | RezAIT00 | [项目文档](https://github.com/RezAIT00/agent-demos/blob/main/prompts/rio-carnival/prompt.md) | 对照用词 | Three.js |
 | [桃花源记的空间漫游](https://x.com/dotey/status/2131909617349480880) | dotey | [作者回复](https://x.com/dotey/status/2131913414515544465) | 成品反写 | 已经做完的作品 |
-| [广州城市动效](https://x.com/berryxia/status/2132081178564071631) · [读原词](camera.md#p-2132081178564071631) | berryxia | [正文](https://x.com/berryxia/status/2132081178564071631) | 可替换模板 | 品牌信息、配音工具 |
+| [广州城市动效](https://x.com/berryxia/status/2132081178564071631) · [看指令](camera.md#p-2132081178564071631) | berryxia | [正文](https://x.com/berryxia/status/2132081178564071631) | 可替换模板 | 品牌信息、配音工具 |
 | [大稻埕年代街景](https://x.com/pirrer/status/2131788345491784027) | pirrer | [正文](https://x.com/pirrer/status/2131788345491784027) | 整理改写 | 历史资料 |
-| [雨夜开合桥 · 双代比较](https://x.com/teddyaisi/status/2131618478054662339) · [读原词](camera.md#p-2131618478054662339) | teddyaisi | [正文](https://x.com/teddyaisi/status/2131618478054662339) | 版本对照 | 未核实 |
+| [雨夜开合桥 · 上 6.2 下 6.3](https://x.com/teddyaisi/status/2131618478054662339) · [看指令](camera.md#p-2131618478054662339) | teddyaisi | [正文](https://x.com/teddyaisi/status/2131618478054662339) | 版本对照 | 未核实 |
 
 **任务或过程 · 22**
 
@@ -264,39 +264,39 @@
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
-| [二十四节气与水墨](https://x.com/bit_sister/status/2132452404050510251) · [读原词](post.md#p-2132452404050510251) | bit_sister | [作者回复](https://x.com/bit_sister/status/2132685849292914987) | 依赖前文 | 前一步网页 |
+| [二十四节气与水墨](https://x.com/bit_sister/status/2132452404050510251) · [看指令](post.md#p-2132452404050510251) | bit_sister | [作者回复](https://x.com/bit_sister/status/2132685849292914987) | 依赖前文 | 前一步网页 |
 | [绘制延时实验](https://x.com/toyxyz3/status/2132218594482352371) | toyxyz3 | [作者回复](https://x.com/toyxyz3/status/2132218596432711889) | 图片与文字 | 参考图片 |
-| [把插画变成绘画延时](https://x.com/lkzxst/status/2131732711031402751) · [读原词](post.md#p-2131732711031402751) | lkzxst | [作者回复](https://x.com/lkzxst/status/2131732764902703142) | 图片与文字 | 已有插画 |
-| [竖屏陨石特效](https://x.com/agi_aibusi/status/2131618129122136156) · [读原词](camera.md#p-2131618129122136156) | agi_aibusi | [作者回复](https://x.com/agi_aibusi/status/2131618131265376660) | 文字可见 | C++、CUDA |
-| [水墨龙的两版对照](https://x.com/j4kcdq/status/2132081812608626897) · [读原词](post.md#p-2132081812608626897) | j4kcdq | [作者回复](https://x.com/j4kcdq/status/2132081861631598629) | 文字可见 | 未核实 |
+| [把插画变成绘画延时](https://x.com/lkzxst/status/2131732711031402751) · [看指令](post.md#p-2131732711031402751) | lkzxst | [作者回复](https://x.com/lkzxst/status/2131732764902703142) | 图片与文字 | 已有插画 |
+| [竖屏陨石特效](https://x.com/agi_aibusi/status/2131618129122136156) · [看指令](camera.md#p-2131618129122136156) | agi_aibusi | [作者回复](https://x.com/agi_aibusi/status/2131618131265376660) | 文字可见 | C++、CUDA |
+| [水墨龙的两版对照](https://x.com/j4kcdq/status/2132081812608626897) · [看指令](post.md#p-2132081812608626897) | j4kcdq | [作者回复](https://x.com/j4kcdq/status/2132081861631598629) | 文字可见 | 未核实 |
 | [奔马轮廓错觉](https://x.com/kloss_xyz/status/2131917480549634217) | kloss_xyz | [作者回复](https://x.com/kloss_xyz/status/2131917609637675395) | 文字可见 | 未核实 |
 | [多声部共振图形](https://x.com/mgeorgi/status/2131865585998876725) | mgeorgi | [作者回复](https://x.com/mgeorgi/status/2131890779501027553) | 文字可见 | 未核实 |
-| [一句问候的动效](https://x.com/gabrielchua/status/2131510090822029437) · [读原词](post.md#p-2131510090822029437) | gabrielchua | [作者回复](https://x.com/gabrielchua/status/2131510093833531459) | 文字可见 | 未核实 |
-| [极短动效任务](https://x.com/lepadphone/status/2131492057311314319) · [读原词](post.md#p-2131492057311314319) | lepadphone | [作者回复](https://x.com/lepadphone/status/2131494379319914683) | 文字可见 | 未核实 |
-| [音乐节舞台和灯光](https://x.com/ivanka_humeniuk/status/2133570126788141478) · [读原词](post.md#p-2133570126788141478) | ivanka_humeniuk | [正文](https://x.com/ivanka_humeniuk/status/2133570126788141478) | 作者标明原指令 | Blender、Suno |
-| [运动中的猎豹错觉](https://x.com/manxlab/status/2132352285275763052) · [读原词](post.md#p-2132352285275763052) | manxlab | [正文](https://x.com/manxlab/status/2132352285275763052) | 文字可见 | 多次尝试 |
-| [代码歌词动效](https://x.com/kabumaru555/status/2131914929280332130) · [读原词](post.md#p-2131914929280332130) | kabumaru555 | [正文](https://x.com/kabumaru555/status/2131914929280332130) | 文字可见 | 文字动效库、着色器、音频 |
+| [一句问候的动效](https://x.com/gabrielchua/status/2131510090822029437) · [看指令](post.md#p-2131510090822029437) | gabrielchua | [作者回复](https://x.com/gabrielchua/status/2131510093833531459) | 文字可见 | 未核实 |
+| [极短动效任务](https://x.com/lepadphone/status/2131492057311314319) · [看指令](post.md#p-2131492057311314319) | lepadphone | [作者回复](https://x.com/lepadphone/status/2131494379319914683) | 文字可见 | 未核实 |
+| [音乐节舞台和灯光](https://x.com/ivanka_humeniuk/status/2133570126788141478) · [看指令](post.md#p-2133570126788141478) | ivanka_humeniuk | [正文](https://x.com/ivanka_humeniuk/status/2133570126788141478) | 作者标明原指令 | Blender、Suno |
+| [运动中的猎豹错觉](https://x.com/manxlab/status/2132352285275763052) · [看指令](post.md#p-2132352285275763052) | manxlab | [正文](https://x.com/manxlab/status/2132352285275763052) | 文字可见 | 多次尝试 |
+| [代码歌词动效](https://x.com/kabumaru555/status/2131914929280332130) · [看指令](post.md#p-2131914929280332130) | kabumaru555 | [正文](https://x.com/kabumaru555/status/2131914929280332130) | 文字可见 | 文字动效库、着色器、音频 |
 | [让镜头跟音乐自动卡点](https://x.com/LanzhiAI/status/2131782281404506400) | LanzhiAI | [正文](https://x.com/LanzhiAI/status/2131782281404506400) | 局部指令 | 歌曲素材 |
-| [逐句歌词的动画](https://x.com/cryptoninjanime/status/2131646949942329741) · [读原词](post.md#p-2131646949942329741) | cryptoninjanime | [正文](https://x.com/cryptoninjanime/status/2131646949942329741) | 作者标明原指令 | 歌曲、两张人物表情图 |
-| [歌词跟着曲子走](https://x.com/offdatopmusic/status/2131621835028705643) · [读原词](post.md#p-2131621835028705643) | offdatopmusic | [正文](https://x.com/offdatopmusic/status/2131621835028705643) | 短指令 | 歌曲素材 |
-| [说唱的动态排版](https://x.com/nayuengin/status/2131599928623341618) · [读原词](post.md#p-2131599928623341618) | nayuengin | [正文](https://x.com/nayuengin/status/2131599928623341618) | 文字可见 | SunoMCP |
-| [金色粒子聚成文字](https://x.com/maxifirtman/status/2131574080411161073) · [读原词](post.md#p-2131574080411161073) | maxifirtman | [正文](https://x.com/maxifirtman/status/2131574080411161073) | 文字可见 | 互动页面 |
-| [三维音画实验](https://x.com/_3912657840/status/2131568260227473657) · [读原词](post.md#p-2131568260227473657) | _3912657840 | [正文](https://x.com/_3912657840/status/2131568260227473657) | 分轮指令 | 先前生成的曲子 |
+| [逐句歌词的动画](https://x.com/cryptoninjanime/status/2131646949942329741) · [看指令](post.md#p-2131646949942329741) | cryptoninjanime | [正文](https://x.com/cryptoninjanime/status/2131646949942329741) | 作者标明原指令 | 歌曲、两张人物表情图 |
+| [歌词跟着曲子走](https://x.com/offdatopmusic/status/2131621835028705643) · [看指令](post.md#p-2131621835028705643) | offdatopmusic | [正文](https://x.com/offdatopmusic/status/2131621835028705643) | 短指令 | 歌曲素材 |
+| [说唱的动态排版](https://x.com/nayuengin/status/2131599928623341618) · [看指令](post.md#p-2131599928623341618) | nayuengin | [正文](https://x.com/nayuengin/status/2131599928623341618) | 文字可见 | SunoMCP |
+| [金色粒子聚成文字](https://x.com/maxifirtman/status/2131574080411161073) · [看指令](post.md#p-2131574080411161073) | maxifirtman | [正文](https://x.com/maxifirtman/status/2131574080411161073) | 文字可见 | 互动页面 |
+| [三维音画实验](https://x.com/_3912657840/status/2131568260227473657) · [看指令](post.md#p-2131568260227473657) | _3912657840 | [正文](https://x.com/_3912657840/status/2131568260227473657) | 分轮指令 | 先前生成的曲子 |
 | [琴键上方的可视化音符](https://x.com/nayuengin/status/2131537966090866692) | nayuengin | [正文](https://x.com/nayuengin/status/2131537966090866692) | 文字可见 | 钢琴卷帘 |
-| [以人类为主题的音乐短片](https://x.com/nayuengin/status/2131495293971832968) · [读原词](post.md#p-2131495293971832968) | nayuengin | [正文](https://x.com/nayuengin/status/2131495293971832968) | 文字可见 | SunoMCP |
-| [原创歌曲的代码动效](https://x.com/omercoskun_tech/status/2131494247194906949) · [读原词](post.md#p-2131494247194906949) | omercoskun_tech | [正文](https://x.com/omercoskun_tech/status/2131494247194906949) | 文字可见 | Suno、代码动效 |
-| [两种模型的动画展示](https://x.com/omercoskun_tech/status/2131486171968786801) · [读原词](post.md#p-2131486171968786801) | omercoskun_tech | [正文](https://x.com/omercoskun_tech/status/2131486171968786801) | 文字可见 | 限用代码 |
-| [高饱和快节奏动效](https://x.com/shiromamono/status/2131978497459692003) · [读原词](post.md#p-2131978497459692003) | shiromamono | [正文](https://x.com/shiromamono/status/2131978497459692003) | 短指令 | 未核实 |
-| [抽卡动画的出场设计](https://x.com/haru_yanagi/status/2131695771280171098) · [读原词](post.md#p-2131695771280171098) | haru_yanagi | [正文](https://x.com/haru_yanagi/status/2131695771280171098) | 短指令 | 未核实 |
-| [开放式动画任务](https://x.com/bdmarotta/status/2131567982744903925) · [读原词](post.md#p-2131567982744903925) | bdmarotta | [正文](https://x.com/bdmarotta/status/2131567982744903925) | 作者标明原指令 | 未核实 |
-| [两百颗软糖拼成一只大熊](https://x.com/0xRhinoX/status/2131500967778553909) · [读原词](camera.md#p-2131500967778553909) | 0xRhinoX | [正文](https://x.com/0xRhinoX/status/2131500967778553909) | 对照用词 | 未核实 |
+| [以人类为主题的音乐短片](https://x.com/nayuengin/status/2131495293971832968) · [看指令](post.md#p-2131495293971832968) | nayuengin | [正文](https://x.com/nayuengin/status/2131495293971832968) | 文字可见 | SunoMCP |
+| [原创歌曲的代码动效](https://x.com/omercoskun_tech/status/2131494247194906949) · [看指令](post.md#p-2131494247194906949) | omercoskun_tech | [正文](https://x.com/omercoskun_tech/status/2131494247194906949) | 文字可见 | Suno、代码动效 |
+| [两种模型的动画展示](https://x.com/omercoskun_tech/status/2131486171968786801) · [看指令](post.md#p-2131486171968786801) | omercoskun_tech | [正文](https://x.com/omercoskun_tech/status/2131486171968786801) | 文字可见 | 限用代码 |
+| [高饱和快节奏动效](https://x.com/shiromamono/status/2131978497459692003) · [看指令](post.md#p-2131978497459692003) | shiromamono | [正文](https://x.com/shiromamono/status/2131978497459692003) | 短指令 | 未核实 |
+| [抽卡动画的出场设计](https://x.com/haru_yanagi/status/2131695771280171098) · [看指令](post.md#p-2131695771280171098) | haru_yanagi | [正文](https://x.com/haru_yanagi/status/2131695771280171098) | 短指令 | 未核实 |
+| [开放式动画任务](https://x.com/bdmarotta/status/2131567982744903925) · [看指令](post.md#p-2131567982744903925) | bdmarotta | [正文](https://x.com/bdmarotta/status/2131567982744903925) | 作者标明原指令 | 未核实 |
+| [软糖熊 · Astra 与 Fable 5.2](https://x.com/0xRhinoX/status/2131500967778553909) · [看指令](camera.md#p-2131500967778553909) | 0xRhinoX | [正文](https://x.com/0xRhinoX/status/2131500967778553909) | 对照用词 | 未核实 |
 
 **模板与版本 · 2**
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
 | [用一万张小图拼肖像](https://x.com/roach998664/status/2131758099224789274) | roach998664 | [作者回复](https://x.com/roach998664/status/2131952881842651568) | 可替换模板 | 主图和小图 |
-| [千里江山图的长卷动画](https://x.com/xkingasi/status/2133927299296964791) · [读原词](post.md#p-2133927299296964791) | xkingasi | [作者回复](https://x.com/xkingasi/status/2134170154993131610) | 多轮整理 | 未核实 |
+| [千里江山图的长卷动画](https://x.com/xkingasi/status/2133927299296964791) · [看指令](post.md#p-2133927299296964791) | xkingasi | [作者回复](https://x.com/xkingasi/status/2134170154993131610) | 多轮整理 | 未核实 |
 
 **任务或过程 · 16**
 
@@ -330,38 +330,37 @@
 
 ## 自然与摄影
 
-**指令或节选 · 17**
+**指令或节选 · 16**
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
-| [参考片与黑洞镜头](https://x.com/Mulight/status/2131963506815537478) · [读原词](camera.md#p-2131963506815537478) | Mulight | [作者回复](https://x.com/Mulight/status/2131963510628507881) | 视频与文字 | 参考短片、本地Blender |
-| [参考图变成航拍](https://x.com/JustinGorya/status/2131511504440619425) | JustinGorya | [作者回复](https://x.com/JustinGorya/status/2131514043106288083) | 图片与文字 | 参考图 |
-| [蜜蜂飞行模拟](https://x.com/vi4m/status/2131500383638012031) · [读原词](camera.md#p-2131500383638012031) | vi4m | [作者回复](https://x.com/vi4m/status/2131501043011694961) | 文字可见 | Three.js |
+| [参考片与黑洞镜头](https://x.com/Mulight/status/2131963506815537478) · [看指令](camera.md#p-2131963506815537478) | Mulight | [作者回复](https://x.com/Mulight/status/2131963510628507881) | 视频与文字 | 参考短片、本地Blender |
+| [参考图变成航拍](https://x.com/JustinGorya/status/2131511504440619425) · [看指令](camera.md#p-2131511504440619425) | JustinGorya | [作者回复](https://x.com/JustinGorya/status/2131514043106288083) | 图片与文字 | 参考图 |
+| [蜜蜂飞行模拟](https://x.com/vi4m/status/2131500383638012031) · [看指令](camera.md#p-2131500383638012031) | vi4m | [作者回复](https://x.com/vi4m/status/2131501043011694961) | 文字可见 | Three.js |
 | [蚂蚁眼中的花园](https://x.com/montakaoh/status/2134484055328747913) | montakaoh | [作者回复](https://x.com/montakaoh/status/2134484067114758362) | 文字可见 | 未核实 |
 | [云雾生态缸](https://x.com/RobinDenmark/status/2131846968884306429) | RobinDenmark | [作者回复](https://x.com/RobinDenmark/status/2132048981366653329) | 文字可见 | 未核实 |
-| [湖边日落光照](https://x.com/onofumi_AI/status/2131894163415421082) · [读原词](camera.md#p-2131894163415421082) | onofumi_AI | [正文](https://x.com/onofumi_AI/status/2131894163415421082) | 文字可见 | C++、Metal |
+| [湖边日落光照](https://x.com/onofumi_AI/status/2131894163415421082) · [看指令](camera.md#p-2131894163415421082) | onofumi_AI | [正文](https://x.com/onofumi_AI/status/2131894163415421082) | 文字可见 | C++、Metal |
 | [星际主题环境](https://x.com/onemu_lab/status/2131877729394204864) | onemu_lab | [正文](https://x.com/onemu_lab/status/2131877729394204864) | 短指令 | 既有影视参考 |
-| [穿云漫游](https://x.com/OdinLovis/status/2131825651758125216) · [读原词](camera.md#p-2131825651758125216) | OdinLovis | [正文](https://x.com/OdinLovis/status/2131825651758125216) | 文字可见 | 研究论文、WebGL |
-| [水上漂浮视角](https://x.com/ivanfioravanti/status/2131777346210591154) · [读原词](camera.md#p-2131777346210591154) | ivanfioravanti | [正文](https://x.com/ivanfioravanti/status/2131777346210591154) | 文字可见 | WebGPU |
-| [参考图驱动的航拍穿越](https://x.com/cfenghub/status/2131588853458755916) · [读原词](camera.md#p-2131588853458755916) | cfenghub | [正文](https://x.com/cfenghub/status/2131588853458755916) | 图片与文字 | 参考图 |
-| [三维雨巷的材质与分工](https://x.com/norio/status/2132064425373016086) · [读原词](camera.md#p-2132064425373016086) | norio | [正文](https://x.com/norio/status/2132064425373016086) | 文字与后续修改 | 未核实 |
-| [飞鲸长镜头](https://x.com/TuyetloanP81840/status/2131968360615125440) · [读原词](camera.md#p-2131968360615125440) | TuyetloanP81840 | [正文](https://x.com/TuyetloanP81840/status/2131968360615125440) | 文字可见 | 未核实 |
+| [穿云漫游](https://x.com/OdinLovis/status/2131825651758125216) · [看指令](camera.md#p-2131825651758125216) | OdinLovis | [正文](https://x.com/OdinLovis/status/2131825651758125216) | 文字可见 | 研究论文、WebGL |
+| [水上漂浮视角](https://x.com/ivanfioravanti/status/2131777346210591154) · [看指令](camera.md#p-2131777346210591154) | ivanfioravanti | [正文](https://x.com/ivanfioravanti/status/2131777346210591154) | 文字可见 | WebGPU |
+| [三维雨巷的材质与分工](https://x.com/norio/status/2132064425373016086) · [看指令](camera.md#p-2132064425373016086) | norio | [正文](https://x.com/norio/status/2132064425373016086) | 文字与后续修改 | 未核实 |
+| [飞鲸长镜头](https://x.com/TuyetloanP81840/status/2131968360615125440) · [看指令](camera.md#p-2131968360615125440) | TuyetloanP81840 | [正文](https://x.com/TuyetloanP81840/status/2131968360615125440) | 文字可见 | 未核实 |
 | [骑行第一视角](https://x.com/SahilPanhotra/status/2131733931049492583) | SahilPanhotra | [正文](https://x.com/SahilPanhotra/status/2131733931049492583) | 对照用词 | 未核实 |
-| [太空舰队长镜头](https://x.com/bai_kang14431/status/2131725052747931925) · [读原词](camera.md#p-2131725052747931925) | bai_kang14431 | [正文](https://x.com/bai_kang14431/status/2131725052747931925) | 文字可见 | 未核实 |
-| [沿战壕前进的第一视角](https://x.com/remoteugur/status/2131566944507576620) · [读原词](camera.md#p-2131566944507576620) | remoteugur | [正文](https://x.com/remoteugur/status/2131566944507576620) | 文字可见 | 未核实 |
-| [单文件航海动画](https://x.com/nayuengin/status/2131482349670166902) · [读原词](camera.md#p-2131482349670166902) | nayuengin | [正文](https://x.com/nayuengin/status/2131482349670166902) | 文字可见 | 未核实 |
-| [雨城到云海日出](https://x.com/nayuengin/status/2131481616233193778) · [读原词](camera.md#p-2131481616233193778) | nayuengin | [正文](https://x.com/nayuengin/status/2131481616233193778) | 文字可见 | 未核实 |
+| [太空舰队长镜头](https://x.com/bai_kang14431/status/2131725052747931925) · [看指令](camera.md#p-2131725052747931925) | bai_kang14431 | [正文](https://x.com/bai_kang14431/status/2131725052747931925) | 文字可见 | 未核实 |
+| [沿战壕前进的第一视角](https://x.com/remoteugur/status/2131566944507576620) · [看指令](camera.md#p-2131566944507576620) | remoteugur | [正文](https://x.com/remoteugur/status/2131566944507576620) | 文字可见 | 未核实 |
+| [单文件航海动画](https://x.com/nayuengin/status/2131482349670166902) · [看指令](camera.md#p-2131482349670166902) | nayuengin | [正文](https://x.com/nayuengin/status/2131482349670166902) | 文字可见 | 未核实 |
+| [雨城到云海日出](https://x.com/nayuengin/status/2131481616233193778) · [看指令](camera.md#p-2131481616233193778) | nayuengin | [正文](https://x.com/nayuengin/status/2131481616233193778) | 文字可见 | 未核实 |
 
 **模板与版本 · 6**
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
 | [海面和座头鲸](https://x.com/ivanfioravanti/status/2132211056885788833) | ivanfioravanti | [项目文档](https://github.com/ivanfioravanti/open-water-webgpu/blob/main/PROMPT.md) | 挑战书 | WebGPU |
-| [山岭巨人的四版要求](https://x.com/andreysuperior/status/2134798034211160151) · [读原词](camera.md#p-2134798034211160151) | andreysuperior | [作者回复](https://x.com/andreysuperior/status/2134798112971776405) | 建议用词 | 未核实 |
-| [山体雕像的五种渲染](https://x.com/diegocabezas01/status/2132823489136427135) · [读原词](camera.md#p-2132823489136427135) | diegocabezas01 | [作者回复](https://x.com/diegocabezas01/status/2132823490025636342) | 版本对照 | 未核实 |
-| [第一人称浮潜](https://x.com/synabreu/status/2132386930625327174) · [读原词](camera.md#p-2132386930625327174) | synabreu | [作者回复](https://x.com/synabreu/status/2132674220111036426) | 建议用词 | 未核实 |
+| [山岭巨人的四版要求](https://x.com/andreysuperior/status/2134798034211160151) · [看指令](camera.md#p-2134798034211160151) | andreysuperior | [作者回复](https://x.com/andreysuperior/status/2134798112971776405) | 建议用词 | 未核实 |
+| [山体雕像 · 五种交互渲染](https://x.com/diegocabezas01/status/2132823489136427135) · [看指令](camera.md#p-2132823489136427135) | diegocabezas01 | [作者回复](https://x.com/diegocabezas01/status/2132823490025636342) | 版本对照 | 未核实 |
+| [第一人称浮潜](https://x.com/synabreu/status/2132386930625327174) · [看指令](camera.md#p-2132386930625327174) | synabreu | [作者回复](https://x.com/synabreu/status/2132674220111036426) | 建议用词 | 未核实 |
 | [程序化海洋景观](https://x.com/Toshi_nyaruo_AI/status/2131588636546322864) | Toshi_nyaruo_AI | [正文](https://x.com/Toshi_nyaruo_AI/status/2131588636546322864) | 整理改写 | 原作者模板 |
-| [地球与星空延时](https://x.com/softpoo/status/2131603154680848591) · [读原词](camera.md#p-2131603154680848591) | softpoo | [正文](https://x.com/softpoo/status/2131603154680848591) | 事后提取 | 未核实 |
+| [地球与星空延时](https://x.com/softpoo/status/2131603154680848591) · [看指令](camera.md#p-2131603154680848591) | softpoo | [正文](https://x.com/softpoo/status/2131603154680848591) | 事后提取 | 未核实 |
 
 **任务或过程 · 23**
 
@@ -406,26 +405,26 @@
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
 | [正面照片变手办](https://x.com/ignattoo/status/2132624989899698673) | ignattoo | [作者回复](https://x.com/ignattoo/status/2132625027832967526) | 首尾两轮 | 正面照片和补充图 |
-| [参考图与角色雕塑](https://x.com/meent0/status/2132477523631948176) · [读原词](motion.md#p-2132477523631948176) | meent0 | [作者回复](https://x.com/meent0/status/2132509184721580348) | 图片与文字 | 角色参考图 |
-| [人物设定图变转台](https://x.com/lkzxst/status/2132091969241243897) · [读原词](motion.md#p-2132091969241243897) | lkzxst | [作者回复](https://x.com/lkzxst/status/2132092104834711587) | 图片与文字 | 正面设定图 |
-| [神话场景短镜头](https://x.com/OccupyingM/status/2131663637391855621) · [读原词](motion.md#p-2131663637391855621) | OccupyingM | [作者回复](https://x.com/OccupyingM/status/2131811835649372304) | 工具与文字 | 本地Blender |
-| [像素龙的动作](https://x.com/Rinaorc/status/2131595043450282251) · [读原词](motion.md#p-2131595043450282251) | Rinaorc | [作者回复](https://x.com/Rinaorc/status/2131608708111294789) | 工具与文字 | Blockbench |
-| [瓶里的科幻飞船](https://x.com/vib3coded/status/2132255781105946850) · [读原词](motion.md#p-2132255781105946850) | vib3coded | [作者回复](https://x.com/vib3coded/status/2132262716375015853) | 文字可见 | 未核实 |
+| [参考图与角色雕塑](https://x.com/meent0/status/2132477523631948176) · [看指令](motion.md#p-2132477523631948176) | meent0 | [作者回复](https://x.com/meent0/status/2132509184721580348) | 图片与文字 | 角色参考图 |
+| [人物设定图变转台](https://x.com/lkzxst/status/2132091969241243897) · [看指令](motion.md#p-2132091969241243897) | lkzxst | [作者回复](https://x.com/lkzxst/status/2132092104834711587) | 图片与文字 | 正面设定图 |
+| [神话场景短镜头](https://x.com/OccupyingM/status/2131663637391855621) · [看指令](motion.md#p-2131663637391855621) | OccupyingM | [作者回复](https://x.com/OccupyingM/status/2131811835649372304) | 工具与文字 | 本地Blender |
+| [像素龙的动作](https://x.com/Rinaorc/status/2131595043450282251) · [看指令](motion.md#p-2131595043450282251) | Rinaorc | [作者回复](https://x.com/Rinaorc/status/2131608708111294789) | 工具与文字 | Blockbench |
+| [瓶中的科幻飞船 · 交互场景](https://x.com/vib3coded/status/2132255781105946850) · [看指令](motion.md#p-2132255781105946850) | vib3coded | [作者回复](https://x.com/vib3coded/status/2132262716375015853) | 文字可见 | 未核实 |
 | [噪点里的奔跑恐龙](https://x.com/AnkanXplorer/status/2132172415530901881) | AnkanXplorer | [作者回复](https://x.com/AnkanXplorer/status/2132201169212850413) | 作者标明原指令 | 未核实 |
-| [三维幻想场景](https://x.com/su_nagomi/status/2131946760885162256) · [读原词](motion.md#p-2131946760885162256) | su_nagomi | [作者回复](https://x.com/su_nagomi/status/2131946766119678377) | 文字可见 | 未核实 |
-| [生还故事纪录动画](https://x.com/devpedrolive/status/2131506479937343527) · [读原词](motion.md#p-2131506479937343527) | devpedrolive | [作者回复](https://x.com/devpedrolive/status/2131538036924330220) | 文字可见 | 未核实 |
-| [林黛玉的微表情与幕后](https://x.com/bai_kang14431/status/2133355946344947962) · [读原词](motion.md#p-2133355946344947962) | bai_kang14431 | [正文](https://x.com/bai_kang14431/status/2133355946344947962) | 作者标明原指令 | 三维人物、分段展示 |
-| [四面图与虚拟人物](https://x.com/hajimetwi3/status/2132131703481360391) · [读原词](motion.md#p-2132131703481360391) | hajimetwi3 | [正文](https://x.com/hajimetwi3/status/2132131703481360391) | 分轮指令 | 四面图和补充图 |
-| [科幻舰船外形](https://x.com/martin_casado/status/2131870214698778818) · [读原词](motion.md#p-2131870214698778818) | martin_casado | [正文](https://x.com/martin_casado/status/2131870214698778818) | 短指令 | 公开参考资料 |
-| [单图生成三维模型](https://x.com/_maogeng/status/2131737478881284349) · [读原词](motion.md#p-2131737478881284349) | _maogeng | [正文](https://x.com/_maogeng/status/2131737478881284349) | 图片与文字 | 单张参考图 |
+| [三维幻想场景](https://x.com/su_nagomi/status/2131946760885162256) · [看指令](motion.md#p-2131946760885162256) | su_nagomi | [作者回复](https://x.com/su_nagomi/status/2131946766119678377) | 文字可见 | 未核实 |
+| [生还故事纪录动画](https://x.com/devpedrolive/status/2131506479937343527) · [看指令](motion.md#p-2131506479937343527) | devpedrolive | [作者回复](https://x.com/devpedrolive/status/2131538036924330220) | 文字可见 | 未核实 |
+| [林黛玉的微表情与幕后](https://x.com/bai_kang14431/status/2133355946344947962) · [看指令](motion.md#p-2133355946344947962) | bai_kang14431 | [正文](https://x.com/bai_kang14431/status/2133355946344947962) | 作者标明原指令 | 三维人物、分段展示 |
+| [四面图与虚拟人物](https://x.com/hajimetwi3/status/2132131703481360391) · [看指令](motion.md#p-2132131703481360391) | hajimetwi3 | [正文](https://x.com/hajimetwi3/status/2132131703481360391) | 分轮指令 | 四面图和补充图 |
+| [科幻舰船外形](https://x.com/martin_casado/status/2131870214698778818) · [看指令](motion.md#p-2131870214698778818) | martin_casado | [正文](https://x.com/martin_casado/status/2131870214698778818) | 短指令 | 公开参考资料 |
+| [单图生成三维模型](https://x.com/_maogeng/status/2131737478881284349) · [看指令](motion.md#p-2131737478881284349) | _maogeng | [正文](https://x.com/_maogeng/status/2131737478881284349) | 图片与文字 | 单张参考图 |
 | [科幻巨轮场景](https://x.com/bai_kang14431/status/2131651483255124366) | bai_kang14431 | [正文](https://x.com/bai_kang14431/status/2131651483255124366) | 文字可见 | Blender、已有场景 |
-| [本人形象动画](https://x.com/mreflow/status/2131583102275444892) · [读原词](motion.md#p-2131583102275444892) | mreflow | [正文](https://x.com/mreflow/status/2131583102275444892) | 局部指令 | 多次反馈 |
-| [三十秒喜剧](https://x.com/jessesingal/status/2135238570172612745) · [读原词](motion.md#p-2135238570172612745) | jessesingal | [正文](https://x.com/jessesingal/status/2135238570172612745) | 短指令 | 未核实 |
-| [用短片讲内心独白](https://x.com/omarsar0/status/2132223567051759837) · [读原词](motion.md#p-2132223567051759837) | omarsar0 | [正文](https://x.com/omarsar0/status/2132223567051759837) | 文字可见 | 未核实 |
-| [大型三维世界](https://x.com/korodesign/status/2131893043116822748) · [读原词](motion.md#p-2131893043116822748) | korodesign | [正文](https://x.com/korodesign/status/2131893043116822748) | 文字可见 | 未核实 |
-| [夸张荒诞短片](https://x.com/justalexoki/status/2131879405341524323) · [读原词](motion.md#p-2131879405341524323) | justalexoki | [正文](https://x.com/justalexoki/status/2131879405341524323) | 短指令 | 未核实 |
+| [本人形象动画](https://x.com/mreflow/status/2131583102275444892) · [看指令](motion.md#p-2131583102275444892) | mreflow | [正文](https://x.com/mreflow/status/2131583102275444892) | 局部指令 | 多次反馈 |
+| [三十秒喜剧](https://x.com/jessesingal/status/2135238570172612745) · [看指令](motion.md#p-2135238570172612745) | jessesingal | [正文](https://x.com/jessesingal/status/2135238570172612745) | 短指令 | 未核实 |
+| [用短片讲内心独白](https://x.com/omarsar0/status/2132223567051759837) · [看指令](motion.md#p-2132223567051759837) | omarsar0 | [正文](https://x.com/omarsar0/status/2132223567051759837) | 文字可见 | 未核实 |
+| [大型三维世界](https://x.com/korodesign/status/2131893043116822748) · [看指令](motion.md#p-2131893043116822748) | korodesign | [正文](https://x.com/korodesign/status/2131893043116822748) | 文字可见 | 未核实 |
+| [夸张荒诞短片](https://x.com/justalexoki/status/2131879405341524323) · [看指令](motion.md#p-2131879405341524323) | justalexoki | [正文](https://x.com/justalexoki/status/2131879405341524323) | 短指令 | 未核实 |
 | [夸张风格短剧](https://x.com/simonw/status/2131776958002573772) | simonw | [正文](https://x.com/simonw/status/2131776958002573772) | 短指令 | 未核实 |
-| [一分钟三维短片](https://x.com/gota_bara/status/2131732145635017167) · [读原词](motion.md#p-2131732145635017167) | gota_bara | [正文](https://x.com/gota_bara/status/2131732145635017167) | 文字可见 | 未核实 |
+| [一分钟三维短片](https://x.com/gota_bara/status/2131732145635017167) · [看指令](motion.md#p-2131732145635017167) | gota_bara | [正文](https://x.com/gota_bara/status/2131732145635017167) | 文字可见 | 未核实 |
 | [两分钟模型自述](https://x.com/nayuengin/status/2131480155390656823) | nayuengin | [正文](https://x.com/nayuengin/status/2131480155390656823) | 文字可见 | 未核实 |
 
 **模板与版本 · 4**
@@ -435,7 +434,7 @@
 | [救援机器人与森林](https://x.com/RezAIT00/status/2135854389134860356) | RezAIT00 | [项目文档](https://github.com/RezAIT00/agent-demos/blob/main/prompts/refuge/prompt.md) | 多轮整理 | Blender、团队任务 |
 | [角色短片的两轮修改](https://x.com/w1379_/status/2133388597793558759) | w1379_ | [项目文档](https://github.com/w1379/Ian-McKellen/blob/main/docs/prompt.en.md) | 多轮整理 | Blender、参考素材 |
 | [穿过行星环的追逐](https://x.com/RezAIT00/status/2131537596882825381) | RezAIT00 | [项目文档](https://github.com/RezAIT00/agent-demos/blob/main/prompts/lanternfall/prompt.md) | 任务分工 | Three.js、协作规范 |
-| [三维头像的单轮模板](https://x.com/hajimetwi3/status/2132837487890550820) · [读原词](motion.md#p-2132837487890550820) | hajimetwi3 | [正文](https://x.com/hajimetwi3/status/2132837487890550820) | 可替换模板 | GLB、VRM |
+| [三维头像的单轮模板](https://x.com/hajimetwi3/status/2132837487890550820) · [看指令](motion.md#p-2132837487890550820) | hajimetwi3 | [正文](https://x.com/hajimetwi3/status/2132837487890550820) | 可替换模板 | GLB、VRM |
 
 **任务或过程 · 18**
 
@@ -473,22 +472,22 @@
 | [飞越布拉格的四次尝试](https://x.com/andreysuperior/status/2134431270545551774) | andreysuperior | [作者回复](https://x.com/andreysuperior/status/2134431490825941067) | 四版对照 | 未核实 |
 | [自行车上的青蛙](https://x.com/sunset_evm/status/2132496598714515868) | sunset_evm | [作者回复](https://x.com/sunset_evm/status/2132582237707145584) | 文字可见 | 未核实 |
 | [按地图探索世界](https://x.com/talkaboutdesign/status/2131915898340421743) | talkaboutdesign | [作者回复](https://x.com/talkaboutdesign/status/2132098001283830239) | 作者标明原指令 | 未核实 |
-| [一张纸变出一座城](https://x.com/pradeepXkapoor/status/2131778739776401645) · [读原词](motion.md#p-2131778739776401645) | pradeepXkapoor | [作者回复](https://x.com/pradeepXkapoor/status/2131778744964845914) | 文字可见 | 未核实 |
+| [一张纸变出一座城](https://x.com/pradeepXkapoor/status/2131778739776401645) · [看指令](motion.md#p-2131778739776401645) | pradeepXkapoor | [作者回复](https://x.com/pradeepXkapoor/status/2131778744964845914) | 文字可见 | 未核实 |
 | [风暴与独木舟](https://x.com/TokenGremlin/status/2131479284850335892) | TokenGremlin | [作者回复](https://x.com/TokenGremlin/status/2131479402026320070) | 文字可见 | 未核实 |
-| [东京废墟场景](https://x.com/semichenkko/status/2135118423894225379) · [读原词](motion.md#p-2135118423894225379) | semichenkko | [正文](https://x.com/semichenkko/status/2135118423894225379) | 对照用词 | Blender |
+| [东京废墟场景](https://x.com/semichenkko/status/2135118423894225379) · [看指令](motion.md#p-2135118423894225379) | semichenkko | [正文](https://x.com/semichenkko/status/2135118423894225379) | 对照用词 | Blender |
 | [极地队员骨骼](https://x.com/shmopixbzn/status/2132580779712557136) | shmopixbzn | [正文](https://x.com/shmopixbzn/status/2132580779712557136) | 局部指令 | Blender、Three.js |
 | [可放照片的立体贺卡](https://x.com/stark_nico99/status/2132092317960220950) | stark_nico99 | [正文](https://x.com/stark_nico99/status/2132092317960220950) | 图片与文字 | 自选照片 |
-| [限制素材来源的三维动画](https://x.com/kdnbmb/status/2131493724316213388) · [读原词](motion.md#p-2131493724316213388) | kdnbmb | [正文](https://x.com/kdnbmb/status/2131493724316213388) | 文字可见 | 限用代码 |
-| [幻想道具造型](https://x.com/shmopixbzn/status/2133306712731836852) · [读原词](motion.md#p-2133306712731836852) | shmopixbzn | [正文](https://x.com/shmopixbzn/status/2133306712731836852) | 局部指令 | 未核实 |
-| [日式街道漫游](https://x.com/minoaimino/status/2131955172922544374) · [读原词](motion.md#p-2131955172922544374) | minoaimino | [正文](https://x.com/minoaimino/status/2131955172922544374) | 短指令 | 未核实 |
+| [限制素材来源的三维动画](https://x.com/kdnbmb/status/2131493724316213388) · [看指令](motion.md#p-2131493724316213388) | kdnbmb | [正文](https://x.com/kdnbmb/status/2131493724316213388) | 文字可见 | 限用代码 |
+| [幻想道具造型](https://x.com/shmopixbzn/status/2133306712731836852) · [看指令](motion.md#p-2133306712731836852) | shmopixbzn | [正文](https://x.com/shmopixbzn/status/2133306712731836852) | 局部指令 | 未核实 |
+| [日式街道漫游](https://x.com/minoaimino/status/2131955172922544374) · [看指令](motion.md#p-2131955172922544374) | minoaimino | [正文](https://x.com/minoaimino/status/2131955172922544374) | 短指令 | 未核实 |
 | [交易地球可视化](https://x.com/NathanNoCode/status/2131673020238582091) | NathanNoCode | [正文](https://x.com/NathanNoCode/status/2131673020238582091) | 文字可见 | 未核实 |
 
 **模板与版本 · 3**
 
 | 作品与原帖 | 作者 | 文字在哪 | 性质 | 材料或工具 |
 | --- | --- | --- | --- | --- |
-| [同一场景的材质迭代](https://x.com/semichenkko/status/2134071807774802021) · [读原词](motion.md#p-2134071807774802021) | semichenkko | [作者回复](https://x.com/semichenkko/status/2134072345975513316) | 版本对照 | 未核实 |
-| [炼金术士的动作](https://x.com/0xKense1/status/2132115812248916282) · [读原词](motion.md#p-2132115812248916282) | 0xKense1 | [作者回复](https://x.com/0xKense1/status/2132115915785257408) | 缩写版 | 未核实 |
+| [同一场景的材质迭代](https://x.com/semichenkko/status/2134071807774802021) · [看指令](motion.md#p-2134071807774802021) | semichenkko | [作者回复](https://x.com/semichenkko/status/2134072345975513316) | 版本对照 | 未核实 |
+| [炼金术士的动作](https://x.com/0xKense1/status/2132115812248916282) · [看指令](motion.md#p-2132115812248916282) | 0xKense1 | [作者回复](https://x.com/0xKense1/status/2132115915785257408) | 缩写版 | 未核实 |
 | [悉尼会场漫游](https://x.com/zengtao197/status/2131852267401932843) | zengtao197 | [作者回复](https://x.com/zengtao197/status/2132167055193628802) | 多轮整理 | 未核实 |
 
 **任务或过程 · 29**
