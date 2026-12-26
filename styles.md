@@ -6,7 +6,7 @@
 
 ## 像素画动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/01-pixel-art.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/01-pixel-art.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: pixel art, like a 16-bit console game at night.
@@ -57,7 +57,7 @@ CHECK YOUR OWN WORK
 
 ## 剪纸动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/02-paper-cut.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/02-paper-cut.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: layered paper cut-out animation, like a handmade pop-up book filmed from above.
@@ -110,7 +110,7 @@ CHECK YOUR OWN WORK
 
 ## 霓虹线稿动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/03-neon-lines.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/03-neon-lines.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: glowing neon line art, like bent glass tubes on a black wall.
@@ -160,7 +160,7 @@ CHECK YOUR OWN WORK
 
 ## 美漫分格动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/04-comic-book.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/04-comic-book.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a printed superhero comic page that came to life.
@@ -212,7 +212,7 @@ CHECK YOUR OWN WORK
 
 ## 木刻版画动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/05-woodblock-print.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/05-woodblock-print.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: an old Japanese woodblock print (ukiyo-e) that moves.
@@ -265,7 +265,7 @@ CHECK YOUR OWN WORK
 
 ## 复古卡通动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/06-1930s-cartoon.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/06-1930s-cartoon.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a black and white cartoon from the 1930s, scanned from old film.
@@ -321,7 +321,7 @@ CHECK YOUR OWN WORK
 
 ## 日漫赛璐璐与手绘天空
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/07-anime.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/07-anime.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a modern anime film, clean cel drawing in front of a bright painted sky.
@@ -377,7 +377,7 @@ CHECK YOUR OWN WORK
 
 ## 厚涂笔触动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/08-van-gogh.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/08-van-gogh.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a thick oil painting in the manner of Van Gogh, with every brush stroke visible.
@@ -433,7 +433,7 @@ CHECK YOUR OWN WORK
 
 ## 机械蓝图动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/09-blueprint.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/09-blueprint.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: an engineering blueprint where the drawing moves.
@@ -483,7 +483,7 @@ CHECK YOUR OWN WORK
 
 ## 黑板粉笔动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/10-chalkboard.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/10-chalkboard.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a chalk drawing on a school board that moves.
@@ -533,7 +533,7 @@ CHECK YOUR OWN WORK
 
 ## 掌机像素动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a game on an old green handheld console from 1989.
@@ -585,7 +585,7 @@ CHECK YOUR OWN WORK
 
 ## 字符画动画
 
-[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/12-ascii.md) · 将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/12-ascii.md) · 替换 [YOUR IDEA]
 
 ```text
 Make a short looping animation in this style: a movie made only of colored text symbols on a black screen.

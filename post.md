@@ -48,7 +48,7 @@ Without any skills/imagegen/referencing old chats, create the coolest visual you
 
 ## 界面工具链对比
 
-[←](README.md#brand) · [@vikktorrrre](https://x.com/vikktorrrre/status/2135358567465013699) · [原词](https://x.com/vikktorrrre/status/2135358799720411338) · Appllama MCP 与技能文件
+[←](README.md#brand) · [@vikktorrrre](https://x.com/vikktorrrre/status/2135358567465013699) · [原词](https://x.com/vikktorrrre/status/2135358799720411338) · Appllama MCP 与技能文件 · 填主题细节
 
 ```text
 using appllama mcp & app design skills, build a welcome screen that features liquid glass displacement inspired by wabi. (input additional theme details)
@@ -60,7 +60,7 @@ using appllama mcp & app design skills, build a welcome screen that features liq
 
 ## 虚构产品发布会
 
-[←](README.md#brand) · [@just_nikhil01](https://x.com/just_nikhil01/status/2132100460861628887) · [原词](https://x.com/just_nikhil01/status/2132185382108442897) · 参考发布片
+[←](README.md#brand) · [@just_nikhil01](https://x.com/just_nikhil01/status/2132100460861628887) · [原词](https://x.com/just_nikhil01/status/2132185382108442897) · 参考视频
 
 ```text
 I want you to make a launch video for Claude Opus 5.6, their hypothetical next frontier model. The video should have the exact same duration as the reference video and follow a very similar pattern, structure, and pacing.
@@ -82,7 +82,7 @@ And yeah, try to make it fast without compromising the quality.
 
 ## Omarchy 宣传片 · 指定代码
 
-[←](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131674156655951949) · [原词](https://x.com/tcballard/status/2131721642850279834) · 矢量图形
+[←](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131674156655951949) · [原词](https://x.com/tcballard/status/2131721642850279834) · 官方SVG
 
 ```text
 make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. It should be focused on Omarchy and use the official SVG. Make it in code.
@@ -94,7 +94,7 @@ make a dynamic 30-second motion graphics video that shows what an incredible mot
 
 ## Omarchy 宣传片 · 开放工具
 
-[←](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131486801106002023) · [原词](https://x.com/tcballard/status/2131486848061214883) · 矢量素材
+[←](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131486801106002023) · [原词](https://x.com/tcballard/status/2131486848061214883) · 官方SVG
 
 ```text
 make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. It should be focused on Omarchy and use the official SVG
@@ -340,7 +340,7 @@ Rules
 
 ## 乐谱画面同步
 
-[←](README.md#edit) · [@nu__cappella](https://x.com/nu__cappella/status/2131679480427184314) · 演奏视频
+[←](README.md#edit) · [@nu__cappella](https://x.com/nu__cappella/status/2131679480427184314) · 演奏原片
 
 ```text
 この動画に楽譜をつけて
@@ -406,7 +406,7 @@ Please create a motion graphics video that introduces you in a super coooooool w
 
 ## 歌词跟着曲子走
 
-[←](README.md#motion) · [@offdatopmusic](https://x.com/offdatopmusic/status/2131621835028705643) · [▶ 原片](https://video.twimg.com/amplify_video/2131621805026918400/vid/avc1/720x1280/FV-rKmeykWOeQ29l.mp4) · 歌曲素材
+[←](README.md#motion) · [@offdatopmusic](https://x.com/offdatopmusic/status/2131621835028705643) · [▶ 原片](https://video.twimg.com/amplify_video/2131621805026918400/vid/avc1/720x1280/FV-rKmeykWOeQ29l.mp4) · 歌曲
 
 ```text
 曲に合わせてリリックビデオを作って
@@ -442,7 +442,7 @@ make an experimental animation. your choice on content. just show me the wildest
 
 ## 二十四节气与水墨
 
-[←](README.md#motion) · [@bit_sister](https://x.com/bit_sister/status/2132452404050510251) · [原词](https://x.com/bit_sister/status/2132685849292914987) · 事先完成的节气网页
+[←](README.md#motion) · [@bit_sister](https://x.com/bit_sister/status/2132452404050510251) · [原词](https://x.com/bit_sister/status/2132685849292914987) · 节气网页
 
 ```text
 将刚刚制作的二十四节气网页，重新演绎成一部具有东方美学的动态艺术短片。
@@ -465,7 +465,7 @@ make an experimental animation. your choice on content. just show me the wildest
 
 ## 把插画变成绘画延时
 
-[←](README.md#motion) · [@lkzxst](https://x.com/lkzxst/status/2131732711031402751) · [原词](https://x.com/lkzxst/status/2131732764902703142) · 一张插画
+[←](README.md#motion) · [@lkzxst](https://x.com/lkzxst/status/2131732711031402751) · [原词](https://x.com/lkzxst/status/2131732764902703142) · 上传插画
 
 ```text
 Do NOT generate a new image. Use my uploaded anime illustration as the exact, pixel-perfect final artwork, and programmatically create a 40-second, 60fps MP4 digital painting timelapse (speedpaint) video showing a realistic human artist drawing this exact illustration from scratch.
@@ -773,7 +773,7 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 
 ## 代码歌词动效
 
-[←](README.md#motion) · [@kabumaru555](https://x.com/kabumaru555/status/2131914929280332130) · 已有音频与素材文件夹
+[←](README.md#motion) · [@kabumaru555](https://x.com/kabumaru555/status/2131914929280332130) · 歌曲和素材包
 
 ```text
 フォルダ内の曲と素材から、全尺のミュージックビデオを作ってください。監督、構成、編集、文字演出の判断はあなたに任せます。
@@ -791,7 +791,7 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 
 ## 逐句歌词的动画
 
-[←](README.md#motion) · [@cryptoninjanime](https://x.com/cryptoninjanime/status/2131646949942329741) · 音乐及两张角色图
+[←](README.md#motion) · [@cryptoninjanime](https://x.com/cryptoninjanime/status/2131646949942329741) · 歌曲和双人设图
 
 ```text
 あなたの知見と技術を最大限に活かして、視聴者を魅了する最高にかわいくて楽しいリリックMVをコードで作成して。

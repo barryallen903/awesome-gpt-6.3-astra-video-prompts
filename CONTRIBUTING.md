@@ -1,6 +1,6 @@
 # 提交作品或纠错
 
-[首页](README.md) · [提交 Issue](https://github.com/barryallen903/awesome-gpt-6-3-astra-video-prompts/issues)
+[首页](README.md) · [提交 Issue](https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts/issues)
 
 提供一条原始发布链接即可开始。建议补充下面几行。
 

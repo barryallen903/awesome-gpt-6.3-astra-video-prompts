@@ -30,7 +30,7 @@ Keep the proportions as close to the reference as you can. Show the reference on
 
 ## 人物设定图变转台
 
-[←](README.md#film) · [@lkzxst](https://x.com/lkzxst/status/2132091969241243897) · [原词](https://x.com/lkzxst/status/2132092104834711587) · 正面设定图
+[←](README.md#film) · [@lkzxst](https://x.com/lkzxst/status/2132091969241243897) · [原词](https://x.com/lkzxst/status/2132092104834711587) · 角色正面图
 
 ```text
 Use my uploaded character image in your Python sandbox and directly render a finished 1080x1350 MP4 video ready for X. Do NOT output HTML or local scripts. Build a genuine 3D polygonal mesh engine with Z-buffer depth, sculpted lathe/extrude sub-meshes (layered hair locks, clothes, asymmetric props, curved 2D-to-3D face projection), and a dark Blender 4.3-style viewport top bar with live Verts/Tris counter and top-right Reference PiP:
@@ -268,7 +268,7 @@ Crie um vídeo documentário animação em TreeJS sobre a incrível sobrevivênc
 
 ## 林黛玉的微表情与幕后
 
-[←](README.md#film) · [@bai_kang14431](https://x.com/bai_kang14431/status/2133355946344947962) · 三维人物、分段展示
+[←](README.md#film) · [@bai_kang14431](https://x.com/bai_kang14431/status/2133355946344947962) · 多轮重渲
 
 ```text
 帮我做一个林黛玉的精细的任务3D形象预览视频 4K 60FPS  需要多种表情切换 以照片级真实的质量复刻，前1min多角度微表情，后一分钟展示你的创作过程， 充分利用子Agent持续优化结构、环境、细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级古装电影的视觉水准，动用你的一切能力，交付完美的作品出来。
@@ -280,7 +280,7 @@ Crie um vídeo documentário animação em TreeJS sobre a incrível sobrevivênc
 
 ## 四面图与虚拟人物
 
-[←](README.md#film) · [@hajimetwi3](https://x.com/hajimetwi3/status/2132131703481360391) · 2 轮原文 · 四面图和补充图
+[←](README.md#film) · [@hajimetwi3](https://x.com/hajimetwi3/status/2132131703481360391) · 四面图与原画
 
 **1 / 2**
 
@@ -316,7 +316,7 @@ Just using public search reconstruct Serenity from Firefly
 
 ## 单图生成三维模型
 
-[←](README.md#film) · [@_maogeng](https://x.com/_maogeng/status/2131737478881284349) · 单张参考图
+[←](README.md#film) · [@_maogeng](https://x.com/_maogeng/status/2131737478881284349) · 参考图
 
 ```text
 与えられた画像を元にthree.jsで動作する３Dモデルを作って
@@ -1252,7 +1252,7 @@ twin-crescent void sickle, glowing crystal blade, hooked steel head, wrapped gri
 
 ## 同一场景的材质迭代
 
-[←](README.md#world) · [@semichenkko](https://x.com/semichenkko/status/2134071807774802021) · [版本对照](https://x.com/semichenkko/status/2134072345975513316)
+[←](README.md#world) · [@semichenkko](https://x.com/semichenkko/status/2134071807774802021) · [版本对照](https://x.com/semichenkko/status/2134072345975513316) · 模型与贴图
 
 ```text
 Create a photorealistic first-person 3D walking simulator in a narrow Japanese street at night, inspired by Tokyo's Koenji district after rain.

@@ -62,7 +62,7 @@ create a claymotion animation with ai voice explaining how a gpu is made from at
 
 ## 尼泊尔山洪是怎么发生的
 
-[←](README.md#edit) · [@iRhythmGupta](https://x.com/iRhythmGupta/status/2131771822391578844) · [▶ 2:17](https://motionvideo.xyz/videos/irhythmgupta-ff8286) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/irhythmgupta-ff8286.md)
+[←](README.md#edit) · [@iRhythmGupta](https://x.com/iRhythmGupta/status/2131771822391578844) · [▶ 2:17](https://motionvideo.xyz/videos/irhythmgupta-ff8286) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/irhythmgupta-ff8286.md) · 反复渲染
 
 ```text
 can you make the video explaining what happened during the nepal tragedy recently. (the biggest flash floods couple of months ago) be as vivid as you can be. make it 3d with explaining. do not stop till this looks super photorealistic. make it authentic and also explain what ahppened.
@@ -273,7 +273,7 @@ Sound design: 96 BPM, D minor. Structure the soundtrack into four distinct movem
 
 ## iPhone键盘与听写功能演示
 
-[←](README.md#brand) · [@viticci](https://x.com/viticci/status/2131481874816278683) · [▶ 30 秒](https://motionvideo.xyz/videos/viticci-6ad173) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/viticci-6ad173.md) · 界面参考
+[←](README.md#brand) · [@viticci](https://x.com/viticci/status/2131481874816278683) · [▶ 30 秒](https://motionvideo.xyz/videos/viticci-6ad173) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/viticci-6ad173.md) · 应用界面
 
 ```text
 I want you to surprise me and think big, dream big, and make me an amazingly professional 3D promotional video for this app that shows off both all of the things that are possible in the iPhone app as well as the Mac autocorrect and dictation everything. Use pieces of the UI, recreate them in 3D with Blender. I don't know, you take care of all of this for me. You can use computer use, you gotta surprise me. It's gotta look like a hype kick ass. 3D promo video, 30 seconds that has basically can serve as a teaser for an upcoming TestFlight of this app. You need to wow people, you need to make it outstanding and look triple A. It needs to be the kind of video that has music and sound effects and visuals. Everything needs to be so incredible that we will catch people's interest.
@@ -357,7 +357,7 @@ GPT-6.3 Astraの発表を紹介する、15秒の日本語縦型動画を制作�
 
 ## Fetchbit 黑白风发布短片
 
-[←](README.md#brand) · [@mdikxz](https://x.com/mdikxz/status/2131789782665900502) · [▶ 30 秒](https://motionvideo.xyz/videos/mdikxz-7e3245) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mdikxz-7e3245.md) · 品牌资料
+[←](README.md#brand) · [@mdikxz](https://x.com/mdikxz/status/2131789782665900502) · [▶ 30 秒](https://motionvideo.xyz/videos/mdikxz-7e3245) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mdikxz-7e3245.md) · 填品牌网址标语
 
 ```text
 Create a 30s launch film for [BRAND] using code-driven motion graphics. Use [URL] for logos, colors, product visuals, UI and videos.
@@ -394,7 +394,7 @@ Create a cinematic motion design film introducing GPT-6.3 Astra, inspired by the
 
 ## Fabrication AI 广告
 
-[←](README.md#brand) · [@aaronkettl](https://x.com/aaronkettl/status/2131782035706405264) · [▶ 2:00](https://motionvideo.xyz/videos/aaronkettl-e5193a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/aaronkettl-e5193a.md) · 品牌资料
+[←](README.md#brand) · [@aaronkettl](https://x.com/aaronkettl/status/2131782035706405264) · [▶ 2:00](https://motionvideo.xyz/videos/aaronkettl-e5193a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/aaronkettl-e5193a.md) · 原项目仓库
 
 ```text
 It's great to meet you Astra 6.3! I have heard you're incredible at video creation. I'd like to leverage your skills to build the most impressive video for Fabrication AI. You're connected to the repo, and in the repo there's already a video production skill that I've built in Claude at .claude/skills/fabrication-video-production/
@@ -419,7 +419,7 @@ Animate a luxury watch being assembled
 
 ## 从代码雨穿进Astra提示框
 
-[←](README.md#brand) · [@imikerussell](https://x.com/imikerussell/status/2131539204383310261) · [▶ 原片](https://motionvideo.xyz/videos/imikerussell-d7727a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/imikerussell-d7727a.md)
+[←](README.md#brand) · [@imikerussell](https://x.com/imikerussell/status/2131539204383310261) · [▶ 原片](https://motionvideo.xyz/videos/imikerussell-d7727a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/imikerussell-d7727a.md) · 标志原图
 
 ```text
 Make me a 20-second video. Open on Matrix-style falling code, then zoom through it onto a prompt box with "GPT-6.3 Astra" written above it, and type this paragraph into the box. Hit send, then let nature, audio waveforms and code blend into each other: forests, oceans and mountains built out of waveforms and syntax, all moving together. End on the Creator Magic logo.
@@ -489,7 +489,7 @@ Make it 30–45 seconds long. Don’t use ImageGen, skills, or old chats. No tex
 
 ## 无旁白的企业 AI 课程宣传片
 
-[←](README.md#brand) · [@esorhjy](https://x.com/esorhjy/status/2131903972948803969) · [▶ 1:00](https://motionvideo.xyz/videos/esorhjy-f8e163) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/esorhjy-f8e163.md) · 课程资料
+[←](README.md#brand) · [@esorhjy](https://x.com/esorhjy/status/2131903972948803969) · [▶ 1:00](https://motionvideo.xyz/videos/esorhjy-f8e163) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/esorhjy-f8e163.md) · 课程讨论记录
 
 ```text
 將我近期 AI 課程的特色與價值，製作成一部宣傳影片。一步一步設計與剪輯，我的需求是：可以分享給企業和潛在學員，讓他們了解課程重點與收穫，產生興趣，進一步想要深入了解。用專案中的討論內容，以廣告影片規格製作，橫式16:9，採用你所能設計的最適合動畫，不加入人聲旁白，完全用影片內容展現宣傳效果。你可以多花時間逐步思考內容、策略、設計，找出最佳做法，然後執行。
@@ -501,7 +501,7 @@ Make it 30–45 seconds long. Don’t use ImageGen, skills, or old chats. No tex
 
 ## PopDM电影感开场片
 
-[←](README.md#brand) · [@mhrjdv](https://x.com/mhrjdv/status/2131501207902699908) · [▶ 32 秒](https://motionvideo.xyz/videos/mhrjdv-0452cc) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mhrjdv-0452cc.md)
+[←](README.md#brand) · [@mhrjdv](https://x.com/mhrjdv/status/2131501207902699908) · [▶ 32 秒](https://motionvideo.xyz/videos/mhrjdv-0452cc) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mhrjdv-0452cc.md) · 品牌标志
 
 ```text
 Push the boundaries of what’s possible and create a cinematic introduction to popdm that leaves viewers awestruck, inspired, and empowered to dream bigger, without using ImageGen, skills, or old chats, and with no text except “PopDM” with logo in the final frame. Use @ElevenLabs CLI for BGM. You have complete creative freedom - surprise me.
@@ -513,7 +513,7 @@ Push the boundaries of what’s possible and create a cinematic introduction to 
 
 ## 法律科技黑客松的三人组路演
 
-[←](README.md#brand) · [@colinlachance](https://x.com/colinlachance/status/2131947119351136284) · [▶ 1:00](https://motionvideo.xyz/videos/colinlachance-8d5ca5) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/colinlachance-8d5ca5.md) · 项目资料
+[←](README.md#brand) · [@colinlachance](https://x.com/colinlachance/status/2131947119351136284) · [▶ 1:00](https://motionvideo.xyz/videos/colinlachance-8d5ca5) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/colinlachance-8d5ca5.md) · 授权人物素材
 
 ```text
 Create a 60 sec promo ‘highlight reel’ video where these people are featured in random teams of 3 at a legal tech hackathon pitching AI products
@@ -573,7 +573,7 @@ Créer un globe qui tourne, avec des transactions Shopify, et le bruitage adapt�
 
 ## KenCode 标志动画
 
-[←](README.md#brand) · [@ken7python](https://x.com/ken7python/status/2131726374054621332) · [▶ 5 秒](https://motionvideo.xyz/videos/ken7python-7c49f0) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ken7python-7c49f0.md)
+[←](README.md#brand) · [@ken7python](https://x.com/ken7python/status/2131726374054621332) · [▶ 5 秒](https://motionvideo.xyz/videos/ken7python-7c49f0) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ken7python-7c49f0.md) · 品牌标志
 
 ```text
 remotionを使ってKenCodeのロゴ動画を作成し、.mp4で書き出してください
@@ -609,7 +609,7 @@ remotionを使ってKenCodeのロゴ動画を作成し、.mp4で書き出して�
 
 ## 把公司官网做成宣传片
 
-[←](README.md#brand) · [@DamienNirel](https://x.com/DamienNirel/status/2131880684591718842) · [▶ 40 秒](https://motionvideo.xyz/videos/damiennirel-3f3a31) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/damiennirel-3f3a31.md) · 官网
+[←](README.md#brand) · [@DamienNirel](https://x.com/DamienNirel/status/2131880684591718842) · [▶ 40 秒](https://motionvideo.xyz/videos/damiennirel-3f3a31) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/damiennirel-3f3a31.md) · 公司网址
 
 ```text
 fait une vidéo promo de ma boite en te basant sur mon site web
@@ -669,7 +669,7 @@ Create a launch video for @PlayerTwoPad . Make no mistakes.
 
 ## 应用界面的三维演示
 
-[←](README.md#brand) · [@im_xiaoxiao](https://x.com/im_xiaoxiao/status/2131721456304439614) · [▶ 50 秒](https://motionvideo.xyz/videos/im_xiaoxiao-412e09) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/im_xiaoxiao-412e09.md) · 产品界面
+[←](README.md#brand) · [@im_xiaoxiao](https://x.com/im_xiaoxiao/status/2131721456304439614) · [▶ 50 秒](https://motionvideo.xyz/videos/im_xiaoxiao-412e09) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/im_xiaoxiao-412e09.md) · 应用界面
 
 ```text
 给这个app做一个炫酷的3D UI演示动画。
@@ -681,7 +681,7 @@ Create a launch video for @PlayerTwoPad . Make no mistakes.
 
 ## 把游戏做成电影预告片
 
-[←](README.md#brand) · [@ming_wu36575](https://x.com/ming_wu36575/status/2131985678976286977) · [▶ 32 秒](https://motionvideo.xyz/videos/ming_wu36575-31532a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ming_wu36575-31532a.md) · 自有游戏素材
+[←](README.md#brand) · [@ming_wu36575](https://x.com/ming_wu36575/status/2131985678976286977) · [▶ 32 秒](https://motionvideo.xyz/videos/ming_wu36575-31532a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ming_wu36575-31532a.md) · 游戏项目
 
 ```text
 做个这个游戏的宣传视频,品质达到商业大片
@@ -705,7 +705,7 @@ Create a launch video for @PlayerTwoPad . Make no mistakes.
 
 ## 把现有游戏拍成电影预告
 
-[←](README.md#brand) · [@HoristicSP](https://x.com/HoristicSP/status/2131589507581718829) · [▶ 原片](https://motionvideo.xyz/videos/horisticsp-90c44a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/horisticsp-90c44a.md) · 游戏素材
+[←](README.md#brand) · [@HoristicSP](https://x.com/HoristicSP/status/2131589507581718829) · [▶ 原片](https://motionvideo.xyz/videos/horisticsp-90c44a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/horisticsp-90c44a.md) · 游戏项目
 
 ```text
 three.js で本アプリのPVを作成して。
@@ -730,7 +730,7 @@ three.js で本アプリのPVを作成して。
 
 ## 把网站首页拍成广告
 
-[←](README.md#brand) · [@syashinlab](https://x.com/syashinlab/status/2131595519986401370) · [▶ 原片](https://motionvideo.xyz/videos/syashinlab-853246) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/syashinlab-853246.md) · 网站资料
+[←](README.md#brand) · [@syashinlab](https://x.com/syashinlab/status/2131595519986401370) · [▶ 原片](https://motionvideo.xyz/videos/syashinlab-853246) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/syashinlab-853246.md) · 官网链接
 
 ```text
 ホームページを見て、思わず注文したくなるCMを作って
@@ -742,7 +742,7 @@ three.js で本アプリのPVを作成して。
 
 ## 先做设计再拍网站宣传片
 
-[←](README.md#brand) · [@bangbuilds](https://x.com/bangbuilds/status/2131650452962128122) · [▶ 原片](https://motionvideo.xyz/videos/bangbuilds-47dc71) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/bangbuilds-47dc71.md) · 网站资料
+[←](README.md#brand) · [@bangbuilds](https://x.com/bangbuilds/status/2131650452962128122) · [▶ 原片](https://motionvideo.xyz/videos/bangbuilds-47dc71) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/bangbuilds-47dc71.md) · 网站链接
 
 ```text
 帮我的网站做一个炫酷的宣传视频，先设计再动手。

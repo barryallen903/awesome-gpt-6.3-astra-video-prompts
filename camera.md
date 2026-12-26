@@ -181,7 +181,7 @@ Blenderや動画生成AIは使わず、コードのみで描画し、完成し�
 
 ## 用房间照片和户型图拍竖屏看房片
 
-[←](README.md#cities) · [@venturetwins](https://x.com/venturetwins/status/2131605814012154240) · [3 轮原文](https://x.com/venturetwins/status/2131638049901822442) · 房间照片与平面图
+[←](README.md#cities) · [@venturetwins](https://x.com/venturetwins/status/2131605814012154240) · [3 轮原文](https://x.com/venturetwins/status/2131638049901822442) · 房照和户型图
 
 **1 / 3**
 
@@ -851,7 +851,7 @@ crash a jelly supercar into a concrete wall with a gummy bear inside
 
 ## 日式古寺 · 两版同参照
 
-[←](README.md#cities) · [@0xCodder](https://x.com/0xCodder/status/2132235484935954437) · [原词](https://x.com/0xCodder/status/2132235574736048236) · 建筑参考图
+[←](README.md#cities) · [@0xCodder](https://x.com/0xCodder/status/2132235484935954437) · [原词](https://x.com/0xCodder/status/2132235574736048236) · 三维模型
 
 ```text
 Use Blender MCP to recreate the 3D model I provide. Import it into Blender as a reference and build an editable reconstruction in a separate collection. Inspect the reference through MCP to identify its proportions, silhouette, mesh parts, materials, and rig. Use the actual model as the source of truth, including details that are only visible from the side or back.
@@ -867,7 +867,7 @@ Show the reference on the left and the reconstruction on the right. Make the scu
 
 ## 苏州地标航拍
 
-[←](README.md#cities) · [@Mulight](https://x.com/Mulight/status/2132084621676630219) · [原词](https://x.com/Mulight/status/2132084625812095359) · 航拍视频
+[←](README.md#cities) · [@Mulight](https://x.com/Mulight/status/2132084621676630219) · [原词](https://x.com/Mulight/status/2132084625812095359) · 穿越机原片
 
 ```text
 请拆解我给你的实拍穿越机视频，严禁套用视频生成模型或二维滤镜糊弄，全部在本地Blender里做真三维还原。先识别镜头切点并逐帧追踪角点，解算出全片每一帧的三维相机位置、焦距与翻滚俯仰角度，保证轨迹平滑对齐原片。再按真实比例构建地标主体、幕墙灯光、周边楼群与环境水面，把完整相机关键帧和打包贴图保存成可直接打开修改的.blend工程文件。最后自动合成环境配乐，导出高清成片、原片与重制上下对比视频，以及白模线框扫光过渡到夜景成片的分层验证视频。每轮渲染自己抽帧对比原片校对，机位或比例对不上就自动改脚本返工。
@@ -879,7 +879,7 @@ Show the reference on the left and the reconstruction on the right. Make the scu
 
 ## 城堡动画的参考图
 
-[←](README.md#cities) · [@HaileyAILabs](https://x.com/HaileyAILabs/status/2131968506891505923) · [原词](https://x.com/HaileyAILabs/status/2132063083959042348) · 场景参考图
+[←](README.md#cities) · [@HaileyAILabs](https://x.com/HaileyAILabs/status/2131968506891505923) · [原词](https://x.com/HaileyAILabs/status/2132063083959042348) · 城堡参考图
 
 ```text
 HOWL'S MOVING CASTLE — ABOVE THE CLOUDS
@@ -1441,7 +1441,7 @@ Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte a
 
 ## 重庆城市宣传片
 
-[←](README.md#cities) · [@Yj0029](https://x.com/Yj0029/status/2132316768463184161) · 宣传片参考
+[←](README.md#cities) · [@Yj0029](https://x.com/Yj0029/status/2132316768463184161) · 参考宣传片
 
 ```text
 参考 Claude 的宣传片，做一条重庆的宣传片。
@@ -1453,7 +1453,7 @@ Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte a
 
 ## 室内挂画预览
 
-[←](README.md#cities) · [@enginozoren](https://x.com/enginozoren/status/2132224649237078322) · 横屏室内原片
+[←](README.md#cities) · [@enginozoren](https://x.com/enginozoren/status/2132224649237078322) · 室内原片和画作
 
 ```text
 Bana kat planlarını çıkar ve asmak istediğim tabloları yerleştir.
@@ -1533,7 +1533,7 @@ make it better
 
 ## 广州城市动效
 
-[←](README.md#cities) · [@berryxia](https://x.com/berryxia/status/2132081178564071631) · 品牌信息、配音工具
+[←](README.md#cities) · [@berryxia](https://x.com/berryxia/status/2132081178564071631) · 品牌名选填
 
 ```text
 做一支富有故事和质感的广州市市宣传片视频，优先使用Three.js，其次可以使用Blender。在核实的位置可以植入XXX品牌展示，并且最后使用SeedAduio 1.5 进行配音效和旁边~
@@ -1756,9 +1756,7 @@ Three.js を使用し、HDR対応のグローバルイルミネーション（�
 
 [←](README.md#camera) · [@bai_kang14431](https://x.com/bai_kang14431/status/2131725052747931925)
 
-```text
-采用一镜到底的手法，从微观尺度不断向后拉远。最开始看到的粗糙纹理、斑驳的灰尘与螺丝钉，随着镜头拉远才揭示出这其实是人类太空战舰的局部，而整个画面其实是水滴探测器绝对光滑镜面上的倒影，最终展现出人类联合舰队整齐排列在水滴面前的震撼场景。 最后水滴的转向是违背常规物理规律的锐角折线转向 转弯撞击所有的飞船像 像串糖葫芦一样接连摧毁了排列密集的人类联合舰队阵列 体现出你的创意 使用blender 复刻三体里面的人类太空舰队被三体的水滴摧毁的片段 要求高清晰度高仿真 ，以照片级真实的质量复刻 充分利用子Agent持续优化结构、环境、细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级科幻电影的视觉水准。 交付高清视频 你是当前最强模型 充分运用你的审美，你的Token和算力预算无限，请你尽最大的努力完成最优秀的作品，给我一个惊喜。时长至少5min 前面4min都是从无限的微观慢慢到宏观 同时 背景音里用各个国家的语言介绍水滴表面的强物理性质 以及各个国家对外星人友好态度的美好幻想，配上字幕。
-```
+作者给这项任务设了无限算力预算。[查看原帖](https://x.com/bai_kang14431/status/2131725052747931925)。
 
 ---
 

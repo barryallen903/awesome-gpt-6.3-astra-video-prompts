@@ -1,6 +1,6 @@
 # 作品与署名
 
-[← 画廊](README.md) · [更正或移除](https://github.com/barryallen903/awesome-gpt-6-3-astra-video-prompts/issues)
+[← 画廊](README.md) · [更正或移除](https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts/issues)
 
 点作者名看原帖。作者把提示词发在评论里的，点「原词」直达那条回复。「社区整理」来自公开选集，可能和生成时的输入有出入。用到照片、录音或工程文件的镜头，要另备素材。
 

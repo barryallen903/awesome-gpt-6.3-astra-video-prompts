@@ -106,4 +106,4 @@
 
 数据快照为 2026-12-26。这些数字统计的是链接和文档。模型、用时和素材来源以发布者说明为准，未逐项复现。
 
-欢迎通过 [Issues](https://github.com/barryallen903/awesome-gpt-6-3-astra-video-prompts/issues) 补充公开原帖、作者回复或署名更正。请先看[收录规则](CONTRIBUTING.md)。
+欢迎通过 [Issues](https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts/issues) 补充公开原帖、作者回复或署名更正。请先看[收录规则](CONTRIBUTING.md)。

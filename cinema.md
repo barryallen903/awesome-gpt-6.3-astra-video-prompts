@@ -478,7 +478,7 @@ Can you render a 30 second clip of a fighting game where the world is rendered i
 
 ## 把猫咪照片剪成趣味动画
 
-[←](README.md#film) · [@brainyface](https://x.com/brainyface/status/2131769450437226545) · [▶ 20 秒](https://motionvideo.xyz/videos/brainyface-74da8a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/brainyface-74da8a.md) · 照片
+[←](README.md#film) · [@brainyface](https://x.com/brainyface/status/2131769450437226545) · [▶ 20 秒](https://motionvideo.xyz/videos/brainyface-74da8a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/brainyface-74da8a.md) · 猫咪照片
 
 ```text
 i want to see your creativity in producing a video animation that captures the spirit of the photos in a playful 20 second mp4 with animation and graphical effects. please be creative with the way the images are handled and you can use additional graphical elements celebrating "caturday". this will be posted to x/twitter for the 'caturday' theme. if you have any questions let me know before rolling, but you can be as creative as you want. you've got access to python and its libraries, and the 4090 laptop gpu. btw, music and timed sound effects to show off what you're capable of would be great.
@@ -490,7 +490,7 @@ i want to see your creativity in producing a video animation that captures the s
 
 ## YouTube 青春成长动画试播集
 
-[←](README.md#film) · [@cheicolate](https://x.com/cheicolate/status/2131814540878971204) · [▶ 8:40](https://motionvideo.xyz/videos/cheicolate-c48650) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cheicolate-c48650.md) · 试播集资料
+[←](README.md#film) · [@cheicolate](https://x.com/cheicolate/status/2131814540878971204) · [▶ 8:40](https://motionvideo.xyz/videos/cheicolate-c48650) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cheicolate-c48650.md) · 项目背景
 
 ```text
 make a coming of age animation relevant to our project that you think would be cool and give us short series like contents we can run on youtube, think of styles hey arnold, daria, mission hill, etc., before picking the show idea and script for pilot, set up 11 digital twins for CX research between ages of 20-35 backed by real research and data. once you come up with some ideas run it by our twins panel and ask for their opinion on show theme, script, characters, and more. when they sign off and agree on a potential banger, make the pilot.
@@ -709,7 +709,7 @@ Ok mean a video for X against that shows really what Astra 6.3 can do so for exa
 
 ## 宇航员站在发光的传送门前
 
-[←](README.md#film) · [@suandao_island](https://x.com/suandao_island/status/2131895963925324241) · [▶ 12 秒](https://motionvideo.xyz/videos/suandao_island-1b8308) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/suandao_island-1b8308.md) · 云端 Blender
+[←](README.md#film) · [@suandao_island](https://x.com/suandao_island/status/2131895963925324241) · [▶ 12 秒](https://motionvideo.xyz/videos/suandao_island-1b8308) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/suandao_island-1b8308.md) · 云端 Blender · 云渲染插件
 
 ```text
 用我们插件云端算力调用的Blender做一个科幻的风格一位宇航员站在发光传送门前，镜头缓慢推进。
@@ -829,7 +829,7 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 羊群跑过日出的草原
 
-[←](README.md#film) · [@VolkersPlay](https://x.com/VolkersPlay/status/2131688187454214605) · [▶ 10 秒](https://motionvideo.xyz/videos/volkersplay-4998b2) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/volkersplay-4998b2.md) · 参考素材
+[←](README.md#film) · [@VolkersPlay](https://x.com/VolkersPlay/status/2131688187454214605) · [▶ 10 秒](https://motionvideo.xyz/videos/volkersplay-4998b2) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/volkersplay-4998b2.md) · 参考图
 
 ```text
 添付の画像より、羊が草原を走りながら朝陽が昇っていくシーンの動画を生成して。 4K解像度で、長さは10秒。
@@ -841,7 +841,7 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 把动画片头换成原创角色
 
-[←](README.md#film) · [@yaamao](https://x.com/yaamao/status/2131635410149556276) · [▶ 2:14](https://motionvideo.xyz/videos/yaamao-084af8) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yaamao-084af8.md) · 自有角色与参考片
+[←](README.md#film) · [@yaamao](https://x.com/yaamao/status/2131635410149556276) · [▶ 2:14](https://motionvideo.xyz/videos/yaamao-084af8) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yaamao-084af8.md) · 原片换角色
 
 ```text
 この動画のキャラだけ差し替えたMAD作ってみて
@@ -968,7 +968,7 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## 两位动画角色介绍 Astra
 
-[←](README.md#film) · [@negitorogatoooo](https://x.com/negitorogatoooo/status/2131790592191684979) · [▶ 原片](https://motionvideo.xyz/videos/negitorogatoooo-68e897) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/negitorogatoooo-68e897.md) · 角色素材
+[←](README.md#film) · [@negitorogatoooo](https://x.com/negitorogatoooo/status/2131790592191684979) · [▶ 原片](https://motionvideo.xyz/videos/negitorogatoooo-68e897) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/negitorogatoooo-68e897.md) · 双人设定图
 
 ```text
 6.3 Astra超高指定で二人のキャラシート読み込んで6.3 Astraを紹介する２Dアニメを作って。１分～２分くらいで。台本やらなんやかんやはよく分らんしめんどうだから全部任せる！あとは頼む！
@@ -1004,7 +1004,7 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## Eggo的表情与动作练习
 
-[←](README.md#film) · [@johnlindquist](https://x.com/johnlindquist/status/2131478088290836577) · [▶ 原片](https://motionvideo.xyz/videos/johnlindquist-e0a5ea) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/johnlindquist-e0a5ea.md) · 角色素材
+[←](README.md#film) · [@johnlindquist](https://x.com/johnlindquist/status/2131478088290836577) · [▶ 原片](https://motionvideo.xyz/videos/johnlindquist-e0a5ea) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/johnlindquist-e0a5ea.md) · 角色设定
 
 ```text
 Explore Eggo's animation and emotional range
@@ -1052,7 +1052,7 @@ Explore Eggo's animation and emotional range
 
 ## 为角色拍一支出场短片
 
-[←](README.md#film) · [@Author_COTD](https://x.com/Author_COTD/status/2131710649449460142) · [▶ 原片](https://motionvideo.xyz/videos/author_cotd-389740) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/author_cotd-389740.md) · 角色素材
+[←](README.md#film) · [@Author_COTD](https://x.com/Author_COTD/status/2131710649449460142) · [▶ 原片](https://motionvideo.xyz/videos/author_cotd-389740) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/author_cotd-389740.md) · 角色图
 
 ```text
 このキャラのカッコいいショートムービーを作って。

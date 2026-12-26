@@ -6,7 +6,7 @@
 
 ## 一暂停就消失的奔马
 
-[←](README.md#motion) · [@kloss_xyz](https://x.com/kloss_xyz/status/2131917480549634217) · [▶ 16 秒](https://motionvideo.xyz/videos/kloss_xyz-40c62c) · [反推词 1](https://x.com/kloss_xyz/status/2131917609637675395) [反推词 2](https://x.com/SteveKBark/status/2131402499508896144) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kloss_xyz-40c62c.md) · 参考视频 · [飞鸟参考片](https://x.com/SteveKBark/status/2131402499508896144)
+[←](README.md#motion) · [@kloss_xyz](https://x.com/kloss_xyz/status/2131917480549634217) · [▶ 16 秒](https://motionvideo.xyz/videos/kloss_xyz-40c62c) · [反推词 1](https://x.com/kloss_xyz/status/2131917609637675395) [反推词 2](https://x.com/SteveKBark/status/2131402499508896144) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kloss_xyz-40c62c.md) · [飞鸟参考片](https://x.com/SteveKBark/status/2131402499508896144) · 参考视频
 
 ```text
 Make an incredibly beautiful, dynamic, premium, stunning and elegant 15–30 second motion graphics reel using motion-defined form perception, in the exact perceptual manner demonstrated in the attached reference video.
@@ -230,7 +230,7 @@ Look at the painting at full size and at the progress frames yourself. Keep impr
 
 ## 从手绘延时到三维图层拆解
 
-[←](README.md#motion) · [@toyxyz3](https://x.com/toyxyz3/status/2131669576094249384) · [▶ 20 秒](https://motionvideo.xyz/videos/toyxyz3-f6daa7) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/toyxyz3-f6daa7.md) · 参考图
+[←](README.md#motion) · [@toyxyz3](https://x.com/toyxyz3/status/2131669576094249384) · [▶ 20 秒](https://motionvideo.xyz/videos/toyxyz3-f6daa7) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/toyxyz3-f6daa7.md) · 原图
 
 ```text
 Create a timelapse video showing how this image would be drawn by hand, following the correct and realistic drawing process from start to finish.
@@ -481,7 +481,7 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 手绘稲沢歩実的啦啦队造型
 
-[←](README.md#motion) · [@Februar_dd](https://x.com/Februar_dd/status/2131772714818142470) · [▶ 原片](https://motionvideo.xyz/videos/februar_dd-2e6589) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/februar_dd-2e6589.md)
+[←](README.md#motion) · [@Februar_dd](https://x.com/Februar_dd/status/2131772714818142470) · [▶ 原片](https://motionvideo.xyz/videos/februar_dd-2e6589) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/februar_dd-2e6589.md) · 绘画参考片
 
 ```text
 まず画像生成で稲沢歩実のチア衣装の膝から上のイラストを生成してください。画像はCFGが高過ぎない、線のすっきりした画像です。次に、その画像を手書きした場合のタイムラプス動画を、実際の動画を参考に正しい順序で描画した動画を作ってください
@@ -493,7 +493,7 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 从白纸到肖像的逐笔延时
 
-[←](README.md#motion) · [@Rieizo](https://x.com/Rieizo/status/2131702208576237673) · [▶ 原片](https://motionvideo.xyz/videos/rieizo-8ecf8e) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rieizo-8ecf8e.md) · 肖像参考
+[←](README.md#motion) · [@Rieizo](https://x.com/Rieizo/status/2131702208576237673) · [▶ 原片](https://motionvideo.xyz/videos/rieizo-8ecf8e) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rieizo-8ecf8e.md) · 参考图
 
 ```text
 添付画像をお手本に、白紙からデジタルブラシで絵を描き、その制作過程をタイムラプス動画にしてください。
@@ -537,7 +537,7 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 让原图慢慢变成水彩画
 
-[←](README.md#motion) · [@glum_ai](https://x.com/glum_ai/status/2131984131949314233) · [▶ 15 秒](https://motionvideo.xyz/videos/glum_ai-d82bcc) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/glum_ai-d82bcc.md) · 参考图
+[←](README.md#motion) · [@glum_ai](https://x.com/glum_ai/status/2131984131949314233) · [▶ 15 秒](https://motionvideo.xyz/videos/glum_ai-d82bcc) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/glum_ai-d82bcc.md) · 原图
 
 ```text
 この画像をスタートにして水彩画に変わっていく
@@ -574,7 +574,7 @@ Create a self-contained HTML file with a 2D SVG animation of a pelican riding a 
 
 ## 分十二层还原一幅画的手绘过程
 
-[←](README.md#motion) · [@EvoLinkAi](https://x.com/EvoLinkAi/status/2131901922080686496) · [▶ 原片](https://motionvideo.xyz/videos/evolinkai-de3b99) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/evolinkai-de3b99.md) · 参考画作
+[←](README.md#motion) · [@EvoLinkAi](https://x.com/EvoLinkAi/status/2131901922080686496) · [▶ 原片](https://motionvideo.xyz/videos/evolinkai-de3b99) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/evolinkai-de3b99.md) · 原图
 
 ```text
 create a timelapse video showing the drawing process as if that image were being drawn by hand, in the exact correct order.
@@ -586,7 +586,7 @@ create a timelapse video showing the drawing process as if that image were being
 
 ## 把照片变成日漫手绘延时
 
-[←](README.md#motion) · [@derek_wall90176](https://x.com/derek_wall90176/status/2131715381563965706) · [▶ 原片](https://motionvideo.xyz/videos/derek_wall90176-dbd3ce) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/derek_wall90176-dbd3ce.md) · 参考照片
+[←](README.md#motion) · [@derek_wall90176](https://x.com/derek_wall90176/status/2131715381563965706) · [▶ 原片](https://motionvideo.xyz/videos/derek_wall90176-dbd3ce) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/derek_wall90176-dbd3ce.md) · 上传照片
 
 ```text
 请你根据我给你的图片内容，首先，转换成日式动漫风格的平面图片。然后，制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。
@@ -647,7 +647,7 @@ Use the Firefly MCP to generate three sound effects: a deep cinematic boom, a gl
 
 ## 从深夜到清晨的像素便利店
 
-[←](README.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131973104763310367) · [▶ 4:00](https://motionvideo.xyz/videos/mmmryo-e91519) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-e91519.md) · 歌词和音频 · ACE Music v1 Flash
+[←](README.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131973104763310367) · [▶ 4:00](https://motionvideo.xyz/videos/mmmryo-e91519) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-e91519.md) · ACE Music v1 Flash · 歌词和音频
 
 ```text
 Lo-FiなMVを作って。不可思議が多い街の話し。夜から朝にかけての物語。シーンはコンビニの中から外、駅などに移っていくけど、最後のサビでコンビニの中に戻る。フォントの選択にこだわって。ゆるい雰囲気を残す。
@@ -685,7 +685,7 @@ $x-video
 
 ## 凌晨便利店和车站的都市怪谈
 
-[←](README.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131985524554617152) · [▶ 3:09](https://motionvideo.xyz/videos/mmmryo-d13dda) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-d13dda.md) · 歌词和音频 · UK Garage
+[←](README.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131985524554617152) · [▶ 3:09](https://motionvideo.xyz/videos/mmmryo-d13dda) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-d13dda.md) · UK Garage · 歌曲和歌词
 
 ```text
 この曲でMVを作って。
@@ -781,7 +781,7 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 优雅角色唱起蹩脚小诗
 
-[←](README.md#music) · [@a2see](https://x.com/a2see/status/2131701043000119735) · [▶ 原片](https://motionvideo.xyz/videos/a2see-6fd3b6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/a2see-6fd3b6.md) · 角色素材
+[←](README.md#music) · [@a2see](https://x.com/a2see/status/2131701043000119735) · [▶ 原片](https://motionvideo.xyz/videos/a2see-6fd3b6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/a2see-6fd3b6.md) · 三张参考图
 
 ```text
 1-2枚目のキャラで、3枚目のような残念ポエムの歌とMVを作ってほしい。残念ポエムは画像の文章を使用しないでゼロから考えてください。コンセプトとしては「この可愛いくて優雅な雰囲気をまとったキャラクターがやってることや考えてることは割と残念でそこがほほえましい」というところを狙いたいです。
@@ -805,7 +805,7 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 给现成的 Suno 歌曲配画面
 
-[←](README.md#music) · [@wilsonJin2025](https://x.com/wilsonJin2025/status/2131991495309930875) · [▶ 5:00](https://motionvideo.xyz/videos/wilsonjin2025-fe0008) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wilsonjin2025-fe0008.md) · 自备歌曲
+[←](README.md#music) · [@wilsonJin2025](https://x.com/wilsonJin2025/status/2131991495309930875) · [▶ 5:00](https://motionvideo.xyz/videos/wilsonjin2025-fe0008) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wilsonjin2025-fe0008.md) · 歌曲文件
 
 ```text
 你能帮我给这首歌做个 MV 吗？
@@ -829,7 +829,7 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 为个人喜好定制一支 MV
 
-[←](README.md#music) · [@j_aiel](https://x.com/j_aiel/status/2131749953773224077) · [▶ 1:39](https://motionvideo.xyz/videos/j_aiel-4be241) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/j_aiel-4be241.md) · 个人偏好
+[←](README.md#music) · [@j_aiel](https://x.com/j_aiel/status/2131749953773224077) · [▶ 1:39](https://motionvideo.xyz/videos/j_aiel-4be241) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/j_aiel-4be241.md) · 音乐偏好
 
 ```text
 僕の好きそうな音楽とMV作って
@@ -841,7 +841,7 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 跟着 Suno 歌曲拍日漫 MV
 
-[←](README.md#music) · [@REd8358](https://x.com/REd8358/status/2131902168026497205) · [▶ 原片](https://motionvideo.xyz/videos/red8358-67f8db) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/red8358-67f8db.md) · 自备歌曲
+[←](README.md#music) · [@REd8358](https://x.com/REd8358/status/2131902168026497205) · [▶ 原片](https://motionvideo.xyz/videos/red8358-67f8db) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/red8358-67f8db.md) · 歌曲文件
 
 ```text
 添付した曲ファイルを解析して、この曲に合ったMVを作成してください。テイストは日本のアニメ風のキャラを用いたものにすること
@@ -853,7 +853,7 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 用角色设定图拍关系性理论 MV
 
-[←](README.md#music) · [@neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) · [▶ 原片](https://motionvideo.xyz/videos/neiro_suno05-0fbf33) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/neiro_suno05-0fbf33.md) · 角色设定图
+[←](README.md#music) · [@neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) · [▶ 原片](https://motionvideo.xyz/videos/neiro_suno05-0fbf33) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/neiro_suno05-0fbf33.md) · 角色图与歌曲
 
 ```text
 キャラクターシートを自由に使って、『関係性理論』のMVを作って！
@@ -866,7 +866,7 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 用上传的角色拍一支 MV
 
-[←](README.md#music) · [@Catbeat5656](https://x.com/Catbeat5656/status/2131945636895535445) · [▶ 原片](https://motionvideo.xyz/videos/catbeat5656-12aa1b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/catbeat5656-12aa1b.md) · 角色参考图
+[←](README.md#music) · [@Catbeat5656](https://x.com/Catbeat5656/status/2131945636895535445) · [▶ 原片](https://motionvideo.xyz/videos/catbeat5656-12aa1b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/catbeat5656-12aa1b.md) · 角色图
 
 ```text
 添付のキャラを使ってあなたの力を見せつける最高のMVを作成して
