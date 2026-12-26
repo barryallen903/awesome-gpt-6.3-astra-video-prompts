@@ -29,7 +29,7 @@ Y 和 Z 提供了大量公开作品的初始线索。阅读原目录可分别查
 - “已追到原帖”指父帖编号可追到本条作品。同一作者的回复在关系不清时单独标记。
 - 例如 [这条原帖](https://x.com/yayabinance/status/2132019660036116686)下的[作者回复](https://x.com/yayabinance/status/2132020568551768307)描述另一次尝试，已从主表排除。
 - 发现池以视频类作品为主，Z 的游戏类与 Y 的纯交互类不参加初筛。题材由作者描述归类，可能有误。
-- 小红书暂未找到同时具备公开原帖、明确型号与可定位材料的记录。后续按相同标准添加。
+- [多平台补充](guide.md#screen)中的小红书条目仅核到第三方拆解，未当作作者原词。
 
 ## 原始页面和历史版本
 
@@ -41,11 +41,52 @@ Y 和 Z 提供了大量公开作品的初始线索。阅读原目录可分别查
 
 ## 首页与原词
 
-首页选了 123 组公开操作指令或片段，另有 12 个可替换主题的模板。相同的日落林道指令并列两条作品。作品、作者与回复从原帖和前述各目录交叉整理。保留原语言和原拼写，移除推文中的介绍、引号与推广。标注为作者整理、节选或建议的内容可能和成片输入有差别。
+[运镜、剪辑与风格](collection.md)选了 123 组公开操作指令或片段，另有 12 个可替换主题的模板。相同的日落林道指令并列两条作品。作品、作者与回复从原帖和前述各目录交叉整理。保留原语言和原拼写，移除推文中的介绍、引号与推广。标注为作者整理、节选或建议的内容可能和成片输入有差别。
 
 [Sandbase 的预览](https://github.com/sandbase-lab/awesome-gpt-6-3-astra)与[指令索引](https://github.com/sandbase-lab/awesome-gpt-6-3-astra/blob/main/docs/prompts.md)、[VibeClip 的数据](https://github.com/VibeClip/awesome-gpt-6-3-astra/blob/main/data/cases.json)、[JackChen 的作品集](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender)、[熠辉的案例页](https://github.com/yihui-dev/awesome-gpt-astra-6-3)与原帖封面帮助定位作品。预览是外链，部分是动图，加载情况取决于来源。界面布局参考熠辉的 [Gemini](https://github.com/yihui-dev/awesome-gemini4-argon-videos) 与 [Opus](https://github.com/yihui-dev/awesome-opus5-5-videos) 画廊。
 
 文字、视频和预览的权利归各自作者。原作者如需调整署名、移除条目或更新链接，请[在此留言](https://github.com/barryallen903/awesome-gpt-6-3-astra-video-prompts/issues)。复制前请检查提示词中涉及的文件、工具和耗时，按自己的环境替换。
+
+<a id="motionvideo"></a>
+
+## 电影、三维与动效的文字从哪来
+
+[画廊](gallery.md)收录 231 个作品帖。以 [MotionVideo 的公开目录](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design)为线索，保留每条作品的发帖账号、原帖、预览、公开文字和整理页。按帖子编号去重，另排除和首批案例文字完全一致的指令。一条作品的多轮输入分别放进代码框，整组只计一次。
+
+- **提示词原文** 表示收录的文字能在发帖正文中逐字找到。这个分区有 87 条。它不能证明作者没有使用其他输入。
+- **项目原词** 表示原帖指向项目文档，按其中的指令核对，忽略 Markdown 排版。
+- **社区收录** 和 **多轮记录** 保留公开整理稿中的语言、拼写和段落，未全部追到作者的回复。序号移至代码框外。反推练习另标。
+- 标出来的秒数来自公开视频记录，取近似值。创作要求中写的秒数、分辨率、工具不等同于成片检测值。带素材的任务需要另备图片、音频或项目。创作者使用的插件、渲染和模型可能产生费用。
+- 不同页面可能引用同一作品，目录、项目资料和案例请勿相加。封面为外链，不打包他人视频。发布账号未必是每个环节的创作者。
+
+### MotionVideo 项目许可
+
+[上游许可](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/LICENSE)适用于该项目分发的材料。第三方作品、音乐、品牌和原始素材的使用条件请向各自权利人确认。
+
+MIT License
+
+Copyright (c) 2026 MotionVideo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This license covers the list (README structure, data and scripts). The
+videos, prompts and post text it links to belong to their creators.
 
 <a id="anstap"></a>
 
