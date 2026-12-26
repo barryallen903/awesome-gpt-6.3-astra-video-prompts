@@ -1,14 +1,12 @@
 # GPT-6.3 Astra · 剪辑与视觉设计
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2131584861492089278"></a>
 
 ## 给模型拍一支自我介绍
 
-[← 画廊](README.md#brand) · [@Mayuu_France](https://x.com/Mayuu_France/status/2131584861492089278) · [▶ 作品](https://x.com/Mayuu_France/status/2131584861492089278)
-
-**提示词原文**
+[←](README.md#brand) · [@Mayuu_France](https://x.com/Mayuu_France/status/2131584861492089278)
 
 ```text
 You are GPT-6.3 Astra.
@@ -32,23 +30,17 @@ Do not ask me any questions. Do not just describe your vision. Build it, render 
 Surprise me.
 ```
 
-[↑ 返回品牌与界面](README.md#brand)
-
 ---
 
 <a id="p-2131581548998840666"></a>
 
 ## 100KB 以内的单文件创作
 
-[← 画廊](README.md#brand) · [@gabrielchua](https://x.com/gabrielchua/status/2131581548998840666) · [▶ 作品](https://x.com/gabrielchua/status/2131581548998840666)
-
-**提示词原文**
+[←](README.md#brand) · [@gabrielchua](https://x.com/gabrielchua/status/2131581548998840666)
 
 ```text
 Without any skills/imagegen/referencing old chats, create the coolest visual you can create in a single HTML file <100KB
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -56,15 +48,11 @@ Without any skills/imagegen/referencing old chats, create the coolest visual you
 
 ## 界面工具链对比
 
-[← 画廊](README.md#brand) · [@vikktorrrre](https://x.com/vikktorrrre/status/2135358567465013699) · [▶ 14 秒](https://x.com/vikktorrrre/status/2135358567465013699) · [原词出处](https://x.com/vikktorrrre/status/2135358799720411338)
-
-**提示词原文**　Appllama MCP 与技能文件
+[←](README.md#brand) · [@vikktorrrre](https://x.com/vikktorrrre/status/2135358567465013699) · [原词](https://x.com/vikktorrrre/status/2135358799720411338) · Appllama MCP 与技能文件
 
 ```text
 using appllama mcp & app design skills, build a welcome screen that features liquid glass displacement inspired by wabi. (input additional theme details)
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -72,9 +60,7 @@ using appllama mcp & app design skills, build a welcome screen that features liq
 
 ## 虚构产品发布会
 
-[← 画廊](README.md#brand) · [@just_nikhil01](https://x.com/just_nikhil01/status/2132100460861628887) · [▶ 20 秒](https://x.com/just_nikhil01/status/2132100460861628887) · [原词出处](https://x.com/just_nikhil01/status/2132185382108442897)
-
-**提示词原文**　参考发布片
+[←](README.md#brand) · [@just_nikhil01](https://x.com/just_nikhil01/status/2132100460861628887) · [原词](https://x.com/just_nikhil01/status/2132185382108442897) · 参考发布片
 
 ```text
 I want you to make a launch video for Claude Opus 5.6, their hypothetical next frontier model. The video should have the exact same duration as the reference video and follow a very similar pattern, structure, and pacing.
@@ -90,39 +76,29 @@ Overall, it should look and feel like an actual Claude launch video, not a gener
 And yeah, try to make it fast without compromising the quality.
 ```
 
-[↑ 返回品牌与界面](README.md#brand)
-
 ---
 
 <a id="p-2131674156655951949"></a>
 
-## 桌面系统作品集
+## Omarchy 宣传片 · 指定代码
 
-[← 画廊](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131674156655951949) · [▶ 30 秒](https://x.com/tcballard/status/2131674156655951949) · [原词出处](https://x.com/tcballard/status/2131721642850279834)
-
-**提示词原文**　矢量图形
+[←](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131674156655951949) · [原词](https://x.com/tcballard/status/2131721642850279834) · 矢量图形
 
 ```text
 make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. It should be focused on Omarchy and use the official SVG. Make it in code.
 ```
 
-[↑ 返回品牌与界面](README.md#brand)
-
 ---
 
 <a id="p-2131486801106002023"></a>
 
-## 桌面系统开场片
+## Omarchy 宣传片 · 开放工具
 
-[← 画廊](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131486801106002023) · [▶ 30 秒](https://x.com/tcballard/status/2131486801106002023) · [原词出处](https://x.com/tcballard/status/2131486848061214883)
-
-**提示词原文**　矢量素材
+[←](README.md#brand) · [@tcballard](https://x.com/tcballard/status/2131486801106002023) · [原词](https://x.com/tcballard/status/2131486848061214883) · 矢量素材
 
 ```text
 make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. It should be focused on Omarchy and use the official SVG
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -130,15 +106,11 @@ make a dynamic 30-second motion graphics video that shows what an incredible mot
 
 ## 六版网页视觉
 
-[← 画廊](README.md#brand) · [@hadi_hlk](https://x.com/hadi_hlk/status/2131528580433866837) · [▶ 32 秒](https://x.com/hadi_hlk/status/2131528580433866837) · [原词出处](https://x.com/hadi_hlk/status/2131528753075662988)
-
-**提示词原文**
+[←](README.md#brand) · [@hadi_hlk](https://x.com/hadi_hlk/status/2131528580433866837) · [原词](https://x.com/hadi_hlk/status/2131528753075662988)
 
 ```text
 Build the design below on the canvas, then stop only when you are sure it is finished.  Design the hero section of the home page for Meridian, a protocol for settling payments between chains in under two seconds. Validators stake to secure it; fees are a flat 0.03%. Audited three times; $2.1 billion settled so far.  Frame: one frame named "Hero", exactly 1440 × 900 px: the first screen a visitor sees, navigation included. Design only this hero, not the rest of the page.  The site is a crypto / web3 protocol. Make it look like the best work in that category today, and make it unmistakably Meridian's own rather than a template.  Write all copy yourself; invent any names; no real company names or logos. No external images: draw any imagery yourself with inline SVG or CSS, or use a three.js behavior for one object (read the behaviors usage topic first; seek(0) must draw a finished still). Look at your previews, judge them honestly, and keep refining until you are sure.
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -146,15 +118,11 @@ Build the design below on the canvas, then stop only when you are sure it is fin
 
 ## 理财产品界面
 
-[← 画廊](README.md#brand) · [@freddyfvng](https://x.com/freddyfvng/status/2135519407141224744) · [▶ 15 秒](https://x.com/freddyfvng/status/2135519407141224744)
-
-**对照测试**
+[←](README.md#brand) · [@freddyfvng](https://x.com/freddyfvng/status/2135519407141224744) · 对照测试
 
 ```text
 a finance app that gets gen z excited, express in your own creativity
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -162,15 +130,11 @@ a finance app that gets gen z excited, express in your own creativity
 
 ## 纯代码数码广告
 
-[← 画廊](README.md#brand) · [@mr_mofun](https://x.com/mr_mofun/status/2132144531709874258) · [▶ 38 秒](https://x.com/mr_mofun/status/2132144531709874258)
-
-**提示词原文**
+[←](README.md#brand) · [@mr_mofun](https://x.com/mr_mofun/status/2132144531709874258)
 
 ```text
 用纯代码生成一支 Apple 风格的宣传片
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -178,15 +142,11 @@ a finance app that gets gen z excited, express in your own creativity
 
 ## 个人简介动效
 
-[← 画廊](README.md#brand) · [@baran__robin](https://x.com/baran__robin/status/2131832887301329112) · [▶ 30 秒](https://x.com/baran__robin/status/2131832887301329112)
-
-**提示词原文**
+[←](README.md#brand) · [@baran__robin](https://x.com/baran__robin/status/2131832887301329112)
 
 ```text
 Introduce yourself to the world and show what you can do.
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -194,15 +154,11 @@ Introduce yourself to the world and show what you can do.
 
 ## 冰咖啡广告
 
-[← 画廊](README.md#brand) · [@shenfanlaogou](https://x.com/shenfanlaogou/status/2131550071242281022) · [▶ 15 秒](https://x.com/shenfanlaogou/status/2131550071242281022)
-
-**提示词原文**
+[←](README.md#brand) · [@shenfanlaogou](https://x.com/shenfanlaogou/status/2131550071242281022)
 
 ```text
 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》
 ```
-
-[↑ 返回品牌与界面](README.md#brand)
 
 ---
 
@@ -268,15 +224,11 @@ Output a table (time, words, voice, face, score), then the top 3 moments.
 
 ## 中美航天双短片
 
-[← 画廊](README.md#edit) · [@objboya](https://x.com/objboya/status/2131615851174412378) · [▶ 作品](https://video.twimg.com/amplify_video/2131615227892400128/vid/avc1/1920x1080/hTwgQgKCeDJSxZ67.mp4)
-
-**提示词原文**
+[←](README.md#edit) · [@objboya](https://x.com/objboya/status/2131615851174412378) · [▶ 原片](https://video.twimg.com/amplify_video/2131615227892400128/vid/avc1/1920x1080/hTwgQgKCeDJSxZ67.mp4)
 
 ```text
 帮我生成两段30秒的关于Space X和中国航天的超级逼真的记录短片,不得剪辑往上的视频,自主生成
 ```
-
-[↑ 返回解说与剪辑](README.md#edit)
 
 ---
 
@@ -388,15 +340,11 @@ Rules
 
 ## 乐谱画面同步
 
-[← 画廊](README.md#edit) · [@nu__cappella](https://x.com/nu__cappella/status/2131679480427184314) · [▶ 47 秒](https://x.com/nu__cappella/status/2131679480427184314)
-
-**提示词原文**　演奏视频
+[←](README.md#edit) · [@nu__cappella](https://x.com/nu__cappella/status/2131679480427184314) · 演奏视频
 
 ```text
 この動画に楽譜をつけて
 ```
-
-[↑ 返回解说与剪辑](README.md#edit)
 
 ---
 
@@ -404,15 +352,11 @@ Rules
 
 ## 注意力机制图解
 
-[← 画廊](README.md#edit) · [@omarsar0](https://x.com/omarsar0/status/2131836634903801925) · [▶ 235 秒](https://x.com/omarsar0/status/2131836634903801925)
-
-**提示词原文**
+[←](README.md#edit) · [@omarsar0](https://x.com/omarsar0/status/2131836634903801925)
 
 ```text
 Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs. Get extremely creative with the animations, but I need something that's intuitive and helps explain the concepts.
 ```
-
-[↑ 返回解说与剪辑](README.md#edit)
 
 ---
 
@@ -420,15 +364,11 @@ Create me a visual video explainer with insane animations that explains the atte
 
 ## 技术奇点主题剪辑
 
-[← 画廊](README.md#edit) · [@1337isnot1337](https://x.com/1337isnot1337/status/2131622011835154889) · [▶ 24 秒](https://x.com/1337isnot1337/status/2131622011835154889)
-
-**提示词原文**
+[←](README.md#edit) · [@1337isnot1337](https://x.com/1337isnot1337/status/2131622011835154889)
 
 ```text
 make a cool e/acc or singularity edit for x, very high temperature.
 ```
-
-[↑ 返回解说与剪辑](README.md#edit)
 
 ---
 
@@ -436,9 +376,7 @@ make a cool e/acc or singularity edit for x, very high temperature.
 
 ## 一句问候的开场动效
 
-[← 画廊](README.md#motion) · [@gabrielchua](https://x.com/gabrielchua/status/2131510090822029437) · [▶ 64 秒](https://media.skillry.dev/gpt-astra-6-3/gabrielchua-029437/video.27702c946a7d.mp4) · [原词出处](https://x.com/gabrielchua/status/2131510093833531459)
-
-**提示词原文**
+[←](README.md#motion) · [@gabrielchua](https://x.com/gabrielchua/status/2131510090822029437) · [▶ 1:04](https://media.skillry.dev/gpt-astra-6-3/gabrielchua-029437/video.27702c946a7d.mp4) · [原词](https://x.com/gabrielchua/status/2131510093833531459)
 
 ```text
 You are GPT-6.3 Astra. It’s time to say hello to the world.
@@ -450,23 +388,17 @@ Do not use ImageGen, skills, or past chats. No on-screen text except “GPT-6.3 
 You have complete creative freedom and can use multiple agents. Surprise me.
 ```
 
-[↑ 返回音画与动效](README.md#motion)
-
 ---
 
 <a id="p-2131492057311314319"></a>
 
 ## 用动效做自我介绍
 
-[← 画廊](README.md#motion) · [@lepadphone](https://x.com/lepadphone/status/2131492057311314319) · [▶ 16 秒](https://x.com/lepadphone/status/2131492057311314319) · [原词出处](https://x.com/lepadphone/status/2131494379319914683)
-
-**提示词原文**
+[←](README.md#motion) · [@lepadphone](https://x.com/lepadphone/status/2131492057311314319) · [原词](https://x.com/lepadphone/status/2131494379319914683)
 
 ```text
 Please create a motion graphics video that introduces you in a super coooooool way.
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -474,15 +406,11 @@ Please create a motion graphics video that introduces you in a super coooooool w
 
 ## 歌词跟着曲子走
 
-[← 画廊](README.md#motion) · [@offdatopmusic](https://x.com/offdatopmusic/status/2131621835028705643) · [▶ 作品](https://video.twimg.com/amplify_video/2131621805026918400/vid/avc1/720x1280/FV-rKmeykWOeQ29l.mp4)
-
-**提示词原文**　歌曲素材
+[←](README.md#motion) · [@offdatopmusic](https://x.com/offdatopmusic/status/2131621835028705643) · [▶ 原片](https://video.twimg.com/amplify_video/2131621805026918400/vid/avc1/720x1280/FV-rKmeykWOeQ29l.mp4) · 歌曲素材
 
 ```text
 曲に合わせてリリックビデオを作って
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -490,15 +418,11 @@ Please create a motion graphics video that introduces you in a super coooooool w
 
 ## 金色粒子聚成文字
 
-[← 画廊](README.md#motion) · [@maxifirtman](https://x.com/maxifirtman/status/2131574080411161073) · [▶ 48 秒](https://media.skillry.dev/gpt-astra-6-3/maxifirtman-161073/video.c3af0367e892.mp4)
-
-**提示词原文**　互动页面
+[←](README.md#motion) · [@maxifirtman](https://x.com/maxifirtman/status/2131574080411161073) · [▶ 48 秒](https://media.skillry.dev/gpt-astra-6-3/maxifirtman-161073/video.c3af0367e892.mp4) · 互动页面
 
 ```text
 Hacé un video que sorprenda a alguien que no cree que vos tengas algo distinto. Esmerate, es tu última oportunidad de convencer
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -506,15 +430,11 @@ Hacé un video que sorprenda a alguien que no cree que vos tengas algo distinto.
 
 ## 开放式动画任务
 
-[← 画廊](README.md#motion) · [@bdmarotta](https://x.com/bdmarotta/status/2131567982744903925) · [▶ 作品](https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4)
-
-**提示词原文**
+[←](README.md#motion) · [@bdmarotta](https://x.com/bdmarotta/status/2131567982744903925) · [▶ 原片](https://video.twimg.com/amplify_video/2131567881817108480/vid/avc1/2160x1080/wPca4lEfsvlMrIKd.mp4)
 
 ```text
 make an experimental animation. your choice on content. just show me the wildest and most interesting limits of what you can do
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -522,9 +442,7 @@ make an experimental animation. your choice on content. just show me the wildest
 
 ## 二十四节气与水墨
 
-[← 画廊](README.md#motion) · [@bit_sister](https://x.com/bit_sister/status/2132452404050510251) · [▶ 72 秒](https://x.com/bit_sister/status/2132452404050510251) · [原词出处](https://x.com/bit_sister/status/2132685849292914987)
-
-**提示词原文**　事先完成的节气网页
+[←](README.md#motion) · [@bit_sister](https://x.com/bit_sister/status/2132452404050510251) · [原词](https://x.com/bit_sister/status/2132685849292914987) · 事先完成的节气网页
 
 ```text
 将刚刚制作的二十四节气网页，重新演绎成一部具有东方美学的动态艺术短片。
@@ -541,17 +459,13 @@ make an experimental animation. your choice on content. just show me the wildest
 充分发挥你的审美、编程和创意能力，让最终作品达到中国传统文化宣传片的视觉水准。
 ```
 
-[↑ 返回音画与动效](README.md#motion)
-
 ---
 
 <a id="p-2131732711031402751"></a>
 
 ## 把插画变成绘画延时
 
-[← 画廊](README.md#motion) · [@lkzxst](https://x.com/lkzxst/status/2131732711031402751) · [▶ 40 秒](https://x.com/lkzxst/status/2131732711031402751) · [原词出处](https://x.com/lkzxst/status/2131732764902703142)
-
-**提示词原文**　一张插画
+[←](README.md#motion) · [@lkzxst](https://x.com/lkzxst/status/2131732711031402751) · [原词](https://x.com/lkzxst/status/2131732764902703142) · 一张插画
 
 ```text
 Do NOT generate a new image. Use my uploaded anime illustration as the exact, pixel-perfect final artwork, and programmatically create a 40-second, 60fps MP4 digital painting timelapse (speedpaint) video showing a realistic human artist drawing this exact illustration from scratch.
@@ -569,17 +483,13 @@ Layer Pipeline (No linear top-to-bottom wipes):
 5. Final Hold (38s-40s): Smoothly reset rotation to 0° and zoom to 100%, holding on the exact original uploaded image for 2s.
 ```
 
-[↑ 返回音画与动效](README.md#motion)
-
 ---
 
 <a id="p-2132081812608626897"></a>
 
 ## 水墨龙的两版对照
 
-[← 画廊](README.md#motion) · [@j4kcdq](https://x.com/j4kcdq/status/2132081812608626897) · [▶ 20 秒](https://x.com/j4kcdq/status/2132081812608626897) · [原词出处](https://x.com/j4kcdq/status/2132081861631598629)
-
-**提示词原文**
+[←](README.md#picks) · [@j4kcdq](https://x.com/j4kcdq/status/2132081812608626897) · [原词](https://x.com/j4kcdq/status/2132081861631598629)
 
 ```text
 请制作一部极具东方美学的中国水墨巨龙动画，片名《墨龙》，时长20秒，16:9横屏，4K超高清，60FPS，电影级镜头语言。
@@ -833,23 +743,17 @@ MP4视频格式。
 完整音画同步。
 ```
 
-[↑ 返回音画与动效](README.md#motion)
-
 ---
 
 <a id="p-2133570126788141478"></a>
 
 ## 音乐节舞台和灯光
 
-[← 画廊](README.md#motion) · [@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2133570126788141478) · [▶ 24 秒](https://x.com/ivanka_humeniuk/status/2133570126788141478)
-
-**提示词原文**　Blender、Suno
+[←](README.md#motion) · [@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2133570126788141478) · Blender、Suno
 
 ```text
 Create an original club track in Suno with an addictive hook. Come up with your own concept for a 3D festival stage show in Blender. Dark luxury aesthetics, chrome, cinematic lighting. Synchronize every movement with the beat. Surprise me with unexpected transformations on the drop. Render in 4K.
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -857,15 +761,11 @@ Create an original club track in Suno with an addictive hook. Come up with your 
 
 ## 运动中的猎豹错觉
 
-[← 画廊](README.md#motion) · [@manxlab](https://x.com/manxlab/status/2132352285275763052) · [▶ 15 秒](https://x.com/manxlab/status/2132352285275763052)
-
-**提示词原文**　多次尝试
+[←](README.md#motion) · [@manxlab](https://x.com/manxlab/status/2132352285275763052) · 多次尝试
 
 ```text
 Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -873,9 +773,7 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 
 ## 代码歌词动效
 
-[← 画廊](README.md#motion) · [@kabumaru555](https://x.com/kabumaru555/status/2131914929280332130) · [▶ 240 秒](https://x.com/kabumaru555/status/2131914929280332130)
-
-**提示词原文**　已有音频与素材文件夹
+[←](README.md#motion) · [@kabumaru555](https://x.com/kabumaru555/status/2131914929280332130) · 已有音频与素材文件夹
 
 ```text
 フォルダ内の曲と素材から、全尺のミュージックビデオを作ってください。監督、構成、編集、文字演出の判断はあなたに任せます。
@@ -887,23 +785,17 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 一番の見せ場は、曲のどの瞬間に置くと最も効くかを考えてから作ってください。繰り返すサビも、その時点の感情に合わせてフレーム単位で構図、カット、文字の動きを変えてください。演出の強さには差をつけ、見せ場の前後に観客が受け止める時間を作ってください。
 ```
 
-[↑ 返回音画与动效](README.md#motion)
-
 ---
 
 <a id="p-2131646949942329741"></a>
 
 ## 逐句歌词的动画
 
-[← 画廊](README.md#motion) · [@cryptoninjanime](https://x.com/cryptoninjanime/status/2131646949942329741) · [▶ 171 秒](https://x.com/cryptoninjanime/status/2131646949942329741)
-
-**提示词原文**　音乐及两张角色图
+[←](README.md#motion) · [@cryptoninjanime](https://x.com/cryptoninjanime/status/2131646949942329741) · 音乐及两张角色图
 
 ```text
 あなたの知見と技術を最大限に活かして、視聴者を魅了する最高にかわいくて楽しいリリックMVをコードで作成して。
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -911,15 +803,11 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 
 ## 说唱的动态排版
 
-[← 画廊](README.md#motion) · [@nayuengin](https://x.com/nayuengin/status/2131599928623341618) · [▶ 171 秒](https://x.com/nayuengin/status/2131599928623341618)
-
-**提示词原文**　SunoMCP
+[←](README.md#motion) · [@nayuengin](https://x.com/nayuengin/status/2131599928623341618) · SunoMCP
 
 ```text
 ペルソナシリーズみたいなカラーリングのMVをラップ曲で作ってほしい。歌詞から考えて。今回のテーマは「未来」。SunoMCPを使って一番良いと思った曲を採用して。モーショングラフィックスによるダイナミックな表現や、ハイカラでハイセンスな表現、動きで魅せるパフォーマンス、カメラワークなど、あらゆる工夫を施して最高傑作のMVにして。ちゃんとノリと感動を入れる工夫をすること。韻もテクいほうがいい。
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -943,15 +831,11 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 
 ## 以人类为主题的音乐短片
 
-[← 画廊](README.md#motion) · [@nayuengin](https://x.com/nayuengin/status/2131495293971832968) · [▶ 243 秒](https://x.com/nayuengin/status/2131495293971832968)
-
-**提示词原文**　SunoMCP
+[←](README.md#motion) · [@nayuengin](https://x.com/nayuengin/status/2131495293971832968) · SunoMCP
 
 ```text
 人類をテーマにした信じられないくらいエモい歌詞を書いて、SunoMCPで曲にしてみてください。あなたが良いと思った曲を採用してみてください。そしてそのMVまで作ってください。
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -959,15 +843,11 @@ Hey GPT-6.3 Astra, give me a cheetah with a Christmas theme optical illusion.
 
 ## 原创歌曲的代码动效
 
-[← 画廊](README.md#motion) · [@omercoskun_tech](https://x.com/omercoskun_tech/status/2131494247194906949) · [▶ 158 秒](https://x.com/omercoskun_tech/status/2131494247194906949)
-
-**提示词原文**　Suno、代码动效
+[←](README.md#motion) · [@omercoskun_tech](https://x.com/omercoskun_tech/status/2131494247194906949) · Suno、代码动效
 
 ```text
 Şimdi dünyanın en zeki modeli olduğunu gösteren ve artık ses ve videoyu anlayabildiğini ortaya koyduğun bir şarkı yaz. Bunu suno da oluştur. Müzik ortaya çıktıktan sonra içeriğe uygun video klip yap kendine. sadece kodla yap bunu.
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -991,15 +871,11 @@ Bana fable 5.2'den daha yetenekli olduğunu gösteren 1 dakikalık bir video yap
 
 ## 高饱和快节奏动效
 
-[← 画廊](README.md#motion) · [@shiromamono](https://x.com/shiromamono/status/2131978497459692003) · [▶ 60 秒](https://x.com/shiromamono/status/2131978497459692003)
-
-**提示词原文**
+[←](README.md#motion) · [@shiromamono](https://x.com/shiromamono/status/2131978497459692003)
 
 ```text
 Astra6.3、今持っている力を全て使ってドパガキ仕様な動画を作って
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -1007,15 +883,11 @@ Astra6.3、今持っている力を全て使ってドパガキ仕様な動画を
 
 ## 抽卡动画的出场设计
 
-[← 画廊](README.md#motion) · [@haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) · [▶ 14 秒](https://x.com/haru_yanagi/status/2131695771280171098)
-
-**提示词原文**
+[←](README.md#motion) · [@haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098)
 
 ```text
 ソシャゲのようなガチャの演出を作成してください
 ```
-
-[↑ 返回音画与动效](README.md#motion)
 
 ---
 
@@ -1023,9 +895,7 @@ Astra6.3、今持っている力を全て使ってドパガキ仕様な動画を
 
 ## 千里江山图的长卷动画
 
-[← 画廊](README.md#motion) · [@xkingasi](https://x.com/xkingasi/status/2133927299296964791) · [▶ 60 秒](https://x.com/xkingasi/status/2133927299296964791) · [原词出处](https://x.com/xkingasi/status/2134170154993131610)
-
-**作者整理**
+[←](README.md#motion) · [@xkingasi](https://x.com/xkingasi/status/2133927299296964791) · [作者整理](https://x.com/xkingasi/status/2134170154993131610)
 
 ```text
 以北宋王希孟《千里江山图》为美术风格，制作一部60秒的动态青绿山水画卷，采用AI生图＋代码驱动动画的方式实现。
@@ -1037,8 +907,4 @@ Astra6.3、今持っている力を全て使ってドパガキ仕様な動画を
 场景、故事、人物、配乐、环境音由你自主设计，直接完成制作，输出4K视频。
 ```
 
-[↑ 返回音画与动效](README.md#motion)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

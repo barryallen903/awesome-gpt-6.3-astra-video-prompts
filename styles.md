@@ -1,14 +1,12 @@
 # GPT-6.3 Astra · 12 种风格模板
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-style-10"></a>
 
 ## 像素画动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/01-pixel-art.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/01-pixel-art.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/01-pixel-art.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/01-pixel-art.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: pixel art, like a 16-bit console game at night.
@@ -53,19 +51,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-11"></a>
 
 ## 剪纸动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/02-paper-cut.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/02-paper-cut.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/02-paper-cut.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/02-paper-cut.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: layered paper cut-out animation, like a handmade pop-up book filmed from above.
@@ -112,19 +104,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-12"></a>
 
 ## 霓虹线稿动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/03-neon-lines.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/03-neon-lines.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/03-neon-lines.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/03-neon-lines.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: glowing neon line art, like bent glass tubes on a black wall.
@@ -168,19 +154,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-13"></a>
 
 ## 美漫分格动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/04-comic-book.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/04-comic-book.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/04-comic-book.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/04-comic-book.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a printed superhero comic page that came to life.
@@ -226,19 +206,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-14"></a>
 
 ## 木刻版画动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/05-woodblock-print.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/05-woodblock-print.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/05-woodblock-print.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/05-woodblock-print.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: an old Japanese woodblock print (ukiyo-e) that moves.
@@ -285,19 +259,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-15"></a>
 
 ## 复古卡通动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/06-1930s-cartoon.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/06-1930s-cartoon.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/06-1930s-cartoon.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/06-1930s-cartoon.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a black and white cartoon from the 1930s, scanned from old film.
@@ -347,19 +315,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-16"></a>
 
-## 动画风格动画
+## 日漫赛璐璐与手绘天空
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/07-anime.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/07-anime.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/07-anime.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/07-anime.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a modern anime film, clean cel drawing in front of a bright painted sky.
@@ -409,19 +371,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-17"></a>
 
 ## 厚涂笔触动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/08-van-gogh.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/08-van-gogh.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/08-van-gogh.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/08-van-gogh.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a thick oil painting in the manner of Van Gogh, with every brush stroke visible.
@@ -471,19 +427,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-18"></a>
 
 ## 机械蓝图动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/09-blueprint.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/09-blueprint.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/09-blueprint.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/09-blueprint.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: an engineering blueprint where the drawing moves.
@@ -527,19 +477,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-19"></a>
 
 ## 黑板粉笔动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/10-chalkboard.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/10-chalkboard.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/10-chalkboard.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/10-chalkboard.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a chalk drawing on a school board that moves.
@@ -583,19 +527,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-20"></a>
 
 ## 掌机像素动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a game on an old green handheld console from 1989.
@@ -641,19 +579,13 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
 ---
 
 <a id="p-style-21"></a>
 
 ## 字符画动画
 
-[← 画廊](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/12-ascii.md) · [示例](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/12-ascii.md) · [模板出处](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/12-ascii.md)
-
-**风格模板**　将 [YOUR IDEA] 换成自己的画面
+[←](README.md#style) · [@anstapnever](https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/12-ascii.md) · 将 [YOUR IDEA] 换成自己的画面
 
 ```text
 Make a short looping animation in this style: a movie made only of colored text symbols on a black screen.
@@ -700,10 +632,4 @@ CHECK YOUR OWN WORK
 - Then export a 60 fps MP4 with ffmpeg. If this style redraws slower than that, hold each drawing for several frames. If you have no ffmpeg, give me the HTML file.
 ```
 
-> 原作者用 Canvas 2D 做了预览，效果供参考。此模板按 [MIT 许可](sources.md#anstap) 分享。
-
-[↑ 返回风格模板](README.md#style)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

@@ -1,16 +1,12 @@
 # GPT-6.3 Astra · 三维世界
 
-[全部画面](gallery.md) · [首页](README.md) · [来源与标记](sources.md#motionvideo)
-
-「提示词原文」已在发帖正文中找到。「社区收录」保留公开整理页的文字。请先检查引用的素材、权限和渲染用量。
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2131988989913731563"></a>
 
 ## 人类消失百年后的北京国贸
 
-[← 画廊](gallery.md#world) · [@wsiwsii](https://x.com/wsiwsii/status/2131988989913731563) · [▶ 60 秒](https://motionvideo.xyz/videos/wsiwsii-178a14) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wsiwsii-178a14.md)
-
-**社区收录**　Blender
+[←](README.md#picks) · [@wsiwsii](https://x.com/wsiwsii/status/2131988989913731563) · [▶ 1:00](https://motionvideo.xyz/videos/wsiwsii-178a14) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wsiwsii-178a14.md) · Blender · Colab 渲染
 
 ```text
 使用 Blender，以照片级真实的质量，将「人类消失 100 年后的北京国贸 CBD 核心区」重建为一个完整、可信、可从不同机位拍摄的三维世界。
@@ -28,19 +24,13 @@
 最终交付：完整的 Blender 工程文件、最终成片视频，以及每轮迭代的关键问题与改进记录。
 ```
 
-> 先看近处的立交桥，再看远处的楼群。两层都要经得住换机位。整理页的行末转义符已还原为正常换行。
-
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131831711222710641"></a>
 
-## 微缩海湾，船怎样跟着浪走
+## 微缩海湾里的风浪
 
-[← 画廊](gallery.md#world) · [@TraffAlex](https://x.com/TraffAlex/status/2131831711222710641) · [▶ 50 秒](https://motionvideo.xyz/videos/traffalex-52de85) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/traffalex-52de85.md)
-
-**社区收录**　Three.js
+[←](README.md#picks) · [@TraffAlex](https://x.com/TraffAlex/status/2131831711222710641) · [▶ 50 秒](https://motionvideo.xyz/videos/traffalex-52de85) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/traffalex-52de85.md) · Three.js
 
 ```text
 Create a single self-contained HTML file (three.js via CDN, ES modules, no build step, no external assets — everything procedural) that renders a slowly rotating low-poly 3D diorama of SUNSLICE COVE, a lively tropical beach in the last golden hour before sunset. A glassy turquoise wave curls across the foreground. Beyond it, two little boats rock at a timber jetty, friends gather at a beachside grill and the first lanterns glow beneath the palms. Present it as a hand-crafted collector's miniature viewed from an isometric-like 3/4 angle against a seamless sunlit ivory background.
@@ -80,19 +70,13 @@ CODE REQUIREMENTS
 The memorable frame: look through the sunlit green curl to the little yellow boat rocking in still water beyond it. Across the sand, the scarlet tower casts a long striped shadow and a handful of friends turn their skewers over the fire. Keep the foreground spacious, the shoreline lively and the whole cove visible at once.
 ```
 
-> 用程序描述海湾。重点读小船的起伏怎样跟随它所在位置的波相，暂停检查船底是否穿过浪面。
-
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131613273611247986"></a>
 
-## 盛夏海上列车，第二轮改质感
+## 盛夏，列车开过海面
 
-[← 画廊](gallery.md#world) · [@alin_zone](https://x.com/alin_zone/status/2131613273611247986) · [▶ 60 秒](https://motionvideo.xyz/videos/alin_zone-3d0f7b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/alin_zone-3d0f7b.md)
-
-**2 轮记录**　Blender
+[←](README.md#world) · [@alin_zone](https://x.com/alin_zone/status/2131613273611247986) · [▶ 1:00](https://motionvideo.xyz/videos/alin_zone-3d0f7b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/alin_zone-3d0f7b.md) · Blender · [第一版](https://x.com/alin_zone/status/2131582405899419696)
 
 **1 / 2**
 
@@ -188,10 +172,6 @@ The memorable frame: look through the sunlit green curl to the little yellow boa
 它看起来还是像个电子游戏。室内很假，室外和周围的环境也很假。想办法让它看起来像真实拍摄的影像，彻底消除渲染感。研究如何让场景变得真实，然后付诸实践，重新渲染。使用子Agent，把视频的不同片段交给它们，让它们判断是真是假，并解释原因。持续迭代，直到子Agent认为这些画面是真实的。在通过子Agent的测试之前，不要停止。
 ```
 
-> 第一段设定海上列车，第二段是修改意见。作品帖明确展示了后续反馈，首轮文字按公开整理页收录。先约定轮次和渲染上限。
-
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131951741973516431"></a>
@@ -200,7 +180,9 @@ The memorable frame: look through the sunlit green curl to the little yellow boa
 
 [← 画廊](gallery.md#world) · [@AIloveU3333333](https://x.com/AIloveU3333333/status/2131951741973516431) · [▶ 30 秒](https://motionvideo.xyz/videos/ailoveu3333333-cdb105) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ailoveu3333333-cdb105.md)
 
-**社区收录**　Blender
+**社区节选**　Blender
+
+> 作者自述在 Codex Cloud 使用 Blender。已省去自动安装软件的要求。先确认可用工具，再决定渲染设置。
 
 ```text
 ■ 制作テーマ（ここだけ書き換える）
@@ -314,8 +296,6 @@ impress me.
 ・Pythonの利用環境
 ・必要なライブラリ
 ・画像生成ツールの利用可否
-
-Blenderがインストールされていない場合は、利用可能な方法で導入してください。
 
 GPUが使用できない場合でも、Blenderのバックグラウンド実行とCycles CPU Renderingを活用して制作を進めてください。
 
@@ -986,8 +966,6 @@ impress me.
 自分で見て直して、最高の状態にしてください。
 ```
 
-> 长指令开头留出了可替换的主题段。初试可以只做一段街市，先验收相机高度和路人的比例。
-
 [↑ 返回三维世界](gallery.md#world)
 
 ---
@@ -996,9 +974,7 @@ impress me.
 
 ## 飞进王希孟的《千里江山图》
 
-[← 画廊](gallery.md#world) · [@iris_ye_tu](https://x.com/iris_ye_tu/status/2131965025581728079) · [▶ 作品](https://motionvideo.xyz/videos/iris_ye_tu-79aed6) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/iris_ye_tu-79aed6.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@iris_ye_tu](https://x.com/iris_ye_tu/status/2131965025581728079) · [▶ 原片](https://motionvideo.xyz/videos/iris_ye_tu-79aed6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/iris_ye_tu-79aed6.md) · Blender
 
 ```text
 Use Blender to reconstruct Wang Ximeng’s A Thousand Li of Rivers and Mountains as a vast, fully explorable 3D world with photorealistic quality, suitable for filming from multiple camera angles. Study the original painting in depth, including its mountains, rivers, waterfalls, islands, villages, pavilions, bridges, boats, vegetation, and the architecture and natural environment of the Northern Song dynasty.
@@ -1014,17 +990,13 @@ Use persistent execution and multiple sub-agents to research, model, render, cri
 Deliver the complete Blender project, the final 4K video, and key iteration notes.
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131505461593792514"></a>
 
-## 彩窗光影照出一座隐藏小镇
+## 阳光穿过彩窗，照出小镇
 
-[← 画廊](gallery.md#world) · [@RezAIT00](https://x.com/RezAIT00/status/2131505461593792514) · [▶ 作品](https://motionvideo.xyz/videos/rezait00-a59666) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rezait00-a59666.md)
-
-**社区收录**　Three.js
+[←](README.md#picks) · [@RezAIT00](https://x.com/RezAIT00/status/2131505461593792514) · [▶ 原片](https://motionvideo.xyz/videos/rezait00-a59666) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rezait00-a59666.md) · Three.js
 
 ```text
 Create a single self-contained HTML file using three.js that renders "Rose Window": a 40-second vertical film of one full day inside an original Gothic cathedral, whose stained-glass light reveals a hidden town. A whole miniature town lies across the cathedral's floor, steps, pillar bases and tombs, and it exists only where coloured light from the windows falls. In the shade there is only bare stone. Wherever a patch of light lands, that part of the town is there, alive and lit in the colour of the glass. As the sun really moves, the patches sweep across the floor and show the town piece by piece. Once in the film, the camera drops into the light and flies through the town's streets.
@@ -1244,10 +1216,6 @@ In your final reply, provide:
 - a 3–5 line summary
 ```
 
-> 建议先做一次低分辨率试渲染。长指令中的浏览器和工具链是作者的工作环境。
-
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131486393125700094"></a>
@@ -1256,7 +1224,9 @@ In your final reply, provide:
 
 [← 画廊](gallery.md#world) · [@RezAIT00](https://x.com/RezAIT00/status/2131486393125700094) · [▶ 40 秒](https://motionvideo.xyz/videos/rezait00-e3c8c9) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rezait00-e3c8c9.md)
 
-**社区收录**　Three.js
+**社区节选**　Three.js
+
+> 保留镜头和物理要求，省去针对单台机器的浏览器启动参数。工作目录占位符请换成这次项目的空目录。
 
 ```text
 Create a single self-contained HTML file using three.js that renders "Pinball City": a 40-second vertical film about a living neon city built on the playfield of a pinball machine, where the steel ball is a meteor tearing through the streets and the game itself plays the song. Every bumper, target, spinner and flipper is a building or a machine of the city, and every collision the ball makes is one note of an original piece of music. Only at the end does the camera rise out through the glass to reveal a kid playing the machine in an arcade at night, and then it dives back in.
@@ -1451,7 +1421,7 @@ Work only inside `{{FOLDER}}` (create it if missing), apart from tool installs a
      - Capture frames at `t = frame / 60` by driving the machine's Edge or Chrome with locally installed `playwright-core`. Call `renderAt` for each frame and pipe the frames into ffmpeg.
      - Never screen-record in real time.
      - Make the capture resumable in chunks.
-   - Verify that WebGL runs on the real GPU with `WEBGL_debug_renderer_info` (not SwiftShader; on Windows try `--use-angle=d3d11 --enable-gpu --ignore-gpu-blocklist` or run headed).
+   - Verify that WebGL runs on the real GPU with `WEBGL_debug_renderer_info` (not SwiftShader).
    - Render at 1.5× resolution (1620×2025) or higher and downscale for crisp edges.
    - Verify the output with `ffprobe`.
 3. **`pinball/`** holds:
@@ -1494,8 +1464,6 @@ In your final reply, provide:
 - a 3–5 line summary
 ```
 
-> 建议先读运镜和撞击时点。浏览器渲染参数依环境而定，复制前替换成本机设置。
-
 [↑ 返回三维世界](gallery.md#world)
 
 ---
@@ -1504,9 +1472,7 @@ In your final reply, provide:
 
 ## 浮空鲸游过镜湖与云海
 
-[← 画廊](gallery.md#world) · [@Densitylucky](https://x.com/Densitylucky/status/2131479428744319343) · [▶ 44 秒](https://motionvideo.xyz/videos/densitylucky-7aeb47) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-7aeb47.md)
-
-**社区收录**　Three.js
+[←](README.md#world) · [@Densitylucky](https://x.com/Densitylucky/status/2131479428744319343) · [▶ 44 秒](https://motionvideo.xyz/videos/densitylucky-7aeb47) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-7aeb47.md) · Three.js
 
 ```text
 请生成一个独立的单文件 HTML（仅允许通过 CDN 引入 Three.js，或完全使用原生 WebGL 2；严禁使用任何外部贴图、HDRI 或 3D 模型文件），打造一个 60fps 流畅运行、极度唯美梦幻的 3D 实时光影场景：《云海镜渊 · 浮空鲸语》。
@@ -1540,17 +1506,13 @@ In your final reply, provide:
 - 全屏自适应、高分屏抗锯齿、ACES 色调映射（Tone Mapping）与克制的辉光后期（Bloom），打开即 60fps 丝滑运行，零控制台报错。以及给我录制成视频
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131961337014268328"></a>
 
 ## 沿着中轴线飞过雪后紫禁城
 
-[← 画廊](gallery.md#world) · [@LJL06019](https://x.com/LJL06019/status/2131961337014268328) · [▶ 60 秒](https://motionvideo.xyz/videos/ljl06019-65b037) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ljl06019-65b037.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@LJL06019](https://x.com/LJL06019/status/2131961337014268328) · [▶ 1:00](https://motionvideo.xyz/videos/ljl06019-65b037) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ljl06019-65b037.md) · Blender
 
 ```text
 使用 Blender，以照片级真实的质量，将大雪初霁的明清盛期紫禁城（故宫）核心区重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究《清式营造则例》及故宫古建档案，精确还原中轴线核心空间结构——包括午门、半结冰的内金水河与汉白玉金水桥、太和门、太和殿广场、三层汉白玉须弥座台基、丹陛御路、太和殿主体及东西庑房，以及远景披雪的角楼与宫墙轮廓。严格考据古建形制、斗拱结构、重檐庑殿顶、屋脊仙人走兽、和玺彩画、朱红隔扇门、铜鎏金大缸、日晷、嘉量、铜龟铜鹤等陈设与器物，彻底去除任何现代景区痕迹。
@@ -1562,23 +1524,17 @@ In your final reply, provide:
 请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从明清礼制与历史还原、古建木构与斗拱比例、冰雪物理与自然做旧（如积雪堆叠逻辑、雪地脚印压实层次、冰凌形态与折射、融雪湿痕）、冬日冷暖光影与清冷空气通透感、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽（如死白无层次的积雪、排列过于整齐的冰凌、贴图感过重的脚印、缺乏融雪湿润过渡的墙面），并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了大雪初霁的盛清紫禁城拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131555600211575141"></a>
 
 ## 无人岛长成未来城市
 
-[← 画廊](gallery.md#world) · [@y_temp4](https://x.com/y_temp4/status/2131555600211575141) · [▶ 43 秒](https://motionvideo.xyz/videos/y_temp4-e63784) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/y_temp4-e63784.md)
-
-**提示词原文**
+[←](README.md#world) · [@y_temp4](https://x.com/y_temp4/status/2131555600211575141) · [▶ 43 秒](https://motionvideo.xyz/videos/y_temp4-e63784) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/y_temp4-e63784.md)
 
 ```text
 何もない小さな無人島に植物が生え、動物が現れ、人類が誕生し、農村、中世都市、現代都市、空飛ぶ車が行き交う未来都市へと発展する様子を、超高精細な3Dミニチュアのタイムラプス動画にしてください
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1586,9 +1542,7 @@ In your final reply, provide:
 
 ## 二十万面镜子围住一颗恒星
 
-[← 画廊](gallery.md#world) · [@Densitylucky](https://x.com/Densitylucky/status/2131502013624229932) · [▶ 20 秒](https://motionvideo.xyz/videos/densitylucky-3447b2) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-3447b2.md)
-
-**社区收录**
+[←](README.md#world) · [@Densitylucky](https://x.com/Densitylucky/status/2131502013624229932) · [▶ 20 秒](https://motionvideo.xyz/videos/densitylucky-3447b2) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-3447b2.md)
 
 ```text
 请生成一个独立的单文件 HTML 宇宙级 3D 巨构奇观：《戴森球星际工程 · WebGPU 20 万镜阵吞噬恒星（Dyson Swarm WebGPU）》。
@@ -1630,17 +1584,13 @@ In your final reply, provide:
   3. 仅捕获 `<canvas>` 画面，所有 HTML 控栏与红色录制计时点（`● REC 00:08`）均**不会被录进成片**，停止后自动触发下载（如 `dyson-swarm-webgpu-60fps.webm`）。
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131470229683548483"></a>
 
 ## 飞越昔日的旧金山苏特罗浴场
 
-[← 画廊](gallery.md#world) · [@sharifshameem](https://x.com/sharifshameem/status/2131470229683548483) · [▶ 60 秒](https://motionvideo.xyz/videos/sharifshameem-5d2f8a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/sharifshameem-5d2f8a.md)
-
-**2 轮记录**　Blender
+[←](README.md#world) · [@sharifshameem](https://x.com/sharifshameem/status/2131470229683548483) · [▶ 1:00](https://motionvideo.xyz/videos/sharifshameem-5d2f8a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/sharifshameem-5d2f8a.md) · Blender · [修改记录](https://x.com/sharifshameem/status/2131472455046930477)
 
 **1 / 2**
 
@@ -1658,25 +1608,17 @@ Make the scene incredibly detailed, with people doing things that appear realist
 it still looks like a video game. the interior looks fake. the exterior and surrounding area looks fake. figure out how to make it look like real footage. not a render. it looks fake. figure out how to make it look REAL. re-render. research how to make a scene look real. then do it. use subagents and pass them parts of the video and ask them to determine if it is real or fake, and to provide feedback as to why. then keep going until the subagents say they are real. do not stop until you pass the subagents test.
 ```
 
-> 第二段是审片反馈。按自己的设备和时间限定重渲次数。
-
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131888346712646123"></a>
 
 ## 南天门计划里的鸾鸟和白帝
 
-[← 画廊](gallery.md#world) · [@zhu185178](https://x.com/zhu185178/status/2131888346712646123) · [▶ 58 秒](https://motionvideo.xyz/videos/zhu185178-b5162d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zhu185178-b5162d.md)
-
-**提示词原文**　Blender
+[←](README.md#picks) · [@zhu185178](https://x.com/zhu185178/status/2131888346712646123) · [▶ 58 秒](https://motionvideo.xyz/videos/zhu185178-b5162d) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zhu185178-b5162d.md) · Blender
 
 ```text
 制作一部以中国航空科幻构想“南天门计划”为主题的科幻动画短片，追求好莱坞科幻大片级别的写实电影质感，片名为《南天门计划·凌霄》。制作前请充分调研南天门计划的世界观、公开概念设计及相关展览资料，深入了解鸾鸟空天载机平台、白帝空天战机、玄女战机、紫火垂直起降飞行器、承影机甲等核心装备的外观造型、设计语言、尺寸比例及结构特征，在尊重原始概念设计的基础上进行电影化的艺术加工，对公开资料中缺失的细节进行合理补充，使所有装备拥有统一、可信且极具未来感的工业设计美学。整部影片以极致的真实感、视觉冲击力、沉浸感和史诗感为核心，呈现一个仿佛真实存在于未来世界的中国空天科技体系。影片可以从宏伟而繁忙的地下指挥中心和巨型机库开始，通过承影机甲苏醒、机械关节联动、沉重脚步踏过积水、地勤人员指挥、紫火垂直起飞、飞行员座舱特写、白帝加速出库、战机编队低空掠过雪山峡谷、高速滚转、大角度侧倾、交叉穿越、垂直爬升、突破厚重云层、飞向近地轨道等一系列富有节奏感的镜头逐步推进，最终通过战机与鸾鸟的巨大尺度反差，循序渐进地揭示空天母舰的庞大舰腹、复杂甲板、舰桥和完整轮廓，在壮丽的地球曲率、晨昏线、太阳曙光与空天编队的宏大画面中迎来视觉高潮。所有模型必须具备影视特效级别的精细度，建立从整体轮廓、中型结构到微观表面细节的多层次设计，充分表现装甲拼接、精密机械关节、液压结构、管线、铆钉、螺栓、检修盖板、散热格栅、舷窗、舰体标识、工业警示涂装及细微使用痕迹，采用高精度 PBR 物理材质、高分辨率纹理、法线贴图、粗糙度贴图、金属度贴图、置换贴图和真实的环境反射，细致区分航空级金属、磨砂合金、陶瓷复合装甲、碳纤维、耐热涂层、橡胶以及多层镀膜玻璃的光学特性，使物体表面在不同角度、不同光照及运动过程中呈现丰富、细腻且符合物理规律的变化，避免塑料感、玩具感、积木感、低多边形感和过度粗糙的程序化噪点。环境必须拥有真实的三维空间和动态变化，可结合真实地形高程数据、卫星影像、高精度环境纹理、动态体积云、分层大气散射、真实天气系统和程序化自然环境进行构建，确保远山、峡谷、云海、地球、海洋及风暴系统拥有丰富细节、自然视差和独立运动，严禁使用静止背景图片简单叠加移动主体。所有物体都应与周围环境产生可信的物理交互，包括机甲落地时的重量反馈、地面震动、水花与涟漪，飞行器起飞时的气流下洗、尘埃卷动、雾气扰动、热浪折射、发动机尾焰、翼尖凝结、穿云扰流及高速运动产生的空气变化，赋予机械真实的质量感、惯性和力量感。人物同样需要达到高度写实的电影级标准，精细表现面部皮肤、眼神、眨眼、呼吸、肌肉变化、头盔材质、面罩反射、服装织物和自然肢体动作，通过人物与巨型装备之间的比例关系建立令人震撼的尺度感。摄影设计遵循真实电影摄影逻辑，采用 2.40:1 宽银幕构图、24fps 电影帧率，灵活运用超广角、长焦压缩、微距特写、低机位仰拍、贴地跟拍、航拍、环绕运镜、前景遮挡、焦点转移和高速追踪镜头，模拟真实摄影机的重量、惯性、快门、景深、曝光变化和自然运动模糊，镜头运动具有明确的叙事目的和情绪张力，兼顾宏大场景与精密细节，避免单调的飞行展示和机械匀速运镜。采用影视级全局光照、光线追踪、环境遮蔽、间接光照、接触阴影、体积光及高动态范围成像，精心设计光源方向、明暗关系、冷暖对比和空间层次，以深邃的冷蓝色、金属灰、克制的暖金色晨光和自然的工业灯光建立统一的视觉风格，保持通透的暗部、柔和的高光滚降、扎实的黑位以及细腻丰富的中间调，避免画面泛灰、过曝、死黑、过度锐化、廉价眩光、虚假光斑和过度饱和。采用电影级色彩管理与后期调色，在保持物理真实的基础上强化戏剧性和史诗氛围，可使用 Blender、Cycles、物理模拟、程序化建模、专业渲染器及其他适合实现高品质画面的技术，自主选择最优制作方案，尽可能提高几何精度、纹理分辨率、光照质量、抗锯齿和渲染采样质量。声音方面采用原创史诗级管弦乐与未来感电子音乐相结合的配乐，搭配具有真实空间感和动态范围的机械运转声、沉重脚步声、气流声、发动机轰鸣、座舱呼吸声、环境混响及低频震撼，合理运用声音的远近变化、方向变化和短暂静默增强沉浸感，全片无对白、无旁白。影片时长建议在 60 秒左右，具体时长完全服从内容、叙事节奏和最终成片质量，所有创作决策都以真实感、电影质感和视觉表现力为最高优先级。制作过程中请以导演、摄影指导、视效总监、灯光师、材质艺术家和声音设计师的专业标准反复审视自己的作品，主动发现并修正模型比例、材质表现、光影逻辑、物理反馈、镜头衔接、人物表演、环境动态及声音设计中的不足，进行多轮测试渲染、逐镜检查、前后对比和自我迭代，直至整部影片在视觉风格、细节密度、真实程度和电影完成度上达到高度统一。最终目标是让观众产生一种正在观看真实好莱坞科幻大片精彩片段的感受，让人相信这些庞大而先进的未来装备确实存在，并在看完之后由衷地感叹，原来这就是南天门计划，竟然如此震撼、如此壮观、如此令人向往。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1684,9 +1626,7 @@ it still looks like a video game. the interior looks fake. the exterior and surr
 
 ## 用三维建模还原美国白宫
 
-[← 画廊](gallery.md#world) · [@Layton_Gott](https://x.com/Layton_Gott/status/2131790647367786527) · [▶ 68 秒](https://motionvideo.xyz/videos/layton_gott-1e0062) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/layton_gott-1e0062.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@Layton_Gott](https://x.com/Layton_Gott/status/2131790647367786527) · [▶ 1:08](https://motionvideo.xyz/videos/layton_gott-1e0062) · [原词](https://x.com/Layton_Gott/status/2131791579882926404) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/layton_gott-1e0062.md) · Blender
 
 ```text
 Create an exceptionally detailed, photorealistic cinematic 3D recreation inspired by the White House using Blender and Python.
@@ -1711,23 +1651,17 @@ Deliver a polished cinematic video, high-resolution stills, the editable Blender
 Work independently from research through final production. Do not stop after creating a plan or preliminary prototype. Continue iterating until the result meets a professional architectural visualization quality standard or the approved compute budget is exhausted.
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131724956014711037"></a>
 
 ## 煤矿双井架的战损与重建
 
-[← 画廊](gallery.md#world) · [@kunal_twts](https://x.com/kunal_twts/status/2131724956014711037) · [▶ 18 秒](https://motionvideo.xyz/videos/kunal_twts-82c7b6) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kunal_twts-82c7b6.md)
-
-**提示词原文**
+[←](README.md#world) · [@kunal_twts](https://x.com/kunal_twts/status/2131724956014711037) · [▶ 18 秒](https://motionvideo.xyz/videos/kunal_twts-82c7b6) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kunal_twts-82c7b6.md)
 
 ```text
 The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909, then a low flight through their wartime destruction, ending on a 4 s push-in over the restored 1919 Library of Congress panorama of Lens (LC-USZ62-134426, no known restrictions).
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1735,9 +1669,7 @@ The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first
 
 ## 走进赛博朋克风的东京夜街
 
-[← 画廊](gallery.md#world) · [@hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) · [▶ 36 秒](https://motionvideo.xyz/videos/hanghuang_-2b95f5) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hanghuang_-2b95f5.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) · [▶ 36 秒](https://motionvideo.xyz/videos/hanghuang_-2b95f5) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hanghuang_-2b95f5.md) · Blender
 
 ```text
 I want you to create and design a 36-second (24fps, 864 frames) cinematic Cyberpunk 2077–style Tokyo night street scene in Blender 4.5.9 LTS (~/opt/blender-4.5.9-linux-x64/blender) from scratch. Study all 20 reference screenshots in ./references/ carefully — match their deep night contrast, vivid neon colors, wet reflections, Japanese signage, and street life.
@@ -1749,23 +1681,17 @@ You can take 60 minutes on this, no problem at all — it's not urgent and I pre
 Think big and push to a 95/100 Cyberpunk 2077 Path Tracing / feature-film quality masterpiece.
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131758258528661688"></a>
 
 ## 沿故宫中轴线飞入三大殿
 
-[← 画廊](gallery.md#world) · [@moonflame365](https://x.com/moonflame365/status/2131758258528661688) · [▶ 60 秒](https://motionvideo.xyz/videos/moonflame365-ac604b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/moonflame365-ac604b.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@moonflame365](https://x.com/moonflame365/status/2131758258528661688) · [▶ 1:00](https://motionvideo.xyz/videos/moonflame365-ac604b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/moonflame365-ac604b.md) · Blender
 
 ```text
 使用 Blender，以照片级真实的质量，将北京故宫（紫禁城）重建为一个完整、可信、可从任意机位拍摄的三维世界。深入研究明清官式建筑规制、故宫中轴线空间格局及真实实景细节，精确还原午门、内金水河与金水桥、太和门、太和殿广场、三层汉白玉须弥座台基（丹陛御路、望柱、螭首）、三大殿主体与典型宫殿室内空间（如金砖地面、沥粉贴金蟠龙柱、藻井、宝座屏风、隔扇窗棂），以及周边红墙、黄琉璃瓦、斗拱彩画、铜缸、日晷、嘉量、古树、院落墁地砖等全部建筑与环境细节。整个场景必须建立在真实三维空间与物理尺度之上，严禁使用只服务于单一镜头的假透视或二维拼接。场景中不需要出现任何人物，但必须具备强烈而克制的真实世界痕迹与历史沧桑感——包括汉白玉的风化与雨渍、砖缝微尘与磨损、宫墙大漆和彩画的自然褪色与细微色差、琉璃瓦釉面温润变化、铜器包浆、微风拂动古树枝叶与河面涟漪，以及阳光穿透殿门窗棂洒入室内的自然光影与微尘，确保室外、周边环境与殿宇室内都拥有同等级别的真实质感。制作一段 60 秒的 4K 电影级漫游视频，流畅衔接室外宏大空间、建筑工艺特写与殿宇室内镜头，全面追求建模精度、PBR 材质与做旧、自然光与全局光照、空气透视、反射折射、环境微动态以及真实电影摄影机镜头语言（自然景深、运动模糊、真实动态范围与克制的胶片色彩，避免悬浮感游戏运镜和廉价渲染感）。请充分利用持续模式与多个子 Agent，自主完成考据、建模、材质、布光、渲染、审查、修改与反复迭代：一方面安排不同子 Agent 从历史规制、建筑结构、室内外材质、光照氛围、周边环境与镜头语言等维度挑刺；另一方面将每轮渲染出的不同片段（涵盖室外、室内及周边环境）拆开交给独立子 Agent 进行“真假实拍判定”，让它们明确指出哪些画面仍像电子游戏、室内或室外哪里发假，并逐项解释暴露 CG 感的破绽。针对所有指出的问题自主研究写实解决方案并付诸实践、重新渲染，持续迭代直到负责盲测的子 Agent 一致认为各片段已达到实拍影像水准、彻底消除渲染感与游戏感；在全部片段通过子 Agent 真实性测试之前不要停止。最终交付完整的 Blender 工程、最终 4K 视频，以及每轮迭代发现的破绽与关键改进记录。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1773,15 +1699,11 @@ Think big and push to a 95/100 Cyberpunk 2077 Path Tracing / feature-film qualit
 
 ## 玄女穿越云海与鸾鸟会合
 
-[← 画廊](gallery.md#world) · [@zhu185178](https://x.com/zhu185178/status/2131674578925584455) · [▶ 30 秒](https://motionvideo.xyz/videos/zhu185178-065900) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zhu185178-065900.md)
-
-**提示词原文**　Blender
+[←](README.md#world) · [@zhu185178](https://x.com/zhu185178/status/2131674578925584455) · [▶ 30 秒](https://motionvideo.xyz/videos/zhu185178-065900) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zhu185178-065900.md) · Blender
 
 ```text
 请以“南天门计划”为背景，制作一部30秒左右的科幻动画短片，追求好莱坞科幻大片级别的写实电影质感。以“玄女”无人机穿越云海、冲向太空，与“鸾鸟”空天母舰会合为主线，通过高速跟拍、贴近机身的特写和宏大的太空远景，展现未来航空科技的速度感与巨物带来的震撼。采用电影级宽银幕构图，冷蓝色调搭配金色晨光，注重真实的金属材质、机械细节、光影变化和物理运动规律，搭配极具冲击力的音效和史诗级配乐。整体要有强烈的沉浸感、视觉冲击力和中国硬科幻独有的浪漫，让人感觉这些画面是真实拍摄出来的。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1789,15 +1711,11 @@ Think big and push to a 95/100 Cyberpunk 2077 Path Tracing / feature-film qualit
 
 ## 看埃菲尔铁塔一层层建成
 
-[← 画廊](gallery.md#world) · [@jimcarter_third](https://x.com/jimcarter_third/status/2131592485776543946) · [▶ 60 秒](https://motionvideo.xyz/videos/jimcarter_third-319c12) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jimcarter_third-319c12.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@jimcarter_third](https://x.com/jimcarter_third/status/2131592485776543946) · [▶ 1:00](https://motionvideo.xyz/videos/jimcarter_third-319c12) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jimcarter_third-319c12.md) · Blender
 
 ```text
 I want you to create, render and design a Blender scene of the progression of the building of the Eiffel Tower. Look for any references, documents, photos etc... Take inspiration from other photorealistic scene.   The goal is to create the most photorealistic scene possible and record a trailer for it. It need to be breathtaking from outside and inside. Use cinematic lightning at a good time of the day. Make full use of materials and lightning. Take reference if you need NPC/Humans. Study any videos and animations you need.  Make the scene incredibly detailed with life inside./around it as if you were there in person and experiencing it at the time. It need to look good on still and in motion. Don’t stop until it’s photorealistic. Plan your time wisely, you want to render Blender Cycle at 4K for a 24 FPS 60 Seconds movie as a deliverable in the end and you run on an M5 Max.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1805,9 +1723,7 @@ I want you to create, render and design a Blender scene of the progression of th
 
 ## 穿过悬浮岛上的未来都市
 
-[← 画廊](gallery.md#world) · [@ZryMiller](https://x.com/ZryMiller/status/2131519443230663107) · [▶ 54 秒](https://motionvideo.xyz/videos/zrymiller-fbc415) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zrymiller-fbc415.md)
-
-**3 轮记录**　参考素材
+[←](README.md#world) · [@ZryMiller](https://x.com/ZryMiller/status/2131519443230663107) · [▶ 54 秒](https://motionvideo.xyz/videos/zrymiller-fbc415) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zrymiller-fbc415.md) · 参考素材
 
 **1 / 3**
 
@@ -1827,20 +1743,20 @@ Can you add some lofi music to it?
 Okay this is a fine first draft. Lets push this further. I want more detail and more realisim. Really push how detailed you can make it. Think you will blow my mind its so detailed next time you show me. Also, run three astra 6.3 judge rounds before showing me again. Make sure you are only using astra builders.
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131479621480903035"></a>
 
 ## 重建大火前的伦敦水晶宫
 
-[← 画廊](gallery.md#world) · [@Vaibhav_Gareja](https://x.com/Vaibhav_Gareja/status/2131479621480903035) · [▶ 作品](https://motionvideo.xyz/videos/vaibhav_gareja-15ef3a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/vaibhav_gareja-15ef3a.md)
+[← 画廊](gallery.md#world) · [@Vaibhav_Gareja](https://x.com/Vaibhav_Gareja/status/2131479621480903035) · [▶ 60 秒](https://motionvideo.xyz/videos/vaibhav_gareja-15ef3a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/vaibhav_gareja-15ef3a.md)
 
-**社区收录**　Blender
+**社区节选**　Blender
+
+> 已移去原帖针对作者本人电脑的进程操作指令。只复制镜头部分，根据设备另定渲染时间和分辨率。
 
 ```text
-I want you to create, render and design a Blender scene of the Crystal Palace in London that got destroyed in a fire. Look for any references, documents, photos etc... Take inspiration from other photorealistic scene.   The goal is to create the most photorealistic scene possible and record a trailer for it. It need to be breathaking from outside and inside. Use cinematic lightning at a good time of the day. Make full use of materials and lightning. Take reference if you need NPC/Humans. Study any videos and animations you need.  Make the scene incredibly detailled with life inside. It need to look good on still and in motion. Don’t stop until it’s photorealistic. Plan your time wisely, you want to render Blender Cycle at 4K for a 24 FPS 60 Seconds movie as a deliverable in the end and you run on an M5 Max. You’re free to stop any other GPU process that get in your way I’ll be sleeping.
+I want you to create, render and design a Blender scene of the Crystal Palace in London that got destroyed in a fire. Look for any references, documents, photos etc... Take inspiration from other photorealistic scene.   The goal is to create the most photorealistic scene possible and record a trailer for it. It need to be breathaking from outside and inside. Use cinematic lightning at a good time of the day. Make full use of materials and lightning. Take reference if you need NPC/Humans. Study any videos and animations you need.  Make the scene incredibly detailled with life inside. It need to look good on still and in motion. Don’t stop until it’s photorealistic. Plan your time wisely, you want to render Blender Cycle at 4K for a 24 FPS 60 Seconds movie as a deliverable in the end and you run on an M5 Max.
 ```
 
 [↑ 返回三维世界](gallery.md#world)
@@ -1851,15 +1767,11 @@ I want you to create, render and design a Blender scene of the Crystal Palace in
 
 ## 蒸汽机车穿过兰德瓦瑟高架桥
 
-[← 画廊](gallery.md#world) · [@kunal_twts](https://x.com/kunal_twts/status/2131726114188079181) · [▶ 15 秒](https://motionvideo.xyz/videos/kunal_twts-3c6865) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kunal_twts-3c6865.md)
-
-**提示词原文**
+[←](README.md#world) · [@kunal_twts](https://x.com/kunal_twts/status/2131726114188079181) · [▶ 15 秒](https://motionvideo.xyz/videos/kunal_twts-3c6865) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kunal_twts-3c6865.md)
 
 ```text
 An RhB G 4/5-style steam locomotive (SLM 1904) crosses the six-arch curved limestone Landwasser Viaduct (136 m, 65 m high, 100 m radius) and dives into the tunnel portal.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1867,9 +1779,7 @@ An RhB G 4/5-style steam locomotive (SLM 1904) crosses the six-arch curved limes
 
 ## 像无人机一样飞越龙宫
 
-[← 画廊](gallery.md#world) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131650489515430004) · [▶ 作品](https://motionvideo.xyz/videos/ayu_ai_0912-b10d80) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-b10d80.md)
-
-**社区收录**　参考画面
+[←](README.md#world) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131650489515430004) · [▶ 原片](https://motionvideo.xyz/videos/ayu_ai_0912-b10d80) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-b10d80.md) · 参考画面
 
 ```text
 あなたは世界最高峰の3DCGクリエイター兼映像監督です。
@@ -1957,23 +1867,17 @@ Three.jsの限界に挑戦し、あなたの最高の実力を見せてくださ
 見た人が「これを本当にコードだけで作ったの？」と驚くような作品を目指してください。
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131784953285538126"></a>
 
 ## 走进空无一人的《清明上河图》
 
-[← 画廊](gallery.md#world) · [@cnyzgkc](https://x.com/cnyzgkc/status/2131784953285538126) · [▶ 59 秒](https://motionvideo.xyz/videos/cnyzgkc-98d86b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cnyzgkc-98d86b.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@cnyzgkc](https://x.com/cnyzgkc/status/2131784953285538126) · [▶ 59 秒](https://motionvideo.xyz/videos/cnyzgkc-98d86b) · [转引](https://x.com/dotey/status/2131605797725495331) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cnyzgkc-98d86b.md) · Blender · [卡兹克](https://x.com/Khazix0918/status/2131535183144996911)
 
 ```text
 使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开着门的店铺、摆放好的货物、停靠和轻微晃动的船只、被风吹动的旗帜与布料、使用过的器物、灯光、烟火痕迹以及丰富的环境细节。制作一段 60 秒的 4K 电影级漫游视频，充分追求建筑建模、材质、水面、木材、石材、瓦片、布料、自然光、空气透视、反射、折射、环境动态和镜头语言的真实感。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从历史还原、建筑结构、材质、光照、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了北宋拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1981,15 +1885,11 @@ Three.jsの限界に挑戦し、あなたの最高の実力を見せてくださ
 
 ## 两辆 F1 赛车在斯帕雨中缠斗
 
-[← 画廊](gallery.md#world) · [@moodomac](https://x.com/moodomac/status/2131895362822820287) · [▶ 10 秒](https://motionvideo.xyz/videos/moodomac-f98ecd) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/moodomac-f98ecd.md)
-
-**提示词原文**
+[←](README.md#world) · [@moodomac](https://x.com/moodomac/status/2131895362822820287) · [▶ 10 秒](https://motionvideo.xyz/videos/moodomac-f98ecd) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/moodomac-f98ecd.md)
 
 ```text
 Two F1 cars battling in the rain at Spa, rapid downshift shots, high-speed motion, raindrops on the lens. Score by Hans Zimmer (F1).
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -1997,9 +1897,7 @@ Two F1 cars battling in the rain at Spa, rapid downshift shots, high-speed motio
 
 ## 纸灯照亮倒悬的老木楼
 
-[← 画廊](gallery.md#world) · [@YFeng2022](https://x.com/YFeng2022/status/2131584262016991268) · [▶ 作品](https://motionvideo.xyz/videos/yfeng2022-8bc95b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yfeng2022-8bc95b.md)
-
-**社区收录**　Three.js
+[←](README.md#world) · [@YFeng2022](https://x.com/YFeng2022/status/2131584262016991268) · [▶ 原片](https://motionvideo.xyz/videos/yfeng2022-8bc95b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yfeng2022-8bc95b.md) · Three.js
 
 ```text
 用 Three.js + TypeScript 做一支 30 秒、16:9、1080p、30 fps 的纯代码短片。一镜到底，无旁白。生成老木楼、纸灯、雕花栏杆、斗拱和倒悬楼；所有几何、材质、动画和音效均由代码生成，不加载外部模型、贴图或声音。程序合成木楼细响和配乐。先交可播放预览，再导出 MP4。
@@ -2013,23 +1911,17 @@ Two F1 cars battling in the rain at Spa, rapid downshift shots, high-speed motio
 23–30 秒｜两座楼，一盏灯。 镜头从下方拉到天井侧面。上方木楼正立，下方木楼倒悬，灯停在中线。留两秒让观众看懂两座楼的关系，再让木头的最后一声回响慢慢退掉。
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131503325447065982"></a>
 
 ## 20秒海中岩石小动画
 
-[← 画廊](gallery.md#world) · [@Histriaenegcio1](https://x.com/Histriaenegcio1/status/2131503325447065982) · [▶ 20 秒](https://motionvideo.xyz/videos/histriaenegcio1-db5eca) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/histriaenegcio1-db5eca.md)
-
-**提示词原文**
+[←](README.md#world) · [@Histriaenegcio1](https://x.com/Histriaenegcio1/status/2131503325447065982) · [▶ 20 秒](https://motionvideo.xyz/videos/histriaenegcio1-db5eca) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/histriaenegcio1-db5eca.md)
 
 ```text
 quero testar sua capacidade de fazer vídeos. pode fazer uma animação rápida para mim de 20 segundos sobre rochas marinas?
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2037,15 +1929,11 @@ quero testar sua capacidade de fazer vídeos. pode fazer uma animação rápida 
 
 ## 从太空俯冲到东京晴空塔
 
-[← 画廊](gallery.md#world) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131940923269583051) · [▶ 15 秒](https://motionvideo.xyz/videos/ayu_ai_0912-9132eb) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-9132eb.md)
-
-**提示词原文**　Three.js
+[←](README.md#world) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131940923269583051) · [▶ 15 秒](https://motionvideo.xyz/videos/ayu_ai_0912-9132eb) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-9132eb.md) · Three.js
 
 ```text
 Three.jsで宇宙から地球にダイブして、夜の東京スカイツリーをドローンでぐるっと一周する、超絶リアルな15秒の動画を作って。映像も音楽も全部コードでね。あなたの本気、見せるのよ！
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2053,15 +1941,11 @@ Three.jsで宇宙から地球にダイブして、夜の東京スカイツリー
 
 ## 宋朝上元夜的天灯与河灯
 
-[← 画廊](gallery.md#world) · [@akokoi1](https://x.com/akokoi1/status/2131922238421266496) · [▶ 30 秒](https://motionvideo.xyz/videos/akokoi1-cad84e) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/akokoi1-cad84e.md)
-
-**提示词原文**　Blender
+[←](README.md#world) · [@akokoi1](https://x.com/akokoi1/status/2131922238421266496) · [▶ 30 秒](https://motionvideo.xyz/videos/akokoi1-cad84e) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/akokoi1-cad84e.md) · Blender
 
 ```text
 做一个宋朝上元节的30秒的CG动画，使用blender，要求做到3A游戏级别画质，超真实的质感，包括但不限于花灯、孔明灯、水灯、等场景和习俗，尽量避免人物出现，反复打磨细节和质感，直到你觉得满意为止
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2069,17 +1953,11 @@ Three.jsで宇宙から地球にダイブして、夜の東京スカイツリー
 
 ## 未来城市里的永动机设想
 
-[← 画廊](gallery.md#world) · [@SHINPI_e5r](https://x.com/SHINPI_e5r/status/2131647907325735295) · [▶ 41 秒](https://motionvideo.xyz/videos/shinpi_e5r-9041c6) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shinpi_e5r-9041c6.md)
-
-**社区收录**
+[←](README.md#world) · [@SHINPI_e5r](https://x.com/SHINPI_e5r/status/2131647907325735295) · [▶ 41 秒](https://motionvideo.xyz/videos/shinpi_e5r-9041c6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shinpi_e5r-9041c6.md)
 
 ```text
 あなたの創造性を最大限使い、永久機関として人間社会に恩恵をもたらすものを考え、それが永久機関として成り立っている様子が動画として分かるように成果物を作成してください。既存のメモリやスキル、サブエージェントは使わないでください。ただしツールの使用は許可します。MP4を作ってもいいし、Three.jsで作ってもいい。映像化の手段は任せます。過去に存在したアイデアとは一線を画する独創性を重んじます。また、映像化においてはそれが実現した素晴らしく美しい未来として現実世界に近いディテール・物理現象で描いてください（単なるBlenderの3dモデルや構造を示すものは評価されません）。あと、映像中に説明や解説のような文字は入れないでください。
 ```
-
-> 科幻设定。画面模拟不能证明永动机可行。
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2087,15 +1965,11 @@ Three.jsで宇宙から地球にダイブして、夜の東京スカイツリー
 
 ## 跟着Astra潜入海底
 
-[← 画廊](gallery.md#world) · [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI/status/2131588636546322864) · [▶ 30 秒](https://motionvideo.xyz/videos/toshi_nyaruo_ai-17d521) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/toshi_nyaruo_ai-17d521.md)
-
-**提示词原文**
+[←](README.md#world) · [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI/status/2131588636546322864) · [▶ 30 秒](https://motionvideo.xyz/videos/toshi_nyaruo_ai-17d521) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/toshi_nyaruo_ai-17d521.md)
 
 ```text
 あなたの力を誇示する形で、GPT-6.3 Astraの最高の海の中を回遊するPVを作って。30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2103,15 +1977,11 @@ Three.jsで宇宙から地球にダイブして、夜の東京スカイツリー
 
 ## 日出时飞鸟掠过雾中山谷
 
-[← 画廊](gallery.md#world) · [@imikerussell](https://x.com/imikerussell/status/2131573223733051576) · [▶ 15 秒](https://motionvideo.xyz/videos/imikerussell-7dd2bb) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/imikerussell-7dd2bb.md)
-
-**社区收录**
+[←](README.md#world) · [@imikerussell](https://x.com/imikerussell/status/2131573223733051576) · [▶ 15 秒](https://motionvideo.xyz/videos/imikerussell-7dd2bb) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/imikerussell-7dd2bb.md)
 
 ```text
 Make a 15-second nature film: sunrise over a misty forest valley, a river winding through it, birds crossing the sky, light rays through the trees. As photoreal as you can get it, all generated by your own code, with a soundtrack. 3840x2160, 30 fps, saved as nature.mp4 in this folder. One go, no questions.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2119,9 +1989,7 @@ Make a 15-second nature film: sunrise over a misty forest valley, a river windin
 
 ## 用 Astra 重拍中国宣传片
 
-[← 画廊](gallery.md#world) · [@vincentzhangzx](https://x.com/vincentzhangzx/status/2131972847174119522) · [▶ 28 秒](https://motionvideo.xyz/videos/vincentzhangzx-18c408) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/vincentzhangzx-18c408.md)
-
-**提示词原文**　参考片
+[←](README.md#world) · [@vincentzhangzx](https://x.com/vincentzhangzx/status/2131972847174119522) · [▶ 28 秒](https://motionvideo.xyz/videos/vincentzhangzx-18c408) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/vincentzhangzx-18c408.md) · 参考片
 
 ```text
 最近 Claude 有一个中国的宣传片，圆弧形的这种结构，20 多秒在全网引发了很大的讨论，大家都说 Claude 的审美特别好。
@@ -2129,23 +1997,17 @@ Make a 15-second nature film: sunrise over a misty forest valley, a river windin
 我希望你看一下他的那种视频，然后做出一个具有你 6.3 风格的中国宣传片。我们不一定要仿他的圆弧形，你可以稍微构思一下，你应该怎么做才能超越他，并且让大家觉得你的审美更好
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131775417782825424"></a>
 
 ## 深圳城市形象短片
 
-[← 画廊](gallery.md#world) · [@leonthinking](https://x.com/leonthinking/status/2131775417782825424) · [▶ 30 秒](https://motionvideo.xyz/videos/leonthinking-4382bf) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leonthinking-4382bf.md)
-
-**提示词原文**
+[←](README.md#world) · [@leonthinking](https://x.com/leonthinking/status/2131775417782825424) · [▶ 30 秒](https://motionvideo.xyz/videos/leonthinking-4382bf) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leonthinking-4382bf.md)
 
 ```text
 A sophisticated and aesthetically stunning promotional video for Shenzhen.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2153,15 +2015,11 @@ A sophisticated and aesthetically stunning promotional video for Shenzhen.
 
 ## 一叶独木舟闯入雷暴
 
-[← 画廊](gallery.md#world) · [@jxnlco](https://x.com/jxnlco/status/2131469004669956438) · [▶ 24 秒](https://motionvideo.xyz/videos/jxnlco-d32435) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jxnlco-d32435.md)
-
-**社区收录**　Three.js
+[←](README.md#world) · [@jxnlco](https://x.com/jxnlco/status/2131469004669956438) · [▶ 24 秒](https://motionvideo.xyz/videos/jxnlco-d32435) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jxnlco-d32435.md) · Three.js
 
 ```text
 In threeJS, make a quick game demo scene: (I trust your taste), an extremely realistic thunderstorm with lightning, and ambient sound effects of a canoe boat in the middle of a storm. He falls out into the water. I don't want it to be playable.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2169,15 +2027,11 @@ In threeJS, make a quick game demo scene: (I trust your taste), an extremely rea
 
 ## 穿过云层寻访山海经异兽
 
-[← 画廊](gallery.md#world) · [@sido2038](https://x.com/sido2038/status/2131650915442810915) · [▶ 60 秒](https://motionvideo.xyz/videos/sido2038-f0de1e) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/sido2038-f0de1e.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@sido2038](https://x.com/sido2038/status/2131650915442810915) · [▶ 1:00](https://motionvideo.xyz/videos/sido2038-f0de1e) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/sido2038-f0de1e.md) · Blender
 
 ```text
 使用Blender，以照片级真实的质量复刻《山海经》整个世界观，制作一段60秒的4K电影级连续镜头，从山海经全景的世界地图出发，跟随镜头逐步高速地穿过大气层与云层，最终抵达一座座云雾萦绕的深山中，从这个构图中就能感受到这里盘踞着各种上古异兽。然后一一出现具有代表性的上古异兽（需要对它有介绍）。深入研究电影设定和山海经存量资料，充分利用子 Agent 持续优化异兽形态结构、环境细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级东方奇幻/神话冒险 电影的视觉水准。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2185,15 +2039,11 @@ In threeJS, make a quick game demo scene: (I trust your taste), an extremely rea
 
 ## 跟着猫的视角在家里跑酷
 
-[← 画廊](gallery.md#world) · [@abakagunduz](https://x.com/abakagunduz/status/2131590687783039425) · [▶ 19 秒](https://motionvideo.xyz/videos/abakagunduz-7d8223) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/abakagunduz-7d8223.md)
-
-**提示词原文**　参考素材
+[←](README.md#world) · [@abakagunduz](https://x.com/abakagunduz/status/2131590687783039425) · [▶ 19 秒](https://motionvideo.xyz/videos/abakagunduz-7d8223) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/abakagunduz-7d8223.md) · 参考素材
 
 ```text
 bu evi 3d bir şekilde birebir modelle ve bir kedinin gözünden bu evde sinematik bi parkur videosu alalım.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2201,9 +2051,7 @@ bu evi 3d bir şekilde birebir modelle ve bir kedinin gözünden bu evde sinemat
 
 ## 飞越江南三城的雪景
 
-[← 画廊](gallery.md#world) · [@0xAPTX](https://x.com/0xAPTX/status/2131652072894570832) · [▶ 30 秒](https://motionvideo.xyz/videos/0xaptx-30733d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/0xaptx-30733d.md)
-
-**社区收录**
+[←](README.md#world) · [@0xAPTX](https://x.com/0xAPTX/status/2131652072894570832) · [▶ 30 秒](https://motionvideo.xyz/videos/0xaptx-30733d) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/0xaptx-30733d.md)
 
 ```text
 用代码生成一段江南雪景视频，选取苏州、南京、杭州三个城市，每个城市两个经典景点。
@@ -2215,17 +2063,13 @@ bu evi 3d bir şekilde birebir modelle ve bir kedinin gözünden bu evde sinemat
 - 输出1080P、60FPS、16:9横屏、30秒MP4视频。
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131938075769294885"></a>
 
 ## 照着实景地图拍家乡宣传片
 
-[← 画廊](gallery.md#world) · [@beimeidayouge](https://x.com/beimeidayouge/status/2131938075769294885) · [▶ 60 秒](https://motionvideo.xyz/videos/beimeidayouge-0df8a5) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/beimeidayouge-0df8a5.md)
-
-**社区收录**　地图或地名
+[←](README.md#world) · [@beimeidayouge](https://x.com/beimeidayouge/status/2131938075769294885) · [▶ 1:00](https://motionvideo.xyz/videos/beimeidayouge-0df8a5) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/beimeidayouge-0df8a5.md) · 地图或地名
 
 ```text
 执行完整的城市宣传片制作流程。参考真实卫星地图、地理坐标、实景摄影、航拍影像、
@@ -2253,23 +2097,17 @@ bu evi 3d bir şekilde birebir modelle ve bir kedinin gözünden bu evde sinemat
 全自动执行，直接出成片。
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131841432574886272"></a>
 
 ## 回到一千五百年前的狮子岩
 
-[← 画廊](gallery.md#world) · [@AkshikaW](https://x.com/AkshikaW/status/2131841432574886272) · [▶ 54 秒](https://motionvideo.xyz/videos/akshikaw-bcf7e5) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/akshikaw-bcf7e5.md)
-
-**社区收录**
+[←](README.md#world) · [@AkshikaW](https://x.com/AkshikaW/status/2131841432574886272) · [▶ 54 秒](https://motionvideo.xyz/videos/akshikaw-bcf7e5) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/akshikaw-bcf7e5.md)
 
 ```text
 Recreate Sigiriya in Sri Lanka as it would have looked 1,500 years ago, based on archaeological evidence. Include cinematic animations, background music and narration.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2277,15 +2115,11 @@ Recreate Sigiriya in Sri Lanka as it would have looked 1,500 years ago, based on
 
 ## 暮色中的城市天际线倒映在河里
 
-[← 画廊](gallery.md#world) · [@VectorBench](https://x.com/VectorBench/status/2131747350246990160) · [▶ 15 秒](https://motionvideo.xyz/videos/vectorbench-aedf61) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/vectorbench-aedf61.md)
-
-**提示词原文**
+[←](README.md#world) · [@VectorBench](https://x.com/VectorBench/status/2131747350246990160) · [▶ 15 秒](https://motionvideo.xyz/videos/vectorbench-aedf61) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/vectorbench-aedf61.md)
 
 ```text
 A city skyline reflected in a river at dusk.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2293,15 +2127,11 @@ A city skyline reflected in a river at dusk.
 
 ## 十秒看班加罗尔
 
-[← 画廊](gallery.md#world) · [@18praneeth](https://x.com/18praneeth/status/2131738633099186370) · [▶ 20 秒](https://motionvideo.xyz/videos/18praneeth-106e36) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/18praneeth-106e36.md)
-
-**提示词原文**
+[←](README.md#world) · [@18praneeth](https://x.com/18praneeth/status/2131738633099186370) · [▶ 20 秒](https://motionvideo.xyz/videos/18praneeth-106e36) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/18praneeth-106e36.md)
 
 ```text
 hey make me 10s video on how you see bengaluru
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2309,15 +2139,11 @@ hey make me 10s video on how you see bengaluru
 
 ## 朱雀列车不动，周围世界切换
 
-[← 画廊](gallery.md#world) · [@Suzacque](https://x.com/Suzacque/status/2131677079234339094) · [▶ 26 秒](https://motionvideo.xyz/videos/suzacque-6d497f) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/suzacque-6d497f.md)
-
-**提示词原文**　角色图标
+[←](README.md#world) · [@Suzacque](https://x.com/Suzacque/status/2131677079234339094) · [▶ 26 秒](https://motionvideo.xyz/videos/suzacque-6d497f) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/suzacque-6d497f.md) · 角色图标
 
 ```text
 朱雀アイコンを使って現実には絶対に撮影できない映像を作って。圧倒的なスピード感とダイナミックなカメラワーク。電車の位置はそのままに周囲の世界だけが次々と切り替わるように。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2325,15 +2151,11 @@ hey make me 10s video on how you see bengaluru
 
 ## 韦布望远镜展开五层遮阳膜
 
-[← 画廊](gallery.md#world) · [@YFeng2022](https://x.com/YFeng2022/status/2131555876997583321) · [▶ 作品](https://motionvideo.xyz/videos/yfeng2022-7910ab) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yfeng2022-7910ab.md)
-
-**社区收录**　Three.js
+[←](README.md#world) · [@YFeng2022](https://x.com/YFeng2022/status/2131555876997583321) · [▶ 原片](https://motionvideo.xyz/videos/yfeng2022-7910ab) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yfeng2022-7910ab.md) · Three.js
 
 ```text
 用 Three.js + TypeScript 做一支 30 秒、16:9 的《韦布展开》。一镜到底，不配旁白。NASA 资料只做结构参考，不加载外部模型、贴图或视频。用程序生成支架、拉索、五层薄膜和金色主镜。  开场贴近折叠的银膜，日光只勾出褶皱的边缘；随后绕到下方，看两侧支架伸出，带动薄膜铺开，拉索把五层膜依次张紧；最后横移到侧面，留两秒让观众数清五层，再拉远露出整台望远镜。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2341,15 +2163,11 @@ hey make me 10s video on how you see bengaluru
 
 ## 用圆弧构图拍深圳宣传片
 
-[← 画廊](gallery.md#world) · [@RohoQinAI](https://x.com/RohoQinAI/status/2131908207232590311) · [▶ 20 秒](https://motionvideo.xyz/videos/rohoqinai-9e45d9) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rohoqinai-9e45d9.md)
-
-**提示词原文**
+[←](README.md#world) · [@RohoQinAI](https://x.com/RohoQinAI/status/2131908207232590311) · [▶ 20 秒](https://motionvideo.xyz/videos/rohoqinai-9e45d9) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rohoqinai-9e45d9.md)
 
 ```text
 帮我复刻最近很火的圆弧中国宣传片视频，做一个同款，极具美感的深圳宣传片视频。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2357,15 +2175,11 @@ hey make me 10s video on how you see bengaluru
 
 ## 日系动画里的风景转场
 
-[← 画廊](gallery.md#world) · [@fmartigarro](https://x.com/fmartigarro/status/2131642356189544707) · [▶ 作品](https://motionvideo.xyz/videos/fmartigarro-c6a625) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/fmartigarro-c6a625.md)
-
-**社区收录**
+[←](README.md#world) · [@fmartigarro](https://x.com/fmartigarro/status/2131642356189544707) · [▶ 原片](https://motionvideo.xyz/videos/fmartigarro-c6a625) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/fmartigarro-c6a625.md)
 
 ```text
 Create a beautiful 10-15 second Japanese animation. I want landscape involved. Make it the most beautiful you can think of. I want stunning transitions and landscapes
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2373,15 +2187,11 @@ Create a beautiful 10-15 second Japanese animation. I want landscape involved. M
 
 ## 新加坡地图的三维动画
 
-[← 画廊](gallery.md#world) · [@yugenelee](https://x.com/yugenelee/status/2131554908243738725) · [▶ 10 秒](https://motionvideo.xyz/videos/yugenelee-0518bf) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yugenelee-0518bf.md)
-
-**社区收录**
+[←](README.md#world) · [@yugenelee](https://x.com/yugenelee/status/2131554908243738725) · [▶ 10 秒](https://motionvideo.xyz/videos/yugenelee-0518bf) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yugenelee-0518bf.md)
 
 ```text
 Create a really cool 3D animation using code that represents Singapore’s map or a globe. Make it 10 seconds long with sound effects.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2389,15 +2199,11 @@ Create a really cool 3D animation using code that represents Singapore’s map o
 
 ## 成都街头的人物转场
 
-[← 画廊](gallery.md#world) · [@dreamd_builds](https://x.com/dreamd_builds/status/2131766968177045637) · [▶ 71 秒](https://motionvideo.xyz/videos/dreamd_builds-b153df) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/dreamd_builds-b153df.md)
-
-**提示词原文**
+[←](README.md#world) · [@dreamd_builds](https://x.com/dreamd_builds/status/2131766968177045637) · [▶ 1:11](https://motionvideo.xyz/videos/dreamd_builds-b153df) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/dreamd_builds-b153df.md)
 
 ```text
 做一支高级感强且唯美的成都市宣传片视频，注意人物转换，脸型等问题。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2405,9 +2211,7 @@ Create a really cool 3D animation using code that represents Singapore’s map o
 
 ## 从低空飞起环绕广州塔
 
-[← 画廊](gallery.md#world) · [@TanLuAI](https://x.com/TanLuAI/status/2131808929642594712) · [▶ 作品](https://motionvideo.xyz/videos/tanluai-2cf12d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/tanluai-2cf12d.md)
-
-**社区收录**　参考图
+[←](README.md#world) · [@TanLuAI](https://x.com/TanLuAI/status/2131808929642594712) · [▶ 原片](https://motionvideo.xyz/videos/tanluai-2cf12d) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/tanluai-2cf12d.md) · 参考图
 
 ```text
 请根据我提供的地点和参考图片，使用 纯代码构建高精度写实三维场景，并制作电影级航拍视频。  
@@ -2418,23 +2222,17 @@ Create a really cool 3D animation using code that represents Singapore’s map o
 直接执行建模和渲染，素材不足时主动寻找公开资料
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131945466468466806"></a>
 
 ## 一分钟看天津海河夜景
 
-[← 画廊](gallery.md#world) · [@qloog](https://x.com/qloog/status/2131945466468466806) · [▶ 60 秒](https://motionvideo.xyz/videos/qloog-14f0a8) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/qloog-14f0a8.md)
-
-**提示词原文**
+[←](README.md#world) · [@qloog](https://x.com/qloog/status/2131945466468466806) · [▶ 1:00](https://motionvideo.xyz/videos/qloog-14f0a8) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/qloog-14f0a8.md)
 
 ```text
 做一支高级感强且唯美的中国天津的宣传片，时长一分钟
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2442,15 +2240,11 @@ Create a really cool 3D animation using code that represents Singapore’s map o
 
 ## 让图片里的未来城市活起来
 
-[← 画廊](gallery.md#world) · [@SmokeAwayyy](https://x.com/SmokeAwayyy/status/2131811320097853617) · [▶ 作品](https://motionvideo.xyz/videos/smokeawayyy-25154a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/smokeawayyy-25154a.md)
-
-**社区收录**　参考图
+[←](README.md#world) · [@SmokeAwayyy](https://x.com/SmokeAwayyy/status/2131811320097853617) · [▶ 原片](https://motionvideo.xyz/videos/smokeawayyy-25154a) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/smokeawayyy-25154a.md) · 参考图
 
 ```text
 Bring this city to life. Output a video as mp4. Do what needs to be done. Make it look the same quality as that image and feel like I'm actually in a living city. Make no mistakes. And have fun.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2458,15 +2252,11 @@ Bring this city to life. Output a video as mp4. Do what needs to be done. Make i
 
 ## 维港上空迎接 2027 的烟花
 
-[← 画廊](gallery.md#world) · [@DA1CUHK](https://x.com/DA1CUHK/status/2131785631168897332) · [▶ 作品](https://motionvideo.xyz/videos/da1cuhk-4d8f43) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/da1cuhk-4d8f43.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@DA1CUHK](https://x.com/DA1CUHK/status/2131785631168897332) · [▶ 原片](https://motionvideo.xyz/videos/da1cuhk-4d8f43) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/da1cuhk-4d8f43.md) · Blender
 
 ```text
 Create a 2027 New Year’s fireworks animation over Hong Kong's Victoria Harbour in Blender.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2474,15 +2264,11 @@ Create a 2027 New Year’s fireworks animation over Hong Kong's Victoria Harbour
 
 ## 走进血染钟楼的哥特小镇
 
-[← 画廊](gallery.md#world) · [@yupi996](https://x.com/yupi996/status/2131758962722972036) · [▶ 25 秒](https://motionvideo.xyz/videos/yupi996-cfebdc) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yupi996-cfebdc.md)
-
-**社区收录**
+[←](README.md#world) · [@yupi996](https://x.com/yupi996/status/2131758962722972036) · [▶ 25 秒](https://motionvideo.xyz/videos/yupi996-cfebdc) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yupi996-cfebdc.md)
 
 ```text
 帮我分析理解「血染钟楼」这款游戏的背景和世界观，发挥你的顶级编程和审美能力，制作一个实拍风格完全仿真的血染钟楼场景视频
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2490,15 +2276,11 @@ Create a 2027 New Year’s fireworks animation over Hong Kong's Victoria Harbour
 
 ## 走进印度拉贾斯坦邦的焦特布尔
 
-[← 画廊](gallery.md#world) · [@_muskan_verse](https://x.com/_muskan_verse/status/2131800284410351923) · [▶ 作品](https://motionvideo.xyz/videos/_muskan_verse-2df30e) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/_muskan_verse-2df30e.md)
-
-**社区收录**
+[←](README.md#world) · [@_muskan_verse](https://x.com/_muskan_verse/status/2131800284410351923) · [▶ 原片](https://motionvideo.xyz/videos/_muskan_verse-2df30e) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/_muskan_verse-2df30e.md)
 
 ```text
 Create a cinematic 2–3 minute travel film showcasing Jodhpur, Rajasthan
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2506,15 +2288,11 @@ Create a cinematic 2–3 minute travel film showcasing Jodhpur, Rajasthan
 
 ## 无人机飞过三维巴黎街景
 
-[← 画廊](gallery.md#world) · [@freddmts](https://x.com/freddmts/status/2131788430380356011) · [▶ 作品](https://motionvideo.xyz/videos/freddmts-65c871) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/freddmts-65c871.md)
-
-**社区收录**　Three.js
+[←](README.md#world) · [@freddmts](https://x.com/freddmts/status/2131788430380356011) · [▶ 原片](https://motionvideo.xyz/videos/freddmts-65c871) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/freddmts-65c871.md) · Three.js
 
 ```text
 Recreate Paris in 3D with Three.js and a cinematic drone shot.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2522,15 +2300,11 @@ Recreate Paris in 3D with Three.js and a cinematic drone shot.
 
 ## 扬帆出海的海盗船
 
-[← 画廊](gallery.md#world) · [@robiot](https://x.com/robiot/status/2131751662595534983) · [▶ 作品](https://motionvideo.xyz/videos/robiot-58ff98) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/robiot-58ff98.md)
-
-**社区收录**　Three.js
+[←](README.md#world) · [@robiot](https://x.com/robiot/status/2131751662595534983) · [▶ 原片](https://motionvideo.xyz/videos/robiot-58ff98) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/robiot-58ff98.md) · Three.js
 
 ```text
 make a three.js animation of a pirate boat sailing
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2538,9 +2312,7 @@ make a three.js animation of a pirate boat sailing
 
 ## 雪中飞过西湖十景
 
-[← 画廊](gallery.md#world) · [@cooconsbit](https://x.com/cooconsbit/status/2131780436909240713) · [▶ 作品](https://motionvideo.xyz/videos/cooconsbit-f0aae0) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cooconsbit-f0aae0.md)
-
-**社区收录**
+[←](README.md#world) · [@cooconsbit](https://x.com/cooconsbit/status/2131780436909240713) · [▶ 原片](https://motionvideo.xyz/videos/cooconsbit-f0aae0) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cooconsbit-f0aae0.md)
 
 ```text
 雪落西湖，西湖十景
@@ -2548,23 +2320,17 @@ make a three.js animation of a pirate boat sailing
 采用 AI 写实模拟无人机航拍，有动态运镜。出一个 1 分钟左右的视频
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
 ---
 
 <a id="p-2131768877474574712"></a>
 
 ## 让清明上河图动起来
 
-[← 画廊](gallery.md#world) · [@TonyZhang12025](https://x.com/TonyZhang12025/status/2131768877474574712) · [▶ 18 秒](https://motionvideo.xyz/videos/tonyzhang12025-d655f0) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/tonyzhang12025-d655f0.md)
-
-**社区收录**
+[←](README.md#world) · [@TonyZhang12025](https://x.com/TonyZhang12025/status/2131768877474574712) · [▶ 18 秒](https://motionvideo.xyz/videos/tonyzhang12025-d655f0) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/tonyzhang12025-d655f0.md)
 
 ```text
 给我开一个子代理，用6.3 Astra Utral做一个清明上河图的视频
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2572,15 +2338,11 @@ make a three.js animation of a pirate boat sailing
 
 ## F1 赛车从蓝图到赛道
 
-[← 画廊](gallery.md#world) · [@xiasan532](https://x.com/xiasan532/status/2131642218419253263) · [▶ 作品](https://motionvideo.xyz/videos/xiasan532-15ef14) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/xiasan532-15ef14.md)
-
-**社区收录**
+[←](README.md#world) · [@xiasan532](https://x.com/xiasan532/status/2131642218419253263) · [▶ 原片](https://motionvideo.xyz/videos/xiasan532-15ef14) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/xiasan532-15ef14.md)
 
 ```text
 一辆F1赛车从蓝图设计 → 精密打磨 → 整车组装 → 赛道疾驰，具备工业美学、机械质感。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2588,15 +2350,11 @@ make a three.js animation of a pirate boat sailing
 
 ## 用SVG画深圳夜景天际线
 
-[← 画廊](gallery.md#world) · [@PokeBenchTV](https://x.com/PokeBenchTV/status/2131612210279453164) · [▶ 作品](https://motionvideo.xyz/videos/pokebenchtv-0459cd) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pokebenchtv-0459cd.md)
-
-**社区收录**
+[←](README.md#world) · [@PokeBenchTV](https://x.com/PokeBenchTV/status/2131612210279453164) · [▶ 原片](https://motionvideo.xyz/videos/pokebenchtv-0459cd) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pokebenchtv-0459cd.md)
 
 ```text
 Build Shenzhen skyline at night in SVG only.
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2604,15 +2362,11 @@ Build Shenzhen skyline at night in SVG only.
 
 ## 海上浮城的电影开场
 
-[← 画廊](gallery.md#world) · [@mottyan005](https://x.com/mottyan005/status/2131718395095916613) · [▶ 作品](https://motionvideo.xyz/videos/mottyan005-f0dfc5) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mottyan005-f0dfc5.md)
-
-**社区收录**
+[←](README.md#world) · [@mottyan005](https://x.com/mottyan005/status/2131718395095916613) · [▶ 原片](https://motionvideo.xyz/videos/mottyan005-f0dfc5) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mottyan005-f0dfc5.md)
 
 ```text
 海に浮かぶお城を、映画のオープニングみたいに見せたい
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2620,15 +2374,11 @@ Build Shenzhen skyline at night in SVG only.
 
 ## 重庆城市形象广告
 
-[← 画廊](gallery.md#world) · [@lb1800](https://x.com/lb1800/status/2131726333952815340) · [▶ 作品](https://motionvideo.xyz/videos/lb1800-c79e16) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lb1800-c79e16.md)
-
-**社区收录**
+[←](README.md#world) · [@lb1800](https://x.com/lb1800/status/2131726333952815340) · [▶ 原片](https://motionvideo.xyz/videos/lb1800-c79e16) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lb1800-c79e16.md)
 
 ```text
 给我做一部重庆城市宣传片，风格是高级广告感。
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2636,15 +2386,11 @@ Build Shenzhen skyline at night in SVG only.
 
 ## 金属腕表自动组装
 
-[← 画廊](gallery.md#world) · [@mikyyz1](https://x.com/mikyyz1/status/2131596984545083723) · [▶ 16 秒](https://motionvideo.xyz/videos/mikyyz1-31714c) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mikyyz1-31714c.md)
-
-**社区收录**
+[←](README.md#world) · [@mikyyz1](https://x.com/mikyyz1/status/2131596984545083723) · [▶ 16 秒](https://motionvideo.xyz/videos/mikyyz1-31714c) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mikyyz1-31714c.md)
 
 ```text
 机械腕表自动组装，精密机械、金属质感
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2652,15 +2398,11 @@ Build Shenzhen skyline at night in SVG only.
 
 ## 用 Blender 拍近未来赛车漂移
 
-[← 画廊](gallery.md#world) · [@kodama_aiojisan](https://x.com/kodama_aiojisan/status/2131889032464671024) · [▶ 作品](https://motionvideo.xyz/videos/kodama_aiojisan-aa6ec2) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kodama_aiojisan-aa6ec2.md)
-
-**社区收录**　Blender
+[←](README.md#world) · [@kodama_aiojisan](https://x.com/kodama_aiojisan/status/2131889032464671024) · [▶ 原片](https://motionvideo.xyz/videos/kodama_aiojisan-aa6ec2) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kodama_aiojisan-aa6ec2.md) · Blender
 
 ```text
 Blenderつかって近未来ドリフト作って
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2668,15 +2410,11 @@ Blenderつかって近未来ドリフト作って
 
 ## 战斗机在太空展开空战
 
-[← 画廊](gallery.md#world) · [@penginzmfe](https://x.com/penginzmfe/status/2131883952625664228) · [▶ 作品](https://motionvideo.xyz/videos/penginzmfe-999c51) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/penginzmfe-999c51.md)
-
-**社区收录**
+[←](README.md#world) · [@penginzmfe](https://x.com/penginzmfe/status/2131883952625664228) · [▶ 原片](https://motionvideo.xyz/videos/penginzmfe-999c51) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/penginzmfe-999c51.md)
 
 ```text
 宇宙で戦闘機が戦うシーン良い感じに作って〜
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2684,15 +2422,11 @@ Blenderつかって近未来ドリフト作って
 
 ## 用 C++ 绘出林间溪流
 
-[← 画廊](gallery.md#world) · [@wdko](https://x.com/wdko/status/2131705534848082161) · [▶ 作品](https://motionvideo.xyz/videos/wdko-9a9f64) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wdko-9a9f64.md)
-
-**社区收录**
+[←](README.md#world) · [@wdko](https://x.com/wdko/status/2131705534848082161) · [▶ 原片](https://motionvideo.xyz/videos/wdko-9a9f64) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wdko-9a9f64.md)
 
 ```text
 森の中の小川のシーンをC++で書いて
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2700,15 +2434,11 @@ Blenderつかって近未来ドリフト作って
 
 ## 星舰发射全过程
 
-[← 画廊](gallery.md#world) · [@C19851104rh](https://x.com/C19851104rh/status/2131992212636643460) · [▶ 作品](https://motionvideo.xyz/videos/c19851104rh-039f92) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/c19851104rh-039f92.md)
-
-**社区收录**
+[←](README.md#world) · [@C19851104rh](https://x.com/C19851104rh/status/2131992212636643460) · [▶ 原片](https://motionvideo.xyz/videos/c19851104rh-039f92) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/c19851104rh-039f92.md)
 
 ```text
 给我生成星舰发射全过程视频
 ```
-
-[↑ 返回三维世界](gallery.md#world)
 
 ---
 
@@ -2716,16 +2446,10 @@ Blenderつかって近未来ドリフト作って
 
 ## 用一条短片介绍惠州
 
-[← 画廊](gallery.md#world) · [@0xtutututu](https://x.com/0xtutututu/status/2131791325892907512) · [▶ 作品](https://motionvideo.xyz/videos/0xtutututu-3bef11) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/0xtutututu-3bef11.md)
-
-**社区收录**
+[←](README.md#world) · [@0xtutututu](https://x.com/0xtutututu/status/2131791325892907512) · [▶ 原片](https://motionvideo.xyz/videos/0xtutututu-3bef11) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/0xtutututu-3bef11.md)
 
 ```text
 做一条介绍惠州的视频
 ```
 
-[↑ 返回三维世界](gallery.md#world)
-
----
-
-[回到画廊](gallery.md)
+[↑ 画廊](README.md)

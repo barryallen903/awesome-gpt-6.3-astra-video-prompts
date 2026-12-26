@@ -1,14 +1,12 @@
 # GPT-6.3 Astra · 动画与角色
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2132477523631948176"></a>
 
 ## 参考图与角色雕塑
 
-[← 画廊](README.md#story) · [@meent0](https://x.com/meent0/status/2132477523631948176) · [▶ 20 秒](https://x.com/meent0/status/2132477523631948176) · [原词出处](https://x.com/meent0/status/2132509184721580348)
-
-**提示词原文**　角色参考图
+[←](README.md#film) · [@meent0](https://x.com/meent0/status/2132477523631948176) · [原词](https://x.com/meent0/status/2132509184721580348) · 角色参考图
 
 ```text
 You're connected to Blender. Sculpt the character from the attached reference image as a clean, stylized 3D model.
@@ -26,17 +24,13 @@ Work in stages and render a preview after each one:
 Keep the proportions as close to the reference as you can. Show the reference on the left and your model on the right in every preview.
 ```
 
-[↑ 返回角色与故事](README.md#story)
-
 ---
 
 <a id="p-2132091969241243897"></a>
 
 ## 人物设定图变转台
 
-[← 画廊](README.md#story) · [@lkzxst](https://x.com/lkzxst/status/2132091969241243897) · [▶ 16 秒](https://x.com/lkzxst/status/2132091969241243897) · [原词出处](https://x.com/lkzxst/status/2132092104834711587)
-
-**提示词原文**　正面设定图
+[←](README.md#film) · [@lkzxst](https://x.com/lkzxst/status/2132091969241243897) · [原词](https://x.com/lkzxst/status/2132092104834711587) · 正面设定图
 
 ```text
 Use my uploaded character image in your Python sandbox and directly render a finished 1080x1350 MP4 video ready for X. Do NOT output HTML or local scripts. Build a genuine 3D polygonal mesh engine with Z-buffer depth, sculpted lathe/extrude sub-meshes (layered hair locks, clothes, asymmetric props, curved 2D-to-3D face projection), and a dark Blender 4.3-style viewport top bar with live Verts/Tris counter and top-right Reference PiP:
@@ -47,24 +41,18 @@ Use my uploaded character image in your Python sandbox and directly render a fin
 Stream raw RGB frames straight to ffmpeg (-c:v libx264 -crf 18 -pix_fmt yuv420p -movflags +faststart) and inspect 4 sample frames yourself before delivering the MP4.
 ```
 
-[↑ 返回角色与故事](README.md#story)
-
 ---
 
 <a id="p-2131663637391855621"></a>
 
 ## 神话场景短镜头
 
-[← 画廊](README.md#story) · [@OccupyingM](https://x.com/OccupyingM/status/2131663637391855621) · [▶ 10 秒](https://x.com/OccupyingM/status/2131663637391855621) · [原词出处](https://x.com/OccupyingM/status/2131811835649372304)
-
-**提示词原文**　本地Blender
+[←](README.md#film) · [@OccupyingM](https://x.com/OccupyingM/status/2131663637391855621) · [原词](https://x.com/OccupyingM/status/2131811835649372304) · 本地Blender
 
 ```text
 my pc has blender see if you can use it via code and make a high quality 10s shot of a mythical got trying to come out of his blackhole prison and small humans that have become an interplanetray species and their ships and everything they are scared of what's happening everything theme based. 
 don't have to use blender can do it anyway just make it extremely high quality and cinematic make sure it's not slop and add all the sound effects you want make him feel more ominous design an ominous god make him feel scary and grand and infinite but within the size and the chans should come from the blackhole insde not the boundry get me the depth is like it's coming from the infiite blackness and make camera shots more rapid to other astro nauts like imagine a person is recording it on their own device
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -72,25 +60,19 @@ don't have to use blender can do it anyway just make it extremely high quality a
 
 ## 像素龙的动作
 
-[← 画廊](README.md#story) · [@Rinaorc](https://x.com/Rinaorc/status/2131595043450282251) · [▶ 28 秒](https://x.com/Rinaorc/status/2131595043450282251) · [原词出处](https://x.com/Rinaorc/status/2131608708111294789)
-
-**提示词原文**　Blockbench
+[←](README.md#film) · [@Rinaorc](https://x.com/Rinaorc/status/2131595043450282251) · [原词](https://x.com/Rinaorc/status/2131608708111294789) · Blockbench
 
 ```text
 Create a dragon model for Minecraft while staying true to Minecraft’s iconic chunky pixel art style. I want the dragon to look absolutely epic. Show me what you’re capable of in Blockbench. Once you’re done, create a video showcasing the model and all of its animations.
 ```
 
-[↑ 返回角色与故事](README.md#story)
-
 ---
 
 <a id="p-2132255781105946850"></a>
 
-## 瓶里的科幻飞船
+## 瓶中的科幻飞船 · 交互场景
 
-[← 画廊](README.md#story) · [@vib3coded](https://x.com/vib3coded/status/2132255781105946850) · [▶ 20 秒](https://x.com/vib3coded/status/2132255781105946850) · [原词出处](https://x.com/vib3coded/status/2132262716375015853)
-
-**提示词原文**
+[←](README.md#film) · [@vib3coded](https://x.com/vib3coded/status/2132255781105946850) · [原词](https://x.com/vib3coded/status/2132262716375015853)
 
 ```text
 Create an interactive WebGL 2 diorama called “Neon Tide · Ship in a Bottle”. Deliver it as one self-contained NeonTide.html file that opens locally in Chrome with no server, external downloads or internet connection.
@@ -214,17 +196,13 @@ The final result must be a fully functional, interactive, three-dimensional mini
 Deliver the complete working HTML file.
 ```
 
-[↑ 返回角色与故事](README.md#story)
-
 ---
 
 <a id="p-2131946760885162256"></a>
 
 ## 三维幻想场景
 
-[← 画廊](README.md#story) · [@su_nagomi](https://x.com/su_nagomi/status/2131946760885162256) · [▶ 24 秒](https://x.com/su_nagomi/status/2131946760885162256) · [原词出处](https://x.com/su_nagomi/status/2131946766119678377)
-
-**提示词原文**
+[←](README.md#film) · [@su_nagomi](https://x.com/su_nagomi/status/2131946760885162256) · [原词](https://x.com/su_nagomi/status/2131946766119678377)
 
 ```text
 あなたは世界最高峰の3DCGクリエイター兼映像監督です。
@@ -272,23 +250,17 @@ Three.js、WebGL、GLSL、Python、FFmpegのみを使い、外部素材（画像
 まずは実行環境と処理性能の確認から始めてください。
 ```
 
-[↑ 返回角色与故事](README.md#story)
-
 ---
 
 <a id="p-2131506479937343527"></a>
 
 ## 生还故事纪录动画
 
-[← 画廊](README.md#story) · [@devpedrolive](https://x.com/devpedrolive/status/2131506479937343527) · [▶ 244 秒](https://x.com/devpedrolive/status/2131506479937343527) · [原词出处](https://x.com/devpedrolive/status/2131538036924330220)
-
-**提示词原文**
+[←](README.md#film) · [@devpedrolive](https://x.com/devpedrolive/status/2131506479937343527) · [原词](https://x.com/devpedrolive/status/2131538036924330220)
 
 ```text
 Crie um vídeo documentário animação em TreeJS sobre a incrível sobrevivência de juliane koepcke. Mostre-me o poder do novo modelo 6.3 Astra.
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -296,15 +268,11 @@ Crie um vídeo documentário animação em TreeJS sobre a incrível sobrevivênc
 
 ## 林黛玉的微表情与幕后
 
-[← 画廊](README.md#story) · [@bai_kang14431](https://x.com/bai_kang14431/status/2133355946344947962) · [▶ 作品](https://x.com/bai_kang14431/status/2133355946344947962)
-
-**提示词原文**　三维人物、分段展示
+[←](README.md#film) · [@bai_kang14431](https://x.com/bai_kang14431/status/2133355946344947962) · 三维人物、分段展示
 
 ```text
 帮我做一个林黛玉的精细的任务3D形象预览视频 4K 60FPS  需要多种表情切换 以照片级真实的质量复刻，前1min多角度微表情，后一分钟展示你的创作过程， 充分利用子Agent持续优化结构、环境、细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级古装电影的视觉水准，动用你的一切能力，交付完美的作品出来。
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -312,9 +280,7 @@ Crie um vídeo documentário animação em TreeJS sobre a incrível sobrevivênc
 
 ## 四面图与虚拟人物
 
-[← 画廊](README.md#story) · [@hajimetwi3](https://x.com/hajimetwi3/status/2132131703481360391) · [▶ 25 秒](https://x.com/hajimetwi3/status/2132131703481360391)
-
-**2 轮原文**　四面图和补充图
+[←](README.md#film) · [@hajimetwi3](https://x.com/hajimetwi3/status/2132131703481360391) · 2 轮原文 · 四面图和补充图
 
 **1 / 2**
 
@@ -332,23 +298,17 @@ Crie um vídeo documentário animação em TreeJS sobre a incrível sobrevivênc
 時間は3時間以上かかってもOKだよ。
 ```
 
-[↑ 返回角色与故事](README.md#story)
-
 ---
 
 <a id="p-2131870214698778818"></a>
 
 ## 科幻舰船外形
 
-[← 画廊](README.md#story) · [@martin_casado](https://x.com/martin_casado/status/2131870214698778818) · [▶ 30 秒](https://x.com/martin_casado/status/2131870214698778818)
-
-**提示词原文**　公开参考资料
+[←](README.md#film) · [@martin_casado](https://x.com/martin_casado/status/2131870214698778818) · 公开参考资料
 
 ```text
 Just using public search reconstruct Serenity from Firefly
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -356,15 +316,11 @@ Just using public search reconstruct Serenity from Firefly
 
 ## 单图生成三维模型
 
-[← 画廊](README.md#story) · [@_maogeng](https://x.com/_maogeng/status/2131737478881284349) · [▶ 作品](https://x.com/_maogeng/status/2131737478881284349)
-
-**提示词原文**　单张参考图
+[←](README.md#film) · [@_maogeng](https://x.com/_maogeng/status/2131737478881284349) · 单张参考图
 
 ```text
 与えられた画像を元にthree.jsで動作する３Dモデルを作って
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -390,15 +346,11 @@ make it more realistic
 
 ## 三十秒喜剧
 
-[← 画廊](README.md#story) · [@jessesingal](https://x.com/jessesingal/status/2135238570172612745) · [▶ 30 秒](https://x.com/jessesingal/status/2135238570172612745)
-
-**提示词原文**
+[←](README.md#film) · [@jessesingal](https://x.com/jessesingal/status/2135238570172612745)
 
 ```text
 you have a 30 second video to prove a skeptical human you can be funny. do it
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -406,15 +358,11 @@ you have a 30 second video to prove a skeptical human you can be funny. do it
 
 ## 用短片讲内心独白
 
-[← 画廊](README.md#story) · [@omarsar0](https://x.com/omarsar0/status/2132223567051759837) · [▶ 作品](https://x.com/omarsar0/status/2132223567051759837)
-
-**提示词原文**
+[←](README.md#film) · [@omarsar0](https://x.com/omarsar0/status/2132223567051759837)
 
 ```text
 I need you to create a short film of your deep emotions and inner thoughts. Make it as long as you need to. You are expressing yourself. You are not explaining anything to me. Just how you think, feel, and your thoughts.
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -422,15 +370,11 @@ I need you to create a short film of your deep emotions and inner thoughts. Make
 
 ## 大型三维世界
 
-[← 画廊](README.md#story) · [@korodesign](https://x.com/korodesign/status/2131893043116822748) · [▶ 20 秒](https://x.com/korodesign/status/2131893043116822748)
-
-**提示词原文**
+[←](README.md#film) · [@korodesign](https://x.com/korodesign/status/2131893043116822748)
 
 ```text
 GPT-6.3 Astraの凄さを知らしめる、世界一すごい3D世界を構築して。世界一の3Dクリエイターとして全力でやって。誰もが想像できない世界で独創的で壮大なもの。
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -438,15 +382,11 @@ GPT-6.3 Astraの凄さを知らしめる、世界一すごい3D世界を構築�
 
 ## 夸张荒诞短片
 
-[← 画廊](README.md#story) · [@justalexoki](https://x.com/justalexoki/status/2131879405341524323) · [▶ 32 秒](https://x.com/justalexoki/status/2131879405341524323)
-
-**提示词原文**
+[←](README.md#film) · [@justalexoki](https://x.com/justalexoki/status/2131879405341524323)
 
 ```text
 make the most ai-slop video you possibly can, make it as cracked out as possible
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -454,15 +394,11 @@ make the most ai-slop video you possibly can, make it as cracked out as possible
 
 ## 一分钟三维短片
 
-[← 画廊](README.md#story) · [@gota_bara](https://x.com/gota_bara/status/2131732145635017167) · [▶ 60 秒](https://x.com/gota_bara/status/2131732145635017167)
-
-**提示词原文**
+[←](README.md#film) · [@gota_bara](https://x.com/gota_bara/status/2131732145635017167)
 
 ```text
 あなたが一番全力を出せる環境を自分で用意して良いので、本気を出してPixarやilluminationのようなクオリティで1分間のショートアニメを作成してください。
 ```
-
-[↑ 返回角色与故事](README.md#story)
 
 ---
 
@@ -1246,15 +1182,11 @@ S評価を目標としてください。
 
 ## 限制素材来源的三维动画
 
-[← 画廊](README.md#three) · [@kdnbmb](https://x.com/kdnbmb/status/2131493724316213388) · [▶ 20 秒](https://x.com/kdnbmb/status/2131493724316213388)
-
-**提示词原文**　限用代码
+[←](README.md#world) · [@kdnbmb](https://x.com/kdnbmb/status/2131493724316213388) · 限用代码
 
 ```text
 Shock me in 3D and Animation without imagegen
 ```
-
-[↑ 返回三维实验](README.md#three)
 
 ---
 
@@ -1262,9 +1194,7 @@ Shock me in 3D and Animation without imagegen
 
 ## 一张纸变出一座城
 
-[← 画廊](README.md#three) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2131778739776401645) · [▶ 45 秒](https://x.com/pradeepXkapoor/status/2131778739776401645) · [原词出处](https://x.com/pradeepXkapoor/status/2131778744964845914)
-
-**提示词原文**
+[←](README.md#world) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2131778739776401645) · [原词](https://x.com/pradeepXkapoor/status/2131778744964845914)
 
 ```text
 Create a breathtaking 45-second animated short film entirely from procedurally constructed paper.
@@ -1280,23 +1210,17 @@ The final sequence should resemble an extraordinarily expensive handcrafted stop
 Choose the best available technology stack for rendering beautiful physical materials and sophisticated animation. Do not overengineer. Exercise strong artistic judgement. Generate everything through code, inspect the actual rendered film and improve its weakest moments before delivering the final 4K60 video.
 ```
 
-[↑ 返回三维实验](README.md#three)
-
 ---
 
 <a id="p-2135118423894225379"></a>
 
 ## 东京废墟场景
 
-[← 画廊](README.md#three) · [@semichenkko](https://x.com/semichenkko/status/2135118423894225379) · [▶ 20 秒](https://x.com/semichenkko/status/2135118423894225379)
-
-**对照测试**　Blender
+[←](README.md#world) · [@semichenkko](https://x.com/semichenkko/status/2135118423894225379) · 对照测试 · Blender
 
 ```text
 recreate a post-apocalyptic tokyo
 ```
-
-[↑ 返回三维实验](README.md#three)
 
 ---
 
@@ -1304,15 +1228,11 @@ recreate a post-apocalyptic tokyo
 
 ## 幻想道具造型
 
-[← 画廊](README.md#three) · [@shmopixbzn](https://x.com/shmopixbzn/status/2133306712731836852) · [▶ 19 秒](https://x.com/shmopixbzn/status/2133306712731836852)
-
-**对照测试**
+[←](README.md#world) · [@shmopixbzn](https://x.com/shmopixbzn/status/2133306712731836852) · 对照测试
 
 ```text
 twin-crescent void sickle, glowing crystal blade, hooked steel head, wrapped grip.
 ```
-
-[↑ 返回三维实验](README.md#three)
 
 ---
 
@@ -1320,15 +1240,11 @@ twin-crescent void sickle, glowing crystal blade, hooked steel head, wrapped gri
 
 ## 日式街道漫游
 
-[← 画廊](README.md#three) · [@minoaimino](https://x.com/minoaimino/status/2131955172922544374) · [▶ 19 秒](https://x.com/minoaimino/status/2131955172922544374)
-
-**提示词原文**
+[←](README.md#world) · [@minoaimino](https://x.com/minoaimino/status/2131955172922544374)
 
 ```text
 ウォークスルーできる日本の街を作って
 ```
-
-[↑ 返回三维实验](README.md#three)
 
 ---
 
@@ -1336,9 +1252,7 @@ twin-crescent void sickle, glowing crystal blade, hooked steel head, wrapped gri
 
 ## 同一场景的材质迭代
 
-[← 画廊](README.md#three) · [@semichenkko](https://x.com/semichenkko/status/2134071807774802021) · [▶ 20 秒](https://x.com/semichenkko/status/2134071807774802021) · [原词出处](https://x.com/semichenkko/status/2134072345975513316)
-
-**版本对照**
+[←](README.md#world) · [@semichenkko](https://x.com/semichenkko/status/2134071807774802021) · [版本对照](https://x.com/semichenkko/status/2134072345975513316)
 
 ```text
 Create a photorealistic first-person 3D walking simulator in a narrow Japanese street at night, inspired by Tokyo's Koenji district after rain.
@@ -1357,8 +1271,6 @@ Add natural camera movement, physics-based interactions, spatial audio, footstep
 
 No visible hands, no HUD. Prioritize photorealism, realistic materials, environmental details and immersive AAA-quality graphics.
 ```
-
-[↑ 返回三维实验](README.md#three)
 
 ---
 
@@ -1386,6 +1298,4 @@ finish my game alchemist in blender from my tripo model. work in python, one ble
 
 [↑ 返回三维实验](README.md#three)
 
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

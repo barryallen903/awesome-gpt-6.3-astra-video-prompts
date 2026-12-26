@@ -1,16 +1,12 @@
 # GPT-6.3 Astra · 动效、手绘与音乐
 
-[全部画面](gallery.md) · [首页](README.md) · [来源与标记](sources.md#motionvideo)
-
-「提示词原文」已在发帖正文中找到。「社区收录」保留公开整理页的文字。请先检查引用的素材、权限和渲染用量。
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2131917480549634217"></a>
 
 ## 一暂停就消失的奔马
 
-[← 画廊](gallery.md#motion) · [@kloss_xyz](https://x.com/kloss_xyz/status/2131917480549634217) · [▶ 16 秒](https://motionvideo.xyz/videos/kloss_xyz-40c62c) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kloss_xyz-40c62c.md)
-
-**反推实验**　参照视觉案例
+[←](README.md#motion) · [@kloss_xyz](https://x.com/kloss_xyz/status/2131917480549634217) · [▶ 16 秒](https://motionvideo.xyz/videos/kloss_xyz-40c62c) · [反推词 1](https://x.com/kloss_xyz/status/2131917609637675395) [反推词 2](https://x.com/SteveKBark/status/2131402499508896144) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kloss_xyz-40c62c.md) · 参考视频 · [飞鸟参考片](https://x.com/SteveKBark/status/2131402499508896144)
 
 ```text
 Make an incredibly beautiful, dynamic, premium, stunning and elegant 15–30 second motion graphics reel using motion-defined form perception, in the exact perceptual manner demonstrated in the attached reference video.
@@ -127,19 +123,13 @@ Everything else is your call.
 Execute the entire production autonomously and deliver the finished MP4. Do not stop at a concept, storyboard, explanation or implementation plan.
 ```
 
-> 作者说明借助反推研究了另一段作品的视觉规律。这里收的是本次试做用词，不能据此推断被参考作品的原始指令。
-
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131481879480340545"></a>
 
-## 十二万粒子画出雨夜骑行
+## 十二万颗粒子画出的雨夜
 
-[← 画廊](gallery.md#motion) · [@Densitylucky](https://x.com/Densitylucky/status/2131481879480340545) · [▶ 作品](https://motionvideo.xyz/videos/densitylucky-173c3f) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-173c3f.md)
-
-**社区收录**
+[←](README.md#picks) · [@Densitylucky](https://x.com/Densitylucky/status/2131481879480340545) · [▶ 25 秒](https://motionvideo.xyz/videos/densitylucky-173c3f) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-173c3f.md)
 
 ```text
 请生成一个独立的单文件 HTML 3D 视觉奇观：《流体光影 · WebGPU 12 万粒子雨夜鹈鹕骑行（WebGPU Pelican）》。
@@ -172,8 +162,6 @@ WebGPU 工程健壮性要求（务必严格遵守）：
 - 使用 `depth24plus` 深度缓冲渲染 3D 鹈鹕与单车实体，粒子与车灯光锥采用关闭深度写入的加法混合（Additive Blending）与柔和圆形辉光片元，并开启 ACES 色调映射与高分屏 DPR 适配；不支持 WebGPU 的浏览器显示简洁提示。以及给我录制成视频
 ```
 
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131588184765063368"></a>
@@ -198,9 +186,7 @@ show me what you can do with 3D pre-vis reference. make a 3d previs for an actio
 
 ## 一笔笔画出瑞士山湖的落日
 
-[← 画廊](gallery.md#motion) · [@MrTacticalX](https://x.com/MrTacticalX/status/2131520787115049238) · [▶ 作品](https://motionvideo.xyz/videos/mrtacticalx-3eaa28) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mrtacticalx-3eaa28.md)
-
-**社区收录**
+[←](README.md#motion) · [@MrTacticalX](https://x.com/MrTacticalX/status/2131520787115049238) · [▶ 原片](https://motionvideo.xyz/videos/mrtacticalx-3eaa28) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mrtacticalx-3eaa28.md)
 
 ```text
 Make a video of you painting a real-looking oil painting, stroke by stroke: a Swiss mountain lake at sunset. At the end you sign it "Astra" in the bottom-left corner, like a real artist. Work alone, without sub agents.
@@ -238,17 +224,13 @@ Before the final
 Look at the painting at full size and at the progress frames yourself. Keep improving the brush engine and the painting until you'd be proud to hang it.
 ```
 
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131669576094249384"></a>
 
 ## 从手绘延时到三维图层拆解
 
-[← 画廊](gallery.md#motion) · [@toyxyz3](https://x.com/toyxyz3/status/2131669576094249384) · [▶ 20 秒](https://motionvideo.xyz/videos/toyxyz3-f6daa7) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/toyxyz3-f6daa7.md)
-
-**社区收录**　参考图
+[←](README.md#motion) · [@toyxyz3](https://x.com/toyxyz3/status/2131669576094249384) · [▶ 20 秒](https://motionvideo.xyz/videos/toyxyz3-f6daa7) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/toyxyz3-f6daa7.md) · 参考图
 
 ```text
 Create a timelapse video showing how this image would be drawn by hand, following the correct and realistic drawing process from start to finish.
@@ -259,17 +241,13 @@ Arrange the layers in the correct stacking order and show the drawing process as
 Once the artwork is complete, include a final sequence in which the layers are separated in 3D space, clearly visualizing their stacking order and how they combine to form the finished artwork.
 ```
 
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131826426726715793"></a>
 
-## 一个普通界面变成一场视觉实验
+## 界面上的视觉实验
 
-[← 画廊](gallery.md#motion) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2131826426726715793) · [▶ 132 秒](https://motionvideo.xyz/videos/pradeepxkapoor-560358) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pradeepxkapoor-560358.md)
-
-**社区收录**
+[←](README.md#motion) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2131826426726715793) · [▶ 2:12](https://motionvideo.xyz/videos/pradeepxkapoor-560358) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pradeepxkapoor-560358.md)
 
 ```text
 I want you to create an extraordinarily ambitious, original, code-generated cinematic short film.
@@ -319,23 +297,17 @@ The ambition is not to create something impressive for an AI-generated video.
 The ambition is to create something impressive, period.
 ```
 
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131764338914394384"></a>
 
 ## 分数越高，画面消失得越多
 
-[← 画廊](gallery.md#motion) · [@ctrlswing](https://x.com/ctrlswing/status/2131764338914394384) · [▶ 15 秒](https://motionvideo.xyz/videos/ctrlswing-ba692a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ctrlswing-ba692a.md)
-
-**提示词原文**
+[←](README.md#motion) · [@ctrlswing](https://x.com/ctrlswing/status/2131764338914394384) · [▶ 15 秒](https://motionvideo.xyz/videos/ctrlswing-ba692a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ctrlswing-ba692a.md)
 
 ```text
 Build a full-screen generative artwork. Start with a rich, irregular field of shapes. Every second, a fictional optimizer improves one visible score while quietly erasing something the score doesn’t measure. Let the viewer set the metric, watch what disappears, then rewind and try a different one. No narration or dashboard chrome. The idea should come through in the motion alone. Prototype three visual treatments and deliver the strongest as a browser piece and a 15-second seamless loop.
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -343,9 +315,7 @@ Build a full-screen generative artwork. Start with a rich, irregular field of sh
 
 ## 骑车鹈鹕的杂志矢量插画
 
-[← 画廊](gallery.md#motion) · [@Densitylucky](https://x.com/Densitylucky/status/2131476112069079207) · [▶ 10 秒](https://motionvideo.xyz/videos/densitylucky-02382f) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-02382f.md)
-
-**社区收录**
+[←](README.md#motion) · [@Densitylucky](https://x.com/Densitylucky/status/2131476112069079207) · [▶ 10 秒](https://motionvideo.xyz/videos/densitylucky-02382f) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-02382f.md)
 
 ```text
 请生成一个独立的、可直接渲染的完整 SVG（viewBox="0 0 800 600"），画面为侧面视角的「鹈鹕骑自行车」。
@@ -360,23 +330,17 @@ Build a full-screen generative artwork. Start with a rich, irregular field of sh
 以及给我录制成视频
 ```
 
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131592651703267353"></a>
 
 ## 一笔笔画出梵高的星月夜
 
-[← 画廊](gallery.md#motion) · [@jordan1oi](https://x.com/jordan1oi/status/2131592651703267353) · [▶ 78 秒](https://motionvideo.xyz/videos/jordan1oi-2969dc) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jordan1oi-2969dc.md)
-
-**提示词原文**
+[←](README.md#motion) · [@jordan1oi](https://x.com/jordan1oi/status/2131592651703267353) · [▶ 1:18](https://motionvideo.xyz/videos/jordan1oi-2969dc) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jordan1oi-2969dc.md)
 
 ```text
 Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse video showing the process of the image being created—as if it were being drawn by hand—with each step appearing in the correct sequence.
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -384,15 +348,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 15秒动效设计师作品集
 
-[← 画廊](gallery.md#motion) · [@Leviwoyun](https://x.com/Leviwoyun/status/2131632369488851168) · [▶ 15 秒](https://motionvideo.xyz/videos/leviwoyun-a6af09) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leviwoyun-a6af09.md)
-
-**提示词原文**
+[←](README.md#motion) · [@Leviwoyun](https://x.com/Leviwoyun/status/2131632369488851168) · [▶ 15 秒](https://motionvideo.xyz/videos/leviwoyun-a6af09) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leviwoyun-a6af09.md)
 
 ```text
 制作一段 15 秒的动效视频，展示你是一位多么出色的动态设计师，就像是你简历上的作品集一样，使用任何你认为能产出最佳效果的工具或技术。你拥有完全的创作自由，优先追求卓越的视觉设计、大胆的艺术指导、引人注目的构图和富有力量的动态表现，让每一秒都有价值，全力以赴
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -400,15 +360,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 手绘动画电影主视觉的全过程
 
-[← 画廊](gallery.md#motion) · [@ishizuka_kaito](https://x.com/ishizuka_kaito/status/2131760922050093200) · [▶ 55 秒](https://motionvideo.xyz/videos/ishizuka_kaito-3a4b6a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ishizuka_kaito-3a4b6a.md)
-
-**提示词原文**
+[←](README.md#motion) · [@ishizuka_kaito](https://x.com/ishizuka_kaito/status/2131760922050093200) · [▶ 55 秒](https://motionvideo.xyz/videos/ishizuka_kaito-3a4b6a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ishizuka_kaito-3a4b6a.md)
 
 ```text
 まず日本のアニメ映画のキービジュアル風画像生成してください。 次に、ペンタブレットで描く前提で必要に応じて回転させながら手書きした場合のタイムラプス動画を完全に正しい順序で描画した動画を作ってください
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -416,15 +372,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 用 Python 做前卫配乐动效
 
-[← 画廊](gallery.md#motion) · [@itnavi2022](https://x.com/itnavi2022/status/2131816958693986696) · [▶ 30 秒](https://motionvideo.xyz/videos/itnavi2022-8951e2) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/itnavi2022-8951e2.md)
-
-**提示词原文**
+[←](README.md#motion) · [@itnavi2022](https://x.com/itnavi2022/status/2131816958693986696) · [▶ 30 秒](https://motionvideo.xyz/videos/itnavi2022-8951e2) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/itnavi2022-8951e2.md)
 
 ```text
 最高レベルのモーショングラフィックデザイナーとして、アバンギャルドでエキセントリックな凄いセンスの30秒間の音楽付きモーションピクチャーを全力で作成して。動画生成モデルは使わず、Pythonで作って
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -432,15 +384,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 一笔笔画出《洛神赋》里的仕女
 
-[← 画廊](gallery.md#motion) · [@ladeng07](https://x.com/ladeng07/status/2131840571312656673) · [▶ 作品](https://motionvideo.xyz/videos/ladeng07-bd8624) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ladeng07-bd8624.md)
-
-**提示词原文**
+[←](README.md#motion) · [@ladeng07](https://x.com/ladeng07/status/2131840571312656673) · [▶ 原片](https://motionvideo.xyz/videos/ladeng07-bd8624) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ladeng07-bd8624.md)
 
 ```text
 请你用Dot的内置GPT 6.3 astra子代理执行：首先，请根据《洛神赋》生成一幅中国国画仕女图。然后，制作一段视频，完整、正确地按顺序展示毛笔绘制这张图片的过程，做成延时摄影视频
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -448,15 +396,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 中国女孩肖像的手绘延时
 
-[← 画廊](gallery.md#motion) · [@_aizjj](https://x.com/_aizjj/status/2131681238985715963) · [▶ 55 秒](https://motionvideo.xyz/videos/_aizjj-139180) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/_aizjj-139180.md)
-
-**提示词原文**
+[←](README.md#motion) · [@_aizjj](https://x.com/_aizjj/status/2131681238985715963) · [▶ 55 秒](https://motionvideo.xyz/videos/_aizjj-139180) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/_aizjj-139180.md)
 
 ```text
 首先，生成一张符合东方审美、眉眼温柔、气质清婉的中国女孩图片。然后，假设这张图片是手绘的，请按照完全正确的绘画顺序，制作一段延时绘画视频。9:16 竖屏构图。
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -464,15 +408,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 动效设计师的半分钟求职短片
 
-[← 画廊](gallery.md#motion) · [@esrhengwu](https://x.com/esrhengwu/status/2131689999154475052) · [▶ 30 秒](https://motionvideo.xyz/videos/esrhengwu-f99ff7) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/esrhengwu-f99ff7.md)
-
-**提示词原文**
+[←](README.md#motion) · [@esrhengwu](https://x.com/esrhengwu/status/2131689999154475052) · [▶ 30 秒](https://motionvideo.xyz/videos/esrhengwu-f99ff7) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/esrhengwu-f99ff7.md)
 
 ```text
 制作一支充满动感的30秒MG动画视频，充分展现你作为顶级动效设计师的创意、审美和动画制作能力，就像这是你用来求职的个人作品集短片。全力以赴。
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -480,15 +420,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 鹈鹕骑车的SVG平面动画
 
-[← 画廊](gallery.md#motion) · [@emptiset](https://x.com/emptiset/status/2131478946982297738) · [▶ 13 秒](https://motionvideo.xyz/videos/emptiset-e87bc3) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/emptiset-e87bc3.md)
-
-**提示词原文**
+[←](README.md#motion) · [@emptiset](https://x.com/emptiset/status/2131478946982297738) · [▶ 13 秒](https://motionvideo.xyz/videos/emptiset-e87bc3) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/emptiset-e87bc3.md)
 
 ```text
 创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，不需要任何测试，不要有任何限制
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -496,16 +432,12 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 金色羽毛的光影实验
 
-[← 画廊](gallery.md#motion) · [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ/status/2131689727858479281) · [▶ 48 秒](https://motionvideo.xyz/videos/proofofvibe_hq-2d9679) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/proofofvibe_hq-2d9679.md)
-
-**社区收录**
+[←](README.md#motion) · [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ/status/2131689727858479281) · [▶ 48 秒](https://motionvideo.xyz/videos/proofofvibe_hq-2d9679) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/proofofvibe_hq-2d9679.md)
 
 ```text
 我想做一个非常有艺术感的视频，用纯代码制作，但要非常精致，充满艺术格调，带着一点神圣感，不拘于是什么形式。你可以充分发挥你的想象力，给我一个惊喜。
 我不急于看到结果。请给自己充分的时间进行创作、试验、渲染、自我审视和反复迭代。你可以随时推翻自己的设计，重新构思。不要满足于完成任务，请以一部能够让观众主动分享、反复观看的作品为目标。
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -513,15 +445,11 @@ Generate an image of Van Gogh’s *The Starry Night*. Then, create a time-lapse 
 
 ## 不用一句话，让人看见爱
 
-[← 画廊](gallery.md#motion) · [@TheXSami](https://x.com/TheXSami/status/2131667096740245705) · [▶ 48 秒](https://motionvideo.xyz/videos/thexsami-3e2174) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/thexsami-3e2174.md)
-
-**提示词原文**
+[←](README.md#motion) · [@TheXSami](https://x.com/TheXSami/status/2131667096740245705) · [▶ 48 秒](https://motionvideo.xyz/videos/thexsami-3e2174) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/thexsami-3e2174.md)
 
 ```text
 show me what love looks like without words
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -529,15 +457,11 @@ show me what love looks like without words
 
 ## 日漫少女的速绘过程
 
-[← 画廊](gallery.md#motion) · [@alancryptoX](https://x.com/alancryptoX/status/2131657930491756614) · [▶ 作品](https://motionvideo.xyz/videos/alancryptox-6556d5) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/alancryptox-6556d5.md)
-
-**社区收录**
+[←](README.md#motion) · [@alancryptoX](https://x.com/alancryptoX/status/2131657930491756614) · [▶ 原片](https://motionvideo.xyz/videos/alancryptox-6556d5) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/alancryptox-6556d5.md)
 
 ```text
 Trước tiên, hãy tạo một cô gái dễ thương theo phong cách anime Nhật Bản bằng công cụ tạo ảnh. Tiếp theo, hãy tạo một video quay nhanh quá trình vẽ tay bức ảnh đó, với các bước được vẽ theo đúng thứ tự hoàn toàn.
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -545,15 +469,11 @@ Trước tiên, hãy tạo một cô gái dễ thương theo phong cách anime N
 
 ## 希腊烤肉卷的食材自动叠起
 
-[← 画廊](gallery.md#motion) · [@TassosMorfis](https://x.com/TassosMorfis/status/2131498627575206211) · [▶ 15 秒](https://motionvideo.xyz/videos/tassosmorfis-c97130) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/tassosmorfis-c97130.md)
-
-**社区收录**
+[←](README.md#motion) · [@TassosMorfis](https://x.com/TassosMorfis/status/2131498627575206211) · [▶ 15 秒](https://motionvideo.xyz/videos/tassosmorfis-c97130) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/tassosmorfis-c97130.md)
 
 ```text
 Make me a 3D video that shows how a gyro is assembled. I do not want to see the hands of someone making it : just the ingredients as they layer in
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -561,15 +481,11 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 手绘稲沢歩実的啦啦队造型
 
-[← 画廊](gallery.md#motion) · [@Februar_dd](https://x.com/Februar_dd/status/2131772714818142470) · [▶ 作品](https://motionvideo.xyz/videos/februar_dd-2e6589) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/februar_dd-2e6589.md)
-
-**社区收录**
+[←](README.md#motion) · [@Februar_dd](https://x.com/Februar_dd/status/2131772714818142470) · [▶ 原片](https://motionvideo.xyz/videos/februar_dd-2e6589) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/februar_dd-2e6589.md)
 
 ```text
 まず画像生成で稲沢歩実のチア衣装の膝から上のイラストを生成してください。画像はCFGが高過ぎない、線のすっきりした画像です。次に、その画像を手書きした場合のタイムラプス動画を、実際の動画を参考に正しい順序で描画した動画を作ってください
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -577,9 +493,7 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 从白纸到肖像的逐笔延时
 
-[← 画廊](gallery.md#motion) · [@Rieizo](https://x.com/Rieizo/status/2131702208576237673) · [▶ 作品](https://motionvideo.xyz/videos/rieizo-8ecf8e) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rieizo-8ecf8e.md)
-
-**社区收录**　肖像参考
+[←](README.md#motion) · [@Rieizo](https://x.com/Rieizo/status/2131702208576237673) · [▶ 原片](https://motionvideo.xyz/videos/rieizo-8ecf8e) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rieizo-8ecf8e.md) · 肖像参考
 
 ```text
 添付画像をお手本に、白紙からデジタルブラシで絵を描き、その制作過程をタイムラプス動画にしてください。
@@ -593,23 +507,17 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 全ストロークを記録し、元画像がなくても白紙から同じ絵を再描画できるようにしてください。
 ```
 
-[↑ 返回动效与手绘](gallery.md#motion)
-
 ---
 
 <a id="p-2131576920127263116"></a>
 
 ## 骑车鹈鹕的三维动画
 
-[← 画廊](gallery.md#motion) · [@hungryturbo](https://x.com/hungryturbo/status/2131576920127263116) · [▶ 22 秒](https://motionvideo.xyz/videos/hungryturbo-f85225) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hungryturbo-f85225.md)
-
-**提示词原文**
+[←](README.md#motion) · [@hungryturbo](https://x.com/hungryturbo/status/2131576920127263116) · [▶ 22 秒](https://motionvideo.xyz/videos/hungryturbo-f85225) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hungryturbo-f85225.md)
 
 ```text
 创建一个HTML，内容是一个鹈鹕骑自行车的3D动画。
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -617,15 +525,11 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 从起稿到完稿画出动漫女孩
 
-[← 画廊](gallery.md#motion) · [@catboy1006](https://x.com/catboy1006/status/2131947466732003838) · [▶ 作品](https://motionvideo.xyz/videos/catboy1006-01ed4d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/catboy1006-01ed4d.md)
-
-**社区收录**
+[←](README.md#motion) · [@catboy1006](https://x.com/catboy1006/status/2131947466732003838) · [▶ 原片](https://motionvideo.xyz/videos/catboy1006-01ed4d) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/catboy1006-01ed4d.md)
 
 ```text
 首先，请生成一张日式动漫风格的可爱女孩图片。然后，制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频，在视频过程中要模仿人类画手的一些操作，比如说旋转、放大等动作
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -633,16 +537,12 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 让原图慢慢变成水彩画
 
-[← 画廊](gallery.md#motion) · [@glum_ai](https://x.com/glum_ai/status/2131984131949314233) · [▶ 15 秒](https://motionvideo.xyz/videos/glum_ai-d82bcc) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/glum_ai-d82bcc.md)
-
-**提示词原文**　参考图
+[←](README.md#motion) · [@glum_ai](https://x.com/glum_ai/status/2131984131949314233) · [▶ 15 秒](https://motionvideo.xyz/videos/glum_ai-d82bcc) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/glum_ai-d82bcc.md) · 参考图
 
 ```text
 この画像をスタートにして水彩画に変わっていく
 タイムラプス動画を作って
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -650,15 +550,11 @@ Make me a 3D video that shows how a gyro is assembled. I do not want to see the 
 
 ## 用SVG画骑自行车的鹈鹕
 
-[← 画廊](gallery.md#motion) · [@Cryptoyangx](https://x.com/Cryptoyangx/status/2131569953522561074) · [▶ 作品](https://motionvideo.xyz/videos/cryptoyangx-733948) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cryptoyangx-733948.md)
-
-**社区收录**
+[←](README.md#motion) · [@Cryptoyangx](https://x.com/Cryptoyangx/status/2131569953522561074) · [▶ 原片](https://motionvideo.xyz/videos/cryptoyangx-733948) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cryptoyangx-733948.md)
 
 ```text
 Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle.
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -666,15 +562,11 @@ Create a self-contained HTML file with a 2D SVG animation of a pelican riding a 
 
 ## 手绘 Ally 的延时录像
 
-[← 画廊](gallery.md#motion) · [@Naoya_Hishida](https://x.com/Naoya_Hishida/status/2131640944218997087) · [▶ 60 秒](https://motionvideo.xyz/videos/naoya_hishida-4e7bdd) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/naoya_hishida-4e7bdd.md)
-
-**提示词原文**　角色资料
+[←](README.md#motion) · [@Naoya_Hishida](https://x.com/Naoya_Hishida/status/2131640944218997087) · [▶ 1:00](https://motionvideo.xyz/videos/naoya_hishida-4e7bdd) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/naoya_hishida-4e7bdd.md) · 角色资料
 
 ```text
 画像生成を使わずに手書きでAllyを描いてタイムラプス撮って
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -682,15 +574,11 @@ Create a self-contained HTML file with a 2D SVG animation of a pelican riding a 
 
 ## 分十二层还原一幅画的手绘过程
 
-[← 画廊](gallery.md#motion) · [@EvoLinkAi](https://x.com/EvoLinkAi/status/2131901922080686496) · [▶ 作品](https://motionvideo.xyz/videos/evolinkai-de3b99) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/evolinkai-de3b99.md)
-
-**社区收录**　参考画作
+[←](README.md#motion) · [@EvoLinkAi](https://x.com/EvoLinkAi/status/2131901922080686496) · [▶ 原片](https://motionvideo.xyz/videos/evolinkai-de3b99) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/evolinkai-de3b99.md) · 参考画作
 
 ```text
 create a timelapse video showing the drawing process as if that image were being drawn by hand, in the exact correct order.
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -698,15 +586,11 @@ create a timelapse video showing the drawing process as if that image were being
 
 ## 把照片变成日漫手绘延时
 
-[← 画廊](gallery.md#motion) · [@derek_wall90176](https://x.com/derek_wall90176/status/2131715381563965706) · [▶ 作品](https://motionvideo.xyz/videos/derek_wall90176-dbd3ce) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/derek_wall90176-dbd3ce.md)
-
-**社区收录**　参考照片
+[←](README.md#motion) · [@derek_wall90176](https://x.com/derek_wall90176/status/2131715381563965706) · [▶ 原片](https://motionvideo.xyz/videos/derek_wall90176-dbd3ce) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/derek_wall90176-dbd3ce.md) · 参考照片
 
 ```text
 请你根据我给你的图片内容，首先，转换成日式动漫风格的平面图片。然后，制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -714,15 +598,11 @@ create a timelapse video showing the drawing process as if that image were being
 
 ## 鹈鹕踩单车的二维动画
 
-[← 画廊](gallery.md#motion) · [@Mingye_ovo](https://x.com/Mingye_ovo/status/2131487133395476977) · [▶ 作品](https://motionvideo.xyz/videos/mingye_ovo-93e2d6) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mingye_ovo-93e2d6.md)
-
-**社区收录**
+[←](README.md#motion) · [@Mingye_ovo](https://x.com/Mingye_ovo/status/2131487133395476977) · [▶ 原片](https://motionvideo.xyz/videos/mingye_ovo-93e2d6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mingye_ovo-93e2d6.md)
 
 ```text
 制作鹈鹕骑车的SVG2D动画
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -730,15 +610,11 @@ create a timelapse video showing the drawing process as if that image were being
 
 ## 把一段读书录音变成视频
 
-[← 画廊](gallery.md#motion) · [@DavidqqCrypto](https://x.com/DavidqqCrypto/status/2131969848372518988) · [▶ 作品](https://motionvideo.xyz/videos/davidqqcrypto-95d651) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/davidqqcrypto-95d651.md)
-
-**社区收录**　读书录音
+[←](README.md#motion) · [@DavidqqCrypto](https://x.com/DavidqqCrypto/status/2131969848372518988) · [▶ 原片](https://motionvideo.xyz/videos/davidqqcrypto-95d651) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/davidqqcrypto-95d651.md) · 读书录音
 
 ```text
 用我这段读书音频做一个视频。
 ```
-
-[↑ 返回动效与手绘](gallery.md#motion)
 
 ---
 
@@ -746,15 +622,11 @@ create a timelapse video showing the drawing process as if that image were being
 
 ## 雷声和轰鸣点亮霓虹声波
 
-[← 画廊](gallery.md#music) · [@imikerussell](https://x.com/imikerussell/status/2131550601389412660) · [▶ 15 秒](https://motionvideo.xyz/videos/imikerussell-2b16ae) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/imikerussell-2b16ae.md)
-
-**社区收录**　Firefly MCP
+[←](README.md#music) · [@imikerussell](https://x.com/imikerussell/status/2131550601389412660) · [▶ 15 秒](https://motionvideo.xyz/videos/imikerussell-2b16ae) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/imikerussell-2b16ae.md) · Firefly MCP
 
 ```text
 Use the Firefly MCP to generate three sound effects: a deep cinematic boom, a glassy riser and a thunderstorm. Then make a 15-second video where neon audio waveforms and spectrum bars react to those exact sounds, in sync, with the sounds as the soundtrack. 3840x2160, 30 fps, saved as waveform.mp4 in this folder. One go, no questions.
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -762,16 +634,12 @@ Use the Firefly MCP to generate three sound effects: a deep cinematic boom, a gl
 
 ## FRACTURE 电子乐激光秀
 
-[← 画廊](gallery.md#music) · [@pimenov](https://x.com/pimenov/status/2131709164116492486) · [▶ 30 秒](https://motionvideo.xyz/videos/pimenov-605776) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pimenov-605776.md)
-
-**社区收录**
+[←](README.md#music) · [@pimenov](https://x.com/pimenov/status/2131709164116492486) · [▶ 30 秒](https://motionvideo.xyz/videos/pimenov-605776) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pimenov-605776.md)
 
 ```text
 Создай FRACTURE — 30-секундное фестивальное лазерное шоу и оригинальный жёсткий бростеп в одном автономном Python-скрипте. С нуля синтезируй ударные, саб F1, рычащий FM-бас с подвижными формантами и металлический ответный рифф.150 BPM, фа минор. Первый дроп на 6,4 с, брейк на 12,8 с, темнота с 15,6 с. На 16-й секунде дай второй, более тяжёлый дроп с триолями и впервые раскрой всю ширину сцены. На 28,8 с последний удар, лучи в точку, хвост до 30 с. Неподвижный вид из центра зала. Подвесной расколотый кристалл, чёрная сцена,
 реалистичная дымка, отражения на полу и тёмные силуэты зрителей. 12 лазерных проекторов, 32 подвижных прожектора и 24 контровых источника. От синего и изумрудного перейди к красному и ледяному белому. Светом и музыкой управляет единая партитура. Без готовых медиа, шрифтов, семплов и сетевых сервисов. Проверь звук и изображение, исправь слабые места. Экспортируй MP4 4K и 1080p при 60 кадрах/с и WAV 24 бит 48 кГц. Сохрани исходник и все результаты в одном ZIP.
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -779,15 +647,11 @@ Use the Firefly MCP to generate three sound effects: a deep cinematic boom, a gl
 
 ## 从深夜到清晨的像素便利店
 
-[← 画廊](gallery.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131973104763310367) · [▶ 240 秒](https://motionvideo.xyz/videos/mmmryo-e91519) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-e91519.md)
-
-**提示词原文**
+[←](README.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131973104763310367) · [▶ 4:00](https://motionvideo.xyz/videos/mmmryo-e91519) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-e91519.md) · 歌词和音频 · ACE Music v1 Flash
 
 ```text
 Lo-FiなMVを作って。不可思議が多い街の話し。夜から朝にかけての物語。シーンはコンビニの中から外、駅などに移っていくけど、最後のサビでコンビニの中に戻る。フォントの選択にこだわって。ゆるい雰囲気を残す。
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -795,15 +659,11 @@ Lo-FiなMVを作って。不可思議が多い街の話し。夜から朝にか�
 
 ## 歌词堆成城市又在副歌炸开
 
-[← 画廊](gallery.md#music) · [@noel_ai_lab](https://x.com/noel_ai_lab/status/2131985164964348211) · [▶ 31 秒](https://motionvideo.xyz/videos/noel_ai_lab-bb71dd) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/noel_ai_lab-bb71dd.md)
-
-**提示词原文**
+[←](README.md#music) · [@noel_ai_lab](https://x.com/noel_ai_lab/status/2131985164964348211) · [▶ 31 秒](https://motionvideo.xyz/videos/noel_ai_lab-bb71dd) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/noel_ai_lab-bb71dd.md)
 
 ```text
 Suno MCPで曲を作って、その曲に合わせて歌詞を3Dの街にしてほしい。キックに合わせて文字が積み上がって、カメラが一気に引く。サビ直前に一瞬無音になって、サビで街ごと爆発するように
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -811,9 +671,7 @@ Suno MCPで曲を作って、その曲に合わせて歌詞を3Dの街にして�
 
 ## 在银河上空演奏一件新乐器
 
-[← 画廊](gallery.md#music) · [@ZryMiller](https://x.com/ZryMiller/status/2131553235622375444) · [▶ 30 秒](https://motionvideo.xyz/videos/zrymiller-c55cf3) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zrymiller-c55cf3.md)
-
-**社区收录**　Blender
+[←](README.md#music) · [@ZryMiller](https://x.com/ZryMiller/status/2131553235622375444) · [▶ 30 秒](https://motionvideo.xyz/videos/zrymiller-c55cf3) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zrymiller-c55cf3.md) · Blender
 
 ```text
 $x-video
@@ -821,17 +679,13 @@ $x-video
  I want you to make a unique and creative instrument, write a full song with it and record a 30 second video of it playing above the galaxy. It should be other wordly and like nothing that has ever been created. Everything should be hyper realistic. only use Astra 6.3 max subagents and judges. This should blow my mind
 ```
 
-[↑ 返回音乐与节奏](gallery.md#music)
-
 ---
 
 <a id="p-2131985524554617152"></a>
 
 ## 凌晨便利店和车站的都市怪谈
 
-[← 画廊](gallery.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131985524554617152) · [▶ 189 秒](https://motionvideo.xyz/videos/mmmryo-d13dda) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-d13dda.md)
-
-**提示词原文**　自备歌曲
+[←](README.md#music) · [@mmmryo](https://x.com/mmmryo/status/2131985524554617152) · [▶ 3:09](https://motionvideo.xyz/videos/mmmryo-d13dda) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mmmryo-d13dda.md) · 歌词和音频 · UK Garage
 
 ```text
 この曲でMVを作って。
@@ -842,17 +696,13 @@ $x-video
 人類と怪異がテーマの世界。舞台はAM2:00のコンビニ、AM4:00の駅。登場する怪異は「くちさけ女」「人面犬」「てけてけ」「赤い紙、青い紙」「きさらぎ駅」「メリーさん」「エレベーターで異世界に行く方法」。主人公はこれらを「みないふり、しらないふり」としながら、受け入れてる。しかし最後のほうで「それでも たまには レジのはしに にくまん はんぶん おいとくよ」と、コミュニケーションをとる姿勢。
 ```
 
-[↑ 返回音乐与节奏](gallery.md#music)
-
 ---
 
 <a id="p-2131739671604723978"></a>
 
 ## 把 Astra 热梗唱成动漫说唱
 
-[← 画廊](gallery.md#music) · [@blueskylh1](https://x.com/blueskylh1/status/2131739671604723978) · [▶ 170 秒](https://motionvideo.xyz/videos/blueskylh1-089905) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/blueskylh1-089905.md)
-
-**社区收录**
+[←](README.md#music) · [@blueskylh1](https://x.com/blueskylh1/status/2131739671604723978) · [▶ 2:50](https://motionvideo.xyz/videos/blueskylh1-089905) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/blueskylh1-089905.md)
 
 ```text
 请为 GPT-6.3 ASTRA 制作一支惊艳的英文说唱 MV。
@@ -872,23 +722,17 @@ $x-video
 最终交付一支完整的 1080P、30FPS、有音乐、有剧情、有视觉冲击力的 MP4 成片。请自主完成制作并检查画质，直到达到可发布的水准。
 ```
 
-[↑ 返回音乐与节奏](gallery.md#music)
-
 ---
 
 <a id="p-2131595344773570827"></a>
 
 ## OVRBYTE登台打碟
 
-[← 画廊](gallery.md#music) · [@WeedleChamp](https://x.com/WeedleChamp/status/2131595344773570827) · [▶ 64 秒](https://motionvideo.xyz/videos/weedlechamp-e87de3) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/weedlechamp-e87de3.md)
-
-**提示词原文**
+[←](README.md#music) · [@WeedleChamp](https://x.com/WeedleChamp/status/2131595344773570827) · [▶ 1:04](https://motionvideo.xyz/videos/weedlechamp-e87de3) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/weedlechamp-e87de3.md)
 
 ```text
 Make yourself a dubstep character like Marshmello. And then make some sick dubstep animating your character playing it
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -896,9 +740,7 @@ Make yourself a dubstep character like Marshmello. And then make some sick dubst
 
 ## 跟着歌谣背元素符号
 
-[← 画廊](gallery.md#music) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131743654067007821) · [▶ 32 秒](https://motionvideo.xyz/videos/ayu_ai_0912-b3d494) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-b3d494.md)
-
-**社区收录**
+[←](README.md#music) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131743654067007821) · [▶ 32 秒](https://motionvideo.xyz/videos/ayu_ai_0912-b3d494) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-b3d494.md)
 
 ```text
 すいへいりーべーぼくのふねっていう感じで
@@ -909,23 +751,17 @@ Make yourself a dubstep character like Marshmello. And then make some sick dubst
 １６：９で。
 ```
 
-[↑ 返回音乐与节奏](gallery.md#music)
-
 ---
 
 <a id="p-2131581745569103875"></a>
 
 ## 轻快的立体歌词MV
 
-[← 画廊](gallery.md#music) · [@shuminchuuu](https://x.com/shuminchuuu/status/2131581745569103875) · [▶ 32 秒](https://motionvideo.xyz/videos/shuminchuuu-6c4e12) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shuminchuuu-6c4e12.md)
-
-**提示词原文**　Three.js
+[←](README.md#music) · [@shuminchuuu](https://x.com/shuminchuuu/status/2131581745569103875) · [▶ 32 秒](https://motionvideo.xyz/videos/shuminchuuu-6c4e12) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shuminchuuu-6c4e12.md) · Three.js
 
 ```text
 MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -933,15 +769,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## Astra 给自己写歌拍 MV
 
-[← 画廊](gallery.md#music) · [@wsiwsii](https://x.com/wsiwsii/status/2131637455963189337) · [▶ 作品](https://motionvideo.xyz/videos/wsiwsii-4c08c0) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wsiwsii-4c08c0.md)
-
-**社区收录**　Blender
+[←](README.md#music) · [@wsiwsii](https://x.com/wsiwsii/status/2131637455963189337) · [▶ 原片](https://motionvideo.xyz/videos/wsiwsii-4c08c0) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wsiwsii-4c08c0.md) · Blender
 
 ```text
 写一首歌，展示你是世界上最聪明的模型，并证明你现在已经能理解声音和视频了。用 Suno 创作这首歌。音乐完成后，为自己制作一段与内容相符的视频短片。只用代码完成这件事。
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -949,15 +781,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 优雅角色唱起蹩脚小诗
 
-[← 画廊](gallery.md#music) · [@a2see](https://x.com/a2see/status/2131701043000119735) · [▶ 作品](https://motionvideo.xyz/videos/a2see-6fd3b6) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/a2see-6fd3b6.md)
-
-**社区收录**　角色素材
+[←](README.md#music) · [@a2see](https://x.com/a2see/status/2131701043000119735) · [▶ 原片](https://motionvideo.xyz/videos/a2see-6fd3b6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/a2see-6fd3b6.md) · 角色素材
 
 ```text
 1-2枚目のキャラで、3枚目のような残念ポエムの歌とMVを作ってほしい。残念ポエムは画像の文章を使用しないでゼロから考えてください。コンセプトとしては「この可愛いくて優雅な雰囲気をまとったキャラクターがやってることや考えてることは割と残念でそこがほほえましい」というところを狙いたいです。
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -965,15 +793,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 写给人类的中文歌和 MV
 
-[← 画廊](gallery.md#music) · [@LeoWang3540](https://x.com/LeoWang3540/status/2131674479440933323) · [▶ 作品](https://motionvideo.xyz/videos/leowang3540-073f08) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leowang3540-073f08.md)
-
-**社区收录**
+[←](README.md#music) · [@LeoWang3540](https://x.com/LeoWang3540/status/2131674479440933323) · [▶ 原片](https://motionvideo.xyz/videos/leowang3540-073f08) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leowang3540-073f08.md)
 
 ```text
 请写一首以人类为主题、感人到难以置信的歌词，然后用 SunoMCP 把它做成中文歌曲。请采用你觉得不错的歌曲。然后连同 MV 一起制作出来。
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -981,15 +805,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 给现成的 Suno 歌曲配画面
 
-[← 画廊](gallery.md#music) · [@wilsonJin2025](https://x.com/wilsonJin2025/status/2131991495309930875) · [▶ 300 秒](https://motionvideo.xyz/videos/wilsonjin2025-fe0008) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wilsonjin2025-fe0008.md)
-
-**提示词原文**　自备歌曲
+[←](README.md#music) · [@wilsonJin2025](https://x.com/wilsonJin2025/status/2131991495309930875) · [▶ 5:00](https://motionvideo.xyz/videos/wilsonjin2025-fe0008) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/wilsonjin2025-fe0008.md) · 自备歌曲
 
 ```text
 你能帮我给这首歌做个 MV 吗？
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -997,15 +817,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 三文鱼寿司与十六幅歌词插画
 
-[← 画廊](gallery.md#music) · [@Honnin_E](https://x.com/Honnin_E/status/2131890294148993472) · [▶ 82 秒](https://motionvideo.xyz/videos/honnin_e-1810be) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/honnin_e-1810be.md)
-
-**社区收录**　歌曲与插画
+[←](README.md#music) · [@Honnin_E](https://x.com/Honnin_E/status/2131890294148993472) · [▶ 1:22](https://motionvideo.xyz/videos/honnin_e-1810be) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/honnin_e-1810be.md) · 歌曲与插画
 
 ```text
 このイラストを軸に、歌詞の内容に合わせて16枚のイラストを生成して、キネティックタイポグラフィーで歌詞を表示するMVを作って
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -1013,15 +829,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 为个人喜好定制一支 MV
 
-[← 画廊](gallery.md#music) · [@j_aiel](https://x.com/j_aiel/status/2131749953773224077) · [▶ 99 秒](https://motionvideo.xyz/videos/j_aiel-4be241) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/j_aiel-4be241.md)
-
-**提示词原文**　个人偏好
+[←](README.md#music) · [@j_aiel](https://x.com/j_aiel/status/2131749953773224077) · [▶ 1:39](https://motionvideo.xyz/videos/j_aiel-4be241) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/j_aiel-4be241.md) · 个人偏好
 
 ```text
 僕の好きそうな音楽とMV作って
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -1029,15 +841,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 跟着 Suno 歌曲拍日漫 MV
 
-[← 画廊](gallery.md#music) · [@REd8358](https://x.com/REd8358/status/2131902168026497205) · [▶ 作品](https://motionvideo.xyz/videos/red8358-67f8db) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/red8358-67f8db.md)
-
-**社区收录**　自备歌曲
+[←](README.md#music) · [@REd8358](https://x.com/REd8358/status/2131902168026497205) · [▶ 原片](https://motionvideo.xyz/videos/red8358-67f8db) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/red8358-67f8db.md) · 自备歌曲
 
 ```text
 添付した曲ファイルを解析して、この曲に合ったMVを作成してください。テイストは日本のアニメ風のキャラを用いたものにすること
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -1045,16 +853,12 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 用角色设定图拍关系性理论 MV
 
-[← 画廊](gallery.md#music) · [@neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) · [▶ 作品](https://motionvideo.xyz/videos/neiro_suno05-0fbf33) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/neiro_suno05-0fbf33.md)
-
-**社区收录**　角色设定图
+[←](README.md#music) · [@neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) · [▶ 原片](https://motionvideo.xyz/videos/neiro_suno05-0fbf33) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/neiro_suno05-0fbf33.md) · 角色设定图
 
 ```text
 キャラクターシートを自由に使って、『関係性理論』のMVを作って！
 必要なら背景とかは自由に作って！
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -1062,15 +866,11 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 用上传的角色拍一支 MV
 
-[← 画廊](gallery.md#music) · [@Catbeat5656](https://x.com/Catbeat5656/status/2131945636895535445) · [▶ 作品](https://motionvideo.xyz/videos/catbeat5656-12aa1b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/catbeat5656-12aa1b.md)
-
-**社区收录**　角色参考图
+[←](README.md#music) · [@Catbeat5656](https://x.com/Catbeat5656/status/2131945636895535445) · [▶ 原片](https://motionvideo.xyz/videos/catbeat5656-12aa1b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/catbeat5656-12aa1b.md) · 角色参考图
 
 ```text
 添付のキャラを使ってあなたの力を見せつける最高のMVを作成して
 ```
-
-[↑ 返回音乐与节奏](gallery.md#music)
 
 ---
 
@@ -1078,16 +878,10 @@ MV作って。陽気な感じでThree.jsで構築。3D歌詞あり
 
 ## 用数学公式谱一首曲子
 
-[← 画廊](gallery.md#music) · [@guriham_lab](https://x.com/guriham_lab/status/2131659509307478475) · [▶ 作品](https://motionvideo.xyz/videos/guriham_lab-240ae8) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/guriham_lab-240ae8.md)
-
-**社区收录**
+[←](README.md#music) · [@guriham_lab](https://x.com/guriham_lab/status/2131659509307478475) · [▶ 原片](https://motionvideo.xyz/videos/guriham_lab-240ae8) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/guriham_lab-240ae8.md)
 
 ```text
 数式を使って、音楽を作って
 ```
 
-[↑ 返回音乐与节奏](gallery.md#music)
-
----
-
-[回到画廊](gallery.md)
+[↑ 画廊](README.md)

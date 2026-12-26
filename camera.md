@@ -1,30 +1,24 @@
 # GPT-6.3 Astra · 镜头与场景
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2131526622432096632"></a>
 
 ## 法拉利 458 环车镜头
 
-[← 画廊](collection.md#picks) · [@GuntherWrite](https://x.com/GuntherWrite/status/2131526622432096632) · [▶ 作品](https://x.com/GuntherWrite/status/2131526622432096632)
-
-**提示词原文**　本地 Blender
+[←](README.md#cities) · [@GuntherWrite](https://x.com/GuntherWrite/status/2131526622432096632) · 本地 Blender
 
 ```text
 Show me what your new video generation capabilities can do. Create a video of a modern car driving down a highway with the camera orbiting around it. Make it as realistic as possible
 ```
 
-[↑ 返回先看这组](collection.md#picks)
-
 ---
 
 <a id="p-2131690517624971515"></a>
 
-## 浓缩咖啡 · Astra 与 Gemini 4 Neon
+## 一杯浓缩咖啡的两种拍法
 
-[← 画廊](collection.md#picks) · [@manxlab](https://x.com/manxlab/status/2131690517624971515) · [▶ 33 秒](https://x.com/manxlab/status/2131690517624971515) · [原词出处](https://x.com/manxlab/status/2131903157236089145)
-
-**提示词原文**
+[←](README.md#picks) · [@manxlab](https://x.com/manxlab/status/2131690517624971515) · [原词](https://x.com/manxlab/status/2131903157236089145)
 
 ```text
 # Object study: an espresso pour
@@ -85,17 +79,13 @@ Rules (the same for every contestant, so the results are comparable):
 When done, reply with one line describing the scene.
 ```
 
-[↑ 返回先看这组](collection.md#picks)
-
 ---
 
 <a id="p-2131630724000399759"></a>
 
 ## 一镜到底的自我介绍
 
-[← 画廊](collection.md#picks) · [@swhan0329](https://x.com/swhan0329/status/2131630724000399759) · [▶ 作品](https://x.com/swhan0329/status/2131630724000399759)
-
-**提示词原文**
+[←](README.md#brand) · [@swhan0329](https://x.com/swhan0329/status/2131630724000399759)
 
 ```text
 - Introduce yourself like a movie
@@ -104,23 +94,17 @@ When done, reply with one line describing the scene.
 - The rest is completely up to your imagination
 ```
 
-[↑ 返回先看这组](collection.md#picks)
-
 ---
 
 <a id="p-2131500967778553909"></a>
 
 ## 软糖熊 · Astra 与 Fable 5.2
 
-[← 画廊](collection.md#picks) · [@0xRhinoX](https://x.com/0xRhinoX/status/2131500967778553909) · [▶ 21 秒](https://x.com/0xRhinoX/status/2131500967778553909)
-
-**提示词原文**
+[←](README.md#motion) · [@0xRhinoX](https://x.com/0xRhinoX/status/2131500967778553909)
 
 ```text
 melt 200 gummy bears into one giant bear and bring it to life
 ```
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -128,17 +112,11 @@ melt 200 gummy bears into one giant bear and bring it to life
 
 ## 沿日落林道驾驶
 
-[← 画廊](collection.md#picks) · [@dkundel](https://x.com/dkundel/status/2131537806073684464) · [▶ 40 秒](https://x.com/dkundel/status/2131537806073684464) · [同词作品 @VORTEX_Promos](https://x.com/VORTEX_Promos/status/2131755623943377378)
-
-**提示词原文**
+[←](README.md#cities) · [@dkundel](https://x.com/dkundel/status/2131537806073684464) · [原词](https://x.com/VORTEX_Promos/status/2131755623943377378)
 
 ```text
 Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.
 ```
-
-> 原文涉及耗时或预算，运行前请按自己的额度设限。
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -147,17 +125,11 @@ Can you render a 40 second clip of driving through a sparse forest it was shot f
 
 ## 多张参考图变成无人机航拍
 
-[← 画廊](collection.md#picks) · [@JustinGorya](https://x.com/JustinGorya/status/2131511504440619425) · [▶ 30 秒](https://x.com/JustinGorya/status/2131511504440619425) · [作者回复](https://x.com/JustinGorya/status/2131514043106288083)
-
-**提示词原文**　多张参考图和无界面模式的 Blender
+[←](README.md#camera) · [@JustinGorya](https://x.com/JustinGorya/status/2131511504440619425) · [转帖](https://x.com/cfenghub/status/2131588853458755916) · [原词](https://x.com/JustinGorya/status/2131514043106288083) · 多张参考图和 Blender
 
 ```text
 view the reference images. Study it and create a  3D drone FOV flight edit use them as reference. For 3d use blender headless make stunning graphics and aprox 30 seconds long video.
 ```
-
-> [中文转述](https://x.com/cfenghub/status/2131588853458755916)引用了同一条视频。这里按原作者的回答保留英文和拼写。
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -165,15 +137,11 @@ view the reference images. Study it and create a  3D drone FOV flight edit use t
 
 ## 城市推广片 · 深圳
 
-[← 画廊](collection.md#picks) · [@AIPracticalNote](https://x.com/AIPracticalNote/status/2131724048728236310) · [▶ 作品](https://x.com/AIPracticalNote/status/2131724048728236310)
-
-**提示词原文**
+[←](README.md#cities) · [@AIPracticalNote](https://x.com/AIPracticalNote/status/2131724048728236310)
 
 ```text
 Create a premium, visually stunning promotional video for Shenzhen.
 ```
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -181,15 +149,11 @@ Create a premium, visually stunning promotional video for Shenzhen.
 
 ## 城市推广片 · 杭州
 
-[← 画廊](collection.md#picks) · [@leonyann777](https://x.com/leonyann777/status/2131636809595850906) · [▶ 作品](https://x.com/leonyann777/status/2131636809595850906)
-
-**提示词原文**
+[←](README.md#cities) · [@leonyann777](https://x.com/leonyann777/status/2131636809595850906)
 
 ```text
 做一支高级感强且唯美的杭州市宣传片视频
 ```
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -197,9 +161,7 @@ Create a premium, visually stunning promotional video for Shenzhen.
 
 ## 竖屏陨石特效
 
-[← 画廊](collection.md#picks) · [@agi_aibusi](https://x.com/agi_aibusi/status/2131618129122136156) · [▶ 15 秒](https://x.com/agi_aibusi/status/2131618129122136156) · [原词出处](https://x.com/agi_aibusi/status/2131618131265376660)
-
-**提示词原文**　C++、CUDA
+[←](README.md#motion) · [@agi_aibusi](https://x.com/agi_aibusi/status/2131618129122136156) · [原词](https://x.com/agi_aibusi/status/2131618131265376660) · C++、CUDA
 
 ```text
 C++ × CUDAで、映画級のスーパーヒーロー映像を制作して。
@@ -213,17 +175,13 @@ C++ × CUDAで、映画級のスーパーヒーロー映像を制作して。
 Blenderや動画生成AIは使わず、コードのみで描画し、完成したMP4まで出力して。
 ```
 
-[↑ 返回先看这组](collection.md#picks)
-
 ---
 
 <a id="p-2131605814012154240"></a>
 
 ## 用房间照片和户型图拍竖屏看房片
 
-[← 画廊](collection.md#picks) · [@venturetwins](https://x.com/venturetwins/status/2131605814012154240) · [▶ 80 秒](https://x.com/venturetwins/status/2131605814012154240) · [原词出处](https://x.com/venturetwins/status/2131638049901822442)
-
-**3 轮原文**　房间照片与平面图
+[←](README.md#cities) · [@venturetwins](https://x.com/venturetwins/status/2131605814012154240) · [3 轮原文](https://x.com/venturetwins/status/2131638049901822442) · 房间照片与平面图
 
 **1 / 3**
 
@@ -243,23 +201,17 @@ this still looks too fake and 3D render, try again on all the textures and stuff
 okay better, but can you film it as a 9:16 video and do a voiceover from the perspective of a realtor showing the house?
 ```
 
-[↑ 返回先看这组](collection.md#picks)
-
 ---
 
 <a id="p-2131618478054662339"></a>
 
 ## 雨夜开合桥 · 上 6.2 下 6.3
 
-[← 画廊](collection.md#picks) · [@teddyaisi](https://x.com/teddyaisi/status/2131618478054662339) · [▶ 作品](https://x.com/teddyaisi/status/2131618478054662339)
-
-**对照测试**
+[←](README.md#cities) · [@teddyaisi](https://x.com/teddyaisi/status/2131618478054662339) · 对照测试
 
 ```text
 Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed gears and a counterweight lifting the steel span as a steam tugboat passes underneath.
 ```
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -267,15 +219,11 @@ Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed 
 
 ## 15 秒动态设计 · 三款模型对照
 
-[← 画廊](collection.md#picks) · [@Zh_Crypto517](https://x.com/Zh_Crypto517/status/2131642574918328474) · [▶ 作品](https://x.com/Zh_Crypto517/status/2131642574918328474)
-
-**对照测试**
+[←](README.md#brand) · [@Zh_Crypto517](https://x.com/Zh_Crypto517/status/2131642574918328474) · 对照测试
 
 ```text
 制作一段动感十足的 15 秒动态图形（Motion Graphics）视频，展示你作为一名动态设计师有多么出色，就像它是你简历里的作品集样片一样
 ```
-
-[↑ 返回先看这组](collection.md#picks)
 
 ---
 
@@ -299,15 +247,11 @@ Ferrari 458 Italia’nın V8 motorunu inşa ederek başla.
 
 ## 海面上的金色机械环
 
-[← 画廊](collection.md#cars) · [@themianoo](https://x.com/themianoo/status/2131567462026183012) · [▶ 16 秒](https://media.skillry.dev/gpt-astra-6-3/themianoo-183012/video.3dd7229d841f.mp4)
-
-**提示词原文**
+[←](README.md#cities) · [@themianoo](https://x.com/themianoo/status/2131567462026183012) · [▶ 16 秒](https://media.skillry.dev/gpt-astra-6-3/themianoo-183012/video.3dd7229d841f.mp4)
 
 ```text
 用 3D 和动画震撼我，不用图像生成功能
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -315,9 +259,7 @@ Ferrari 458 Italia’nın V8 motorunu inşa ederek başla.
 
 ## 湾区飞行模拟器
 
-[← 画廊](collection.md#cars) · [@diegocabezas01](https://x.com/diegocabezas01/status/2134635931940401166) · [▶ 90 秒](https://x.com/diegocabezas01/status/2134635931940401166) · [原词出处](https://x.com/diegocabezas01/status/2134635935568429338)
-
-**提示词原文**　公开项目
+[←](README.md#picks) · [@diegocabezas01](https://x.com/diegocabezas01/status/2134635931940401166) · [原词](https://x.com/diegocabezas01/status/2134635935568429338) · 公开项目
 
 ```text
 Build THE LAST FLIGHT, the most photorealistic, cinematic, interactive 3D flight experience you can get running in a browser.
@@ -599,19 +541,13 @@ Then I want them to experience the sudden realization that the fate of everyone 
 Make every decision serve that moment.
 ```
 
-> 原文涉及耗时或预算，运行前请按自己的额度设限。
-
-[↑ 返回机械交通](collection.md#cars)
-
 ---
 
 <a id="p-2134801075806830611"></a>
 
-## 列车车厢的灯光和质感
+## 八十年代的地铁车厢
 
-[← 画廊](collection.md#cars) · [@semichenkko](https://x.com/semichenkko/status/2134801075806830611) · [▶ 18 秒](https://x.com/semichenkko/status/2134801075806830611) · [原词出处](https://x.com/semichenkko/status/2134801503160345040)
-
-**提示词原文**
+[←](README.md#picks) · [@semichenkko](https://x.com/semichenkko/status/2134801075806830611) · [原词](https://x.com/semichenkko/status/2134801503160345040)
 
 ```text
 Act as a senior environment artist, cinematographer and Blender technical director specializing in photorealistic real-time environments.
@@ -809,8 +745,6 @@ The final result should feel like an ordinary person recording an empty undergro
 Quiet. Nostalgic. Slightly unsettling. Photographically believable.
 ```
 
-[↑ 返回机械交通](collection.md#cars)
-
 ---
 
 <a id="p-2132678193048154287"></a>
@@ -833,15 +767,11 @@ Take exterior design inspirations from the Audi R18 LMP1 cars that competed in W
 
 ## 电脑机箱内部交互导览
 
-[← 画廊](collection.md#cars) · [@Mmdrezafl](https://x.com/Mmdrezafl/status/2132379695299571739) · [▶ 30 秒](https://x.com/Mmdrezafl/status/2132379695299571739) · [原词出处](https://x.com/Mmdrezafl/status/2132844777443926229)
-
-**提示词原文**
+[←](README.md#cities) · [@Mmdrezafl](https://x.com/Mmdrezafl/status/2132379695299571739) · [原词](https://x.com/Mmdrezafl/status/2132844777443926229)
 
 ```text
 Create a realistic, interactive 3D HTML simulation showing how a desktop computer works. Let me open the case, rotate, zoom, remove components, explore their internal structures, and visualize power, data and cooling flows. Make it visually stunning and educational.
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -849,15 +779,11 @@ Create a realistic, interactive 3D HTML simulation showing how a desktop compute
 
 ## 雪景蒸汽机车
 
-[← 画廊](collection.md#cars) · [@charliejhills](https://x.com/charliejhills/status/2135755252200825019) · [▶ 12 秒](https://x.com/charliejhills/status/2135755252200825019)
-
-**对照测试**　Blender
+[←](README.md#cities) · [@charliejhills](https://x.com/charliejhills/status/2135755252200825019) · 对照测试 · Blender
 
 ```text
 Use Blender to make a 12 second film of a steam train crossing the Glenfinnan Viaduct in the snow. Take it as far as it can possibly go.
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -865,15 +791,11 @@ Use Blender to make a 12 second film of a steam train crossing the Glenfinnan Vi
 
 ## 陀飞轮机械
 
-[← 画廊](collection.md#cars) · [@athensxbt](https://x.com/athensxbt/status/2134325367271829713) · [▶ 21 秒](https://x.com/athensxbt/status/2134325367271829713)
-
-**公开短句**　Three.js
+[←](README.md#cities) · [@athensxbt](https://x.com/athensxbt/status/2134325367271829713) · Three.js
 
 ```text
 build a richard mille tourbillon in three.js. every gear, every screw
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -881,15 +803,11 @@ build a richard mille tourbillon in three.js. every gear, every screw
 
 ## 冰路夜间拉力
 
-[← 画廊](collection.md#cars) · [@0chob](https://x.com/0chob/status/2131729096291889653) · [▶ 16 秒](https://x.com/0chob/status/2131729096291889653)
-
-**对照测试**　Three.js
+[←](README.md#cities) · [@0chob](https://x.com/0chob/status/2131729096291889653) · 对照测试 · Three.js
 
 ```text
 night rally on a frozen mountain road, roof lights on, then out onto a frozen lake. three.js. 16 seconds
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -897,15 +815,11 @@ night rally on a frozen mountain road, roof lights on, then out onto a frozen la
 
 ## 宝马 M4 建模和棚拍广告
 
-[← 画廊](collection.md#cars) · [@xueyu1125](https://x.com/xueyu1125/status/2131707615122169903) · [▶ 作品](https://x.com/xueyu1125/status/2131707615122169903)
-
-**提示词原文**　GLB、Three.js
+[←](README.md#cities) · [@xueyu1125](https://x.com/xueyu1125/status/2131707615122169903) · GLB、Three.js
 
 ```text
 制作一辆逼真的3D宝马M4级轿跑车模型，包括外观和内饰，并以一个独立的three.js HTML文件的形式呈现，同时还要制作一段宣传片。模型必须看起来像是在摄影棚里拍摄的真车，而不是用纸盒搭建的玩具
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -913,15 +827,11 @@ night rally on a frozen mountain road, roof lights on, then out onto a frozen la
 
 ## 雪中高架列车
 
-[← 画廊](collection.md#cars) · [@athensxbt](https://x.com/athensxbt/status/2131474505310577138) · [▶ 20 秒](https://x.com/athensxbt/status/2131474505310577138)
-
-**公开短句**　Three.js
+[←](README.md#cities) · [@athensxbt](https://x.com/athensxbt/status/2131474505310577138) · Three.js
 
 ```text
 a christmas train at night. over the viaduct, through the snow, into the village. three.js, 20 seconds
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -929,15 +839,11 @@ a christmas train at night. over the viaduct, through the snow, into the village
 
 ## 软糖汽车碰撞
 
-[← 画廊](collection.md#cars) · [@0xRhinoX](https://x.com/0xRhinoX/status/2135465712537997500) · [▶ 21 秒](https://x.com/0xRhinoX/status/2135465712537997500)
-
-**对照测试**
+[←](README.md#cities) · [@0xRhinoX](https://x.com/0xRhinoX/status/2135465712537997500) · 对照测试
 
 ```text
 crash a jelly supercar into a concrete wall with a gummy bear inside
 ```
-
-[↑ 返回机械交通](collection.md#cars)
 
 ---
 
@@ -945,11 +851,7 @@ crash a jelly supercar into a concrete wall with a gummy bear inside
 
 ## 日式古寺 · 两版同参照
 
-[← 画廊](collection.md#cities) · [@0xCodder](https://x.com/0xCodder/status/2132235484935954437) · [▶ 17 秒](https://x.com/0xCodder/status/2132235484935954437) · [原词出处](https://x.com/0xCodder/status/2132235574736048236)
-
-**作者回复 · 输入存疑**　已有三维模型与 Blender MCP
-
-> 原帖上方是最终版，下方是首版。回复要求导入现有模型、检查网格和绑定。没有核到作者使用的原始资产。
+[←](README.md#cities) · [@0xCodder](https://x.com/0xCodder/status/2132235484935954437) · [原词](https://x.com/0xCodder/status/2132235574736048236) · 建筑参考图
 
 ```text
 Use Blender MCP to recreate the 3D model I provide. Import it into Blender as a reference and build an editable reconstruction in a separate collection. Inspect the reference through MCP to identify its proportions, silhouette, mesh parts, materials, and rig. Use the actual model as the source of truth, including details that are only visible from the side or back.
@@ -959,23 +861,17 @@ Create new geometry for the reconstruction. Use the reference mesh to measure pr
 Show the reference on the left and the reconstruction on the right. Make the sculpting visible through continuous mesh deformation, with synchronized close-ups of whichever feature is being shaped. Apply color locally once the gray sculpt is complete. Use MCP to perform the work in Blender and save the editable .blend project
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2132084621676630219"></a>
 
 ## 苏州地标航拍
 
-[← 画廊](collection.md#cities) · [@Mulight](https://x.com/Mulight/status/2132084621676630219) · [▶ 91 秒](https://x.com/Mulight/status/2132084621676630219) · [原词出处](https://x.com/Mulight/status/2132084625812095359)
-
-**提示词原文**　航拍视频
+[←](README.md#cities) · [@Mulight](https://x.com/Mulight/status/2132084621676630219) · [原词](https://x.com/Mulight/status/2132084625812095359) · 航拍视频
 
 ```text
 请拆解我给你的实拍穿越机视频，严禁套用视频生成模型或二维滤镜糊弄，全部在本地Blender里做真三维还原。先识别镜头切点并逐帧追踪角点，解算出全片每一帧的三维相机位置、焦距与翻滚俯仰角度，保证轨迹平滑对齐原片。再按真实比例构建地标主体、幕墙灯光、周边楼群与环境水面，把完整相机关键帧和打包贴图保存成可直接打开修改的.blend工程文件。最后自动合成环境配乐，导出高清成片、原片与重制上下对比视频，以及白模线框扫光过渡到夜景成片的分层验证视频。每轮渲染自己抽帧对比原片校对，机位或比例对不上就自动改脚本返工。
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -983,9 +879,7 @@ Show the reference on the left and the reconstruction on the right. Make the scu
 
 ## 城堡动画的参考图
 
-[← 画廊](collection.md#cities) · [@HaileyAILabs](https://x.com/HaileyAILabs/status/2131968506891505923) · [▶ 32 秒](https://x.com/HaileyAILabs/status/2131968506891505923) · [原词出处](https://x.com/HaileyAILabs/status/2132063083959042348)
-
-**提示词原文**　场景参考图
+[←](README.md#cities) · [@HaileyAILabs](https://x.com/HaileyAILabs/status/2131968506891505923) · [原词](https://x.com/HaileyAILabs/status/2132063083959042348) · 场景参考图
 
 ```text
 HOWL'S MOVING CASTLE — ABOVE THE CLOUDS
@@ -1272,17 +1166,13 @@ HOWL'S MOVING CASTLE — ABOVE THE CLOUDS
 让观众第一眼感到惊艳，第二眼开始欣赏细节，最后产生一种想要进入这个世界生活的冲动。
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2135181975854199081"></a>
 
 ## 酒店交互式看房
 
-[← 画廊](collection.md#cities) · [@HamidoAI1](https://x.com/HamidoAI1/status/2135181975854199081) · [▶ 39 秒](https://x.com/HamidoAI1/status/2135181975854199081) · [原词出处](https://x.com/HamidoAI1/status/2135182422354362645)
-
-**提示词原文**
+[←](README.md#cities) · [@HamidoAI1](https://x.com/HamidoAI1/status/2135181975854199081) · [原词](https://x.com/HamidoAI1/status/2135182422354362645)
 
 ```text
 BUILD SKIES — INTERACTIVE 3D LUXURY HOTEL WEBSITE
@@ -1375,17 +1265,13 @@ Do not stop after explaining what you intend to build. Write the actual code and
 When this phase is complete, inspect the result and proceed to the next development phase in the same project.
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2134374777490141628"></a>
 
 ## 会重建自己的机械生物
 
-[← 画廊](collection.md#cities) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2134374777490141628) · [▶ 60 秒](https://x.com/pradeepXkapoor/status/2134374777490141628) · [原词出处](https://x.com/pradeepXkapoor/status/2134374782204547406)
-
-**提示词原文**
+[←](README.md#cities) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2134374777490141628) · [原词](https://x.com/pradeepXkapoor/status/2134374782204547406)
 
 ```text
 MECHANICAL EVOLUTION — THE MACHINE THAT REFUSES TO DIE
@@ -1420,17 +1306,13 @@ Watch rendered previews with sound where possible. Flag weaknesses by timestamp 
 Deliver the 60-second film in native 4K at 60 FPS, with original synchronised audio, complete source code and reproducible rendering instructions.
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2133080447458628048"></a>
 
 ## 半山芭历史建筑漫游
 
-[← 画廊](collection.md#cities) · [@bytebot](https://x.com/bytebot/status/2133080447458628048) · [▶ 60 秒](https://x.com/bytebot/status/2133080447458628048) · [原词出处](https://x.com/bytebot/status/2133096290217259217)
-
-**提示词原文**
+[←](README.md#cities) · [@bytebot](https://x.com/bytebot/status/2133080447458628048) · [原词](https://x.com/bytebot/status/2133096290217259217)
 
 ```text
 I want you to create, design, and render Pudu Jail in Kuala Lumpur, before it was demolished as a phororealistic scene in Blender. You should collect as many photos of Pudu Jail as possible before it was demolished.
@@ -1440,17 +1322,13 @@ I want you to create, design, and render Pudu Jail in Kuala Lumpur, before it wa
 Make the scene incredibly detailed, with people doing things that appear realistic. Success is graded on the realism of the scene, the models and scene itself resembling reality, and also how aesthetically and visually pleasing it is to watch the final scene. Take a big emphasis on getting the models, textures, and lighting to be true to reality
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2132953562137416146"></a>
 
 ## 古罗马镜头
 
-[← 画廊](collection.md#cities) · [@ausaf_rashid](https://x.com/ausaf_rashid/status/2132953562137416146) · [▶ 74 秒](https://x.com/ausaf_rashid/status/2132953562137416146) · [原词出处](https://x.com/ausaf_rashid/status/2132953910013050942)
-
-**提示词原文**
+[←](README.md#cities) · [@ausaf_rashid](https://x.com/ausaf_rashid/status/2132953562137416146) · [原词](https://x.com/ausaf_rashid/status/2132953910013050942)
 
 ```text
 Research, build, and render the Roman Forum as it stood around AD 320 as a photorealistic scene in Blender. Collect as many historical plans, scholarly reconstructions, and photos of the surviving ruins as you can first, and use real measured dimensions.
@@ -1462,17 +1340,13 @@ Make the scene incredibly detailed and lived-in, with people doing things that a
 Success is graded on realism, historical accuracy, and how beautiful the final shot is to watch.
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2131798038519967754"></a>
 
 ## 魔法学院的多镜航拍
 
-[← 画廊](collection.md#cities) · [@haydenbleasel](https://x.com/haydenbleasel/status/2131798038519967754) · [▶ 40 秒](https://x.com/haydenbleasel/status/2131798038519967754) · [原词出处](https://x.com/haydenbleasel/status/2131798147118866682)
-
-**提示词原文**
+[←](README.md#picks) · [@haydenbleasel](https://x.com/haydenbleasel/status/2131798038519967754) · [原词](https://x.com/haydenbleasel/status/2131798147118866682)
 
 ```text
 Can you render a 40-second cinematic sequence consisting of multiple aerial flyover shots of Aretuza, the magical academy on Thanedd Island from The Witcher? The scene should capture the immense scale, beauty, mystery, and ancient grandeur of the academy, perched atop dramatic coastal cliffs overlooking an endless ocean.
@@ -1496,25 +1370,17 @@ Make the scenery as breathtaking and awe-inspiring as possible. Capture the feel
 Create your own custom GPU-accelerated renderer in C++ or Rust. Develop the procedural geometry, materials, environmental simulations, lighting systems, and camera choreography necessary to achieve this vision. Work on this for 9 hours, continuously rendering previews, critically evaluating the visual results, and iterating on every aspect of the scene to achieve the highest possible quality. Deliver the final edited cinematic sequence as a single video file, alongside the complete renderer source code.
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2131624880613577041"></a>
 
-## 清明上河图的城市群像
+## 汴京春潮
 
-[← 画廊](collection.md#cities) · [@CuiMao](https://x.com/CuiMao/status/2131624880613577041) · [▶ 120 秒](https://x.com/CuiMao/status/2131624880613577041) · [原词出处](https://x.com/CuiMao/status/2131649324849537478)
-
-**初稿**
+[←](README.md#cities) · [@CuiMao](https://x.com/CuiMao/status/2131624880613577041) · [初稿](https://x.com/CuiMao/status/2131649324849537478) · GPT-6.3
 
 ```text
 使用 Blender Cycles 创作一部两分钟的电影级《清明上河图》动画《汴京春潮》，4K分辨率，24FPS，追求极致照片级真实感。参考张艺谋电影的色彩美学、宏大构图与群像调度，以金色晨光、薄雾和逆光展现北宋汴京的繁华盛世。构建规模宏大的古代都城，万千屋宇、商贾云集、驼队穿过“东角子门”，汴河百舸争流，虹桥人潮涌动。以红衣男孩阿满带着伙伴穿街寻父为故事主线，穿插茶坊、酒楼、集市、码头卸货、漕船落桅过桥等经典场面，最终父子通过三声船帮与两声桥栏的敲击相认。采用高空航拍、低机位跟拍、长镜头、远景与多视角交叉剪辑，兼顾城市的宏伟与人物的细腻情感。加入真实自然的宋代人物群像、生活化中文对白、中英双语字幕、市井环境音及Suno生成的史诗国风交响配乐，打造震撼而富有人间烟火气的历史电影。
 ```
-
-> 作者说明中途还调整了两次。
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1522,16 +1388,12 @@ Create your own custom GPU-accelerated renderer in C++ or Rust. Develop the proc
 
 ## 节日市集漫游
 
-[← 画廊](collection.md#cities) · [@FlorianGallwitz](https://x.com/FlorianGallwitz/status/2131504954884112869) · [▶ 87 秒](https://x.com/FlorianGallwitz/status/2131504954884112869) · [原词出处](https://x.com/FlorianGallwitz/status/2131506759256654309)
-
-**提示词原文**
+[←](README.md#cities) · [@FlorianGallwitz](https://x.com/FlorianGallwitz/status/2131504954884112869) · [原词](https://x.com/FlorianGallwitz/status/2131506759256654309)
 
 ```text
 Erzeuge in three.js eine begehbare 3D-Rekonstruktion des Nürnberger Hauptmarktes zur Christkindlmarkt-Zeit. Das Christkind steht gerade auf dem Balkon der Frauenkirche.
 Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte alles geographisch und von den Texturen und Proportionen her so realistisch und detailliert wie möglich. Auch das Innere der Frauenkirche soll so genau wie möglich rekonstruiert sein.
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1539,15 +1401,11 @@ Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte a
 
 ## 夏日小镇引擎对照
 
-[← 画廊](collection.md#cities) · [@AstroDuckAiEng](https://x.com/AstroDuckAiEng/status/2135490562535170344) · [▶ 12 秒](https://x.com/AstroDuckAiEng/status/2135490562535170344)
-
-**场景设定**　三种渲染环境
+[←](README.md#cities) · [@AstroDuckAiEng](https://x.com/AstroDuckAiEng/status/2135490562535170344) · 场景设定 · 三种渲染环境
 
 ```text
 写実的だけど、どこか現実には存在しない、夏休みが永遠に続いているような街
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1555,9 +1413,7 @@ Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte a
 
 ## 镰仓铁路道口
 
-[← 画廊](collection.md#cities) · [@norio](https://x.com/norio/status/2132485780388073814) · [▶ 20 秒](https://x.com/norio/status/2132485780388073814)
-
-**提示词原文**　参考照片
+[←](README.md#cities) · [@norio](https://x.com/norio/status/2132485780388073814) · 参考照片
 
 ```text
 最新の Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。添付写真も参照してください。
@@ -1579,23 +1435,17 @@ Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte a
 - サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・海面と大気シェーダー」「坂道・線路・国道134号線・海岸線の空間構造」「踏切設備・江ノ電車両・架線・ガードレール・標識などの細部プロップ」「潮風で風化した金属・摩耗したアスファルト・バラストのオリジナルテクスチャ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2132316768463184161"></a>
 
 ## 重庆城市宣传片
 
-[← 画廊](collection.md#cities) · [@Yj0029](https://x.com/Yj0029/status/2132316768463184161) · [▶ 20 秒](https://x.com/Yj0029/status/2132316768463184161)
-
-**提示词原文**　宣传片参考
+[←](README.md#cities) · [@Yj0029](https://x.com/Yj0029/status/2132316768463184161) · 宣传片参考
 
 ```text
 参考 Claude 的宣传片，做一条重庆的宣传片。
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1603,15 +1453,11 @@ Stelle alle den Platz umgebenden Gebäude möglichst realistisch dar. Gestalte a
 
 ## 室内挂画预览
 
-[← 画廊](collection.md#cities) · [@enginozoren](https://x.com/enginozoren/status/2132224649237078322) · [▶ 36 秒](https://x.com/enginozoren/status/2132224649237078322)
-
-**提示词原文**　横屏室内原片
+[←](README.md#cities) · [@enginozoren](https://x.com/enginozoren/status/2132224649237078322) · 横屏室内原片
 
 ```text
 Bana kat planlarını çıkar ve asmak istediğim tabloları yerleştir.
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1619,15 +1465,11 @@ Bana kat planlarını çıkar ve asmak istediğim tabloları yerleştir.
 
 ## 印度神庙场景
 
-[← 画廊](collection.md#cities) · [@deedydas](https://x.com/deedydas/status/2131683559375081789) · [▶ 180 秒](https://x.com/deedydas/status/2131683559375081789)
-
-**提示词原文**　考古资料
+[←](README.md#cities) · [@deedydas](https://x.com/deedydas/status/2131683559375081789) · 考古资料
 
 ```text
 reconstruct the Konark Sun Temple in India according to the official archaeological documentation
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1635,15 +1477,11 @@ reconstruct the Konark Sun Temple in India according to the official archaeologi
 
 ## 走进旧时的圆明园
 
-[← 画廊](collection.md#cities) · [@Delroy715](https://x.com/Delroy715/status/2131678339857625329) · [▶ 420 秒](https://x.com/Delroy715/status/2131678339857625329)
-
-**提示词原文**　历史资料
+[←](README.md#cities) · [@Delroy715](https://x.com/Delroy715/status/2131678339857625329) · 历史资料
 
 ```text
 我是一名历史系的学生，对圆明园被毁之前的样子很热衷，你能使用astra 6.3的能力生成一段视频，让我看到圆明园完整样貌的样子吗？拜托了
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1651,9 +1489,7 @@ reconstruct the Konark Sun Temple in India according to the official archaeologi
 
 ## 风暴中的尖塔
 
-[← 画廊](collection.md#cities) · [@emollick](https://x.com/emollick/status/2131606595498893821) · [▶ 60 秒](https://x.com/emollick/status/2131606595498893821)
-
-**2 轮原文**　着色器环境
+[←](README.md#cities) · [@emollick](https://x.com/emollick/status/2131606595498893821) · 2 轮原文 · 着色器环境
 
 **1 / 2**
 
@@ -1667,23 +1503,17 @@ create a visually interesting shader that can run in twigl-dot-app make it like 
 make it better
 ```
 
-[↑ 返回城市建筑](collection.md#cities)
-
 ---
 
 <a id="p-2132311514300436766"></a>
 
 ## 枫桥夜泊课堂演示
 
-[← 画廊](collection.md#cities) · [@laoxiongAI](https://x.com/laoxiongAI/status/2132311514300436766) · [▶ 210 秒](https://x.com/laoxiongAI/status/2132311514300436766)
-
-**提示词原文**
+[←](README.md#cities) · [@laoxiongAI](https://x.com/laoxiongAI/status/2132311514300436766)
 
 ```text
 帮我做一个小学古诗《枫桥夜泊》的课件视频。
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1691,15 +1521,11 @@ make it better
 
 ## 历史战场推演
 
-[← 画廊](collection.md#cities) · [@tomiyasu16](https://x.com/tomiyasu16/status/2131950039425745268) · [▶ 126 秒](https://x.com/tomiyasu16/status/2131950039425745268)
-
-**提示词原文**
+[←](README.md#cities) · [@tomiyasu16](https://x.com/tomiyasu16/status/2131950039425745268)
 
 ```text
 関ヶ原の合戦をリアルに3Dで再現して
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1707,15 +1533,11 @@ make it better
 
 ## 广州城市动效
 
-[← 画廊](collection.md#cities) · [@berryxia](https://x.com/berryxia/status/2132081178564071631) · [▶ 60 秒](https://x.com/berryxia/status/2132081178564071631)
-
-**模板**　品牌信息、配音工具
+[←](README.md#cities) · [@berryxia](https://x.com/berryxia/status/2132081178564071631) · 品牌信息、配音工具
 
 ```text
 做一支富有故事和质感的广州市市宣传片视频，优先使用Three.js，其次可以使用Blender。在核实的位置可以植入XXX品牌展示，并且最后使用SeedAduio 1.5 进行配音效和旁边~
 ```
-
-[↑ 返回城市建筑](collection.md#cities)
 
 ---
 
@@ -1723,15 +1545,11 @@ make it better
 
 ## 沿战壕前进的第一视角
 
-[← 画廊](collection.md#camera) · [@remoteugur](https://x.com/remoteugur/status/2131566944507576620) · [▶ 60 秒](https://media.skillry.dev/gpt-astra-6-3/remoteugur-576620/video.e4568380a921.mp4)
-
-**提示词原文**
+[←](README.md#camera) · [@remoteugur](https://x.com/remoteugur/status/2131566944507576620) · [▶ 1:00](https://media.skillry.dev/gpt-astra-6-3/remoteugur-576620/video.e4568380a921.mp4)
 
 ```text
 1. Dünya Savaşı siperinde birinci şahıs, kendi kendine oynayan bir sahne yap.
 ```
-
-[↑ 返回自然与摄影](collection.md#camera)
 
 ---
 
@@ -1755,9 +1573,7 @@ make it better
 
 ## 蜜蜂飞行模拟
 
-[← 画廊](collection.md#camera) · [@vi4m](https://x.com/vi4m/status/2131500383638012031) · [▶ 31 秒](https://x.com/vi4m/status/2131500383638012031) · [原词出处](https://x.com/vi4m/status/2131501043011694961)
-
-**提示词原文**　Three.js
+[←](README.md#camera) · [@vi4m](https://x.com/vi4m/status/2131500383638012031) · [原词](https://x.com/vi4m/status/2131501043011694961) · Three.js
 
 ```text
 In threeJS, create an 
@@ -1769,17 +1585,13 @@ a camera lens, and high-shader sunny-day visuals while searching for flowers.
 The auto-fly mode and observer mode should be the default modes.
 ```
 
-[↑ 返回自然与摄影](collection.md#camera)
-
 ---
 
 <a id="p-2131894163415421082"></a>
 
 ## 湖边日落光照
 
-[← 画廊](collection.md#camera) · [@onofumi_AI](https://x.com/onofumi_AI/status/2131894163415421082) · [▶ 12 秒](https://x.com/onofumi_AI/status/2131894163415421082)
-
-**提示词原文**　C++、Metal
+[←](README.md#camera) · [@onofumi_AI](https://x.com/onofumi_AI/status/2131894163415421082) · C++、Metal
 
 ```text
 あなたはC++、Metal、シェーダープログラミング、フォトリアルな3DCG制作に精通したグラフィックスエンジニアです。
@@ -1871,23 +1683,17 @@ PCの性能に応じて内部描画設定を最適化してください。
 技術的な判断はあなたに任せます。必要な確認を除き、自律的に制作を進めてください。
 ```
 
-[↑ 返回自然与摄影](collection.md#camera)
-
 ---
 
 <a id="p-2131825651758125216"></a>
 
 ## 穿云漫游
 
-[← 画廊](collection.md#camera) · [@OdinLovis](https://x.com/OdinLovis/status/2131825651758125216) · [▶ 28 秒](https://x.com/OdinLovis/status/2131825651758125216)
-
-**提示词原文**　研究论文、WebGL
+[←](README.md#camera) · [@OdinLovis](https://x.com/OdinLovis/status/2131825651758125216) · 研究论文、WebGL
 
 ```text
 GPT-6.3-Astra, turn research papers on how clouds scatter light into a WebGL library you can fly through.
 ```
-
-[↑ 返回自然与摄影](collection.md#camera)
 
 ---
 
@@ -1895,25 +1701,19 @@ GPT-6.3-Astra, turn research papers on how clouds scatter light into a WebGL lib
 
 ## 水上漂浮视角
 
-[← 画廊](collection.md#camera) · [@ivanfioravanti](https://x.com/ivanfioravanti/status/2131777346210591154) · [▶ 35 秒](https://x.com/ivanfioravanti/status/2131777346210591154)
-
-**提示词原文**　WebGPU
+[←](README.md#camera) · [@ivanfioravanti](https://x.com/ivanfioravanti/status/2131777346210591154) · WebGPU
 
 ```text
 make the most realistic water scene it could, in WebGPU, with a floating camera.
 ```
 
-[↑ 返回自然与摄影](collection.md#camera)
-
 ---
 
 <a id="p-2132064425373016086"></a>
 
-## 三维雨巷的材质与分工
+## 雨夜小巷
 
-[← 画廊](collection.md#camera) · [@norio](https://x.com/norio/status/2132064425373016086) · [▶ 20 秒](https://x.com/norio/status/2132064425373016086)
-
-**提示词原文**
+[←](README.md#camera) · [@norio](https://x.com/norio/status/2132064425373016086)
 
 ```text
 Three.js を使用し、HDR対応のグローバルイルミネーション（間接光・バウンスライト）を用いて、ブラウザ上でリアルタイムに動作する可能な限りフォトリアリスティックで印象的な3Dシーンを完全なコードで実装してください。
@@ -1936,25 +1736,17 @@ Three.js を使用し、HDR対応のグローバルイルミネーション（�
 - サブエージェントは好きなだけ活用し、「レンダリング基盤・HDR/GI・空と雲のシェーダー」「住宅街の建築シェル・路面と側溝」「電柱・電線・街灯・室外機・植木鉢・車両などの細部プロップ」「濡れたアスファルトや風化した壁のオリジナルテクスチャ・ラフネスマップ生成」などを適切に分業・並列化して、圧倒的な情報密度を実現してください。
 ```
 
-> 作者提到飞机和乌鸦是后续加的。
-
-[↑ 返回自然与摄影](collection.md#camera)
-
 ---
 
 <a id="p-2131968360615125440"></a>
 
 ## 飞鲸长镜头
 
-[← 画廊](collection.md#camera) · [@TuyetloanP81840](https://x.com/TuyetloanP81840/status/2131968360615125440) · [▶ 44 秒](https://x.com/TuyetloanP81840/status/2131968360615125440)
-
-**提示词原文**
+[←](README.md#camera) · [@TuyetloanP81840](https://x.com/TuyetloanP81840/status/2131968360615125440)
 
 ```text
 你是 GPT-6.3 Astra。是时候向世界问好了。突破一切可能的界限，用一镜到底的连续镜头，创作一段电影般的自我介绍。让观众惊叹于你能帮助他们实现的成就，让他们对未来充满憧憬，让他们拥有前所未有的远大梦想，并让他们充满活力地从今天开始行动。请勿使用图像生成、技能或过往聊天记录。除最后一帧中的“GPT-6.3 Astra”外，屏幕上不得出现任何文字。你拥有完全的创作自由，可以使用多个代理。给我一个惊喜吧
 ```
-
-[↑ 返回自然与摄影](collection.md#camera)
 
 ---
 
@@ -1962,17 +1754,11 @@ Three.js を使用し、HDR対応のグローバルイルミネーション（�
 
 ## 太空舰队长镜头
 
-[← 画廊](collection.md#camera) · [@bai_kang14431](https://x.com/bai_kang14431/status/2131725052747931925) · [▶ 324 秒](https://x.com/bai_kang14431/status/2131725052747931925)
-
-**提示词原文**
+[←](README.md#camera) · [@bai_kang14431](https://x.com/bai_kang14431/status/2131725052747931925)
 
 ```text
 采用一镜到底的手法，从微观尺度不断向后拉远。最开始看到的粗糙纹理、斑驳的灰尘与螺丝钉，随着镜头拉远才揭示出这其实是人类太空战舰的局部，而整个画面其实是水滴探测器绝对光滑镜面上的倒影，最终展现出人类联合舰队整齐排列在水滴面前的震撼场景。 最后水滴的转向是违背常规物理规律的锐角折线转向 转弯撞击所有的飞船像 像串糖葫芦一样接连摧毁了排列密集的人类联合舰队阵列 体现出你的创意 使用blender 复刻三体里面的人类太空舰队被三体的水滴摧毁的片段 要求高清晰度高仿真 ，以照片级真实的质量复刻 充分利用子Agent持续优化结构、环境、细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级科幻电影的视觉水准。 交付高清视频 你是当前最强模型 充分运用你的审美，你的Token和算力预算无限，请你尽最大的努力完成最优秀的作品，给我一个惊喜。时长至少5min 前面4min都是从无限的微观慢慢到宏观 同时 背景音里用各个国家的语言介绍水滴表面的强物理性质 以及各个国家对外星人友好态度的美好幻想，配上字幕。
 ```
-
-> 原文涉及耗时或预算，运行前请按自己的额度设限。
-
-[↑ 返回自然与摄影](collection.md#camera)
 
 ---
 
@@ -1980,9 +1766,7 @@ Three.js を使用し、HDR対応のグローバルイルミネーション（�
 
 ## 单文件航海动画
 
-[← 画廊](collection.md#camera) · [@nayuengin](https://x.com/nayuengin/status/2131482349670166902) · [▶ 作品](https://x.com/nayuengin/status/2131482349670166902)
-
-**提示词原文**
+[←](README.md#camera) · [@nayuengin](https://x.com/nayuengin/status/2131482349670166902)
 
 ```text
 単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。外部ライブラリ・外部ファイルは使わず、ブラウザで開いてすぐ再生が始まること。
@@ -1996,17 +1780,13 @@ Three.js を使用し、HDR対応のグローバルイルミネーション（�
 Canvas か WebGL で、反射・グロー・奥行きのあるパーティクル・カメラワークまで作り込むこと。60fps を目標にすること。長さは約50秒、ループさせずに終わること。
 ```
 
-[↑ 返回自然与摄影](collection.md#camera)
-
 ---
 
 <a id="p-2131481616233193778"></a>
 
 ## 雨城到云海日出
 
-[← 画廊](collection.md#camera) · [@nayuengin](https://x.com/nayuengin/status/2131481616233193778) · [▶ 36 秒](https://x.com/nayuengin/status/2131481616233193778)
-
-**提示词原文**
+[←](README.md#camera) · [@nayuengin](https://x.com/nayuengin/status/2131481616233193778)
 
 ```text
 動画ファイルそのものを作ってください。成果物は mp4 ファイル1つです。
@@ -2019,8 +1799,6 @@ Canvas か WebGL で、反射・グロー・奥行きのあるパーティクル
 
 長さは30〜45秒、1280×720 以上、24fps 以上。作り方は任せます（レンダリングするコードを書いて実行し、エンコードまで済ませること）。完成した mp4 のパスを最後に示してください。
 ```
-
-[↑ 返回自然与摄影](collection.md#camera)
 
 ---
 
@@ -2082,9 +1860,7 @@ photorealistic geological textures, physically accurate water simulation, realis
 
 ## 山体雕像 · 五种交互渲染
 
-[← 画廊](collection.md#camera) · [@diegocabezas01](https://x.com/diegocabezas01/status/2132823489136427135) · [▶ 33 秒](https://x.com/diegocabezas01/status/2132823489136427135) · [原词出处](https://x.com/diegocabezas01/status/2132823490025636342)
-
-**对照测试**
+[←](README.md#camera) · [@diegocabezas01](https://x.com/diegocabezas01/status/2132823489136427135) · [对照测试](https://x.com/diegocabezas01/status/2132823490025636342)
 
 ```text
 Build a cinematic, photorealistic, interactive 3D recreation of Mount Rushmore in the Black Hills of South Dakota using [STACK]. Make it feel like I’m standing in front of a mountain, not looking at four heads on a backdrop. Surprise me with the scale and the detail.
@@ -2099,8 +1875,6 @@ Use up to six hours if needed. Get a working scene on screen early, then inspect
 
 Deliver the runnable interactive scene, editable source, and one clear launch instruction. No MP4, prerecorded camera path, or screen recording. Tell me what you tested and what hardware you ran it on.
 ```
-
-[↑ 返回自然与摄影](collection.md#camera)
 
 ---
 
@@ -2124,9 +1898,7 @@ Create a photorealistic, immersive first-person video of snorkeling in a blue la
 
 ## 地球与星空延时
 
-[← 画廊](collection.md#camera) · [@softpoo](https://x.com/softpoo/status/2131603154680848591) · [▶ 148 秒](https://x.com/softpoo/status/2131603154680848591)
-
-**作者整理**
+[←](README.md#camera) · [@softpoo](https://x.com/softpoo/status/2131603154680848591) · 作者整理
 
 ```text
 Create a standalone Vite + TypeScript + Three.js (WebGL2) real-time Milky Way Earth-rotation timelapse demo running at 60 FPS with zero external textures or photo backdrops—100% procedural 3D geometry and custom GLSL.
@@ -2156,8 +1928,4 @@ Create a standalone Vite + TypeScript + Three.js (WebGL2) real-time Milky Way Ea
 - Verify on real WebGL2 across twilight, midnight, and pre-dawn with zero console errors.
 ```
 
-[↑ 返回自然与摄影](collection.md#camera)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

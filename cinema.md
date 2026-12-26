@@ -1,16 +1,12 @@
 # GPT-6.3 Astra · 电影与叙事
 
-[全部画面](gallery.md) · [首页](README.md) · [来源与标记](sources.md#motionvideo)
-
-「提示词原文」已在发帖正文中找到。「社区收录」保留公开整理页的文字。请先检查引用的素材、权限和渲染用量。
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2131739698687025172"></a>
 
 ## 飞船遮住太阳的那一秒
 
-[← 画廊](gallery.md#film) · [@That1AiGuy](https://x.com/That1AiGuy/status/2131739698687025172) · [▶ 24 秒](https://motionvideo.xyz/videos/that1aiguy-ee8c14) · [原词出处](https://github.com/Toltecs101/the-homecoming) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/that1aiguy-ee8c14.md)
-
-**项目原词**
+[←](README.md#picks) · [@That1AiGuy](https://x.com/That1AiGuy/status/2131739698687025172) · [▶ 24 秒](https://motionvideo.xyz/videos/that1aiguy-ee8c14) · [项目原词](https://github.com/Toltecs101/the-homecoming) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/that1aiguy-ee8c14.md)
 
 ```text
 Create a film with original stereo sound, entirely in code. I am walking to the glass at the end of an orbital ferry terminal. I see a passenger shuttle glide across the face of the sun and briefly turn daylight off. Just as I think I’ve seen the most beautiful thing I’m going to see today, three tiny ships shoot past the window and I look up.
@@ -70,19 +66,13 @@ Render exactly 720 frames at 30 fps with a 48 kHz stereo mix. Deliver a 1920 × 
 Inspect the opening, the eclipse, the first pilot pass, the closest hull detail and the retreat at full resolution. Verify the flight paths clear the architecture, the reflections stay fixed to the world, the sound and picture start together and there are no repeated or missing frames.
 ```
 
-> 原帖给出了完整项目。对照窗上的反光和日光被挡住的瞬间，观察同一个光源是否同时影响前景和远景。
-
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131981968652783954"></a>
 
 ## 骑摩托的白鹈鹕穿过四个时代
 
-[← 画廊](gallery.md#film) · [@lingo24](https://x.com/lingo24/status/2131981968652783954) · [▶ 20 秒](https://motionvideo.xyz/videos/lingo24-860252) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lingo24-860252.md)
-
-**社区收录**
+[←](README.md#film) · [@lingo24](https://x.com/lingo24/status/2131981968652783954) · [▶ 20 秒](https://motionvideo.xyz/videos/lingo24-860252) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lingo24-860252.md) · 发布版为竖幅
 
 ```text
 制作一支 20 秒的电影感 3D 短片：《白鹈鹕穿越五千年》。直接完成制作、渲染和导出，交付一份有声音、可播放的 MP4。不要只给方案或 HTML，不用等我确认。
@@ -101,19 +91,13 @@ Inspect the opening, the eclipse, the first pilot pass, the closest hull detail 
 导出 20 秒、16:9、1080p、24 fps 的 H.264 MP4，带 AAC 立体声。导出后检查四幕画面、时长和音轨，最后直接给我成片。
 ```
 
-> 先读每段的最后一个物件。石柱接木柱、布幡接船帆，近景遮挡负责换时代，车轮和引擎声负责把四段接起来。
-
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131554335557607767"></a>
 
-## 《护火者》灯塔里的两分多钟
+## 护火者
 
-[← 画廊](gallery.md#film) · [@RainG999](https://x.com/RainG999/status/2131554335557607767) · [▶ 作品](https://motionvideo.xyz/videos/raing999-1c2695) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/raing999-1c2695.md)
-
-**社区收录**　Blender
+[←](README.md#picks) · [@RainG999](https://x.com/RainG999/status/2131554335557607767) · [▶ 2:12](https://motionvideo.xyz/videos/raing999-1c2695) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/raing999-1c2695.md) · Blender
 
 ```text
 请在本机制作并交付一部 132 秒的原创三维动画短片《护火者》。以动画导演、摄影指导、角色动画师、Blender 技术导演和作曲家的视角统筹全片。画面和声音质量优先，允许花时间做预演、试渲、回看和修正。请从检查制作环境开始，一直推进到完成带声音的 MP4 和可编辑工程。
@@ -223,19 +207,13 @@ Inspect the opening, the eclipse, the first pilot pass, the closest hull detail 
 交付两种分辨率的带声 MP4，分别为 3840 × 1608 和 1920 × 804。使用 H.264 视频、AAC 立体声、24 fps，片长均为 132 秒。另交付可编辑的 .blend 工程、制作与渲染脚本、所需资源、48 kHz 立体声 WAV 总混，以及配乐、环境声、拟音三条独立音轨。检查工程重新打开后能否找到资源。
 ```
 
-> 132 秒是创作要求。先核对各段时长与灯塔明灭的节奏，成片时长以播放页为准。
-
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131694835124093132"></a>
 
 ## 九霄金鳞，崖边遇见五爪金龙
 
-[← 画廊](gallery.md#film) · [@RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) · [▶ 15 秒](https://motionvideo.xyz/videos/rjasonha-833795) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rjasonha-833795.md)
-
-**社区收录**
+[←](README.md#film) · [@RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) · [▶ 15 秒](https://motionvideo.xyz/videos/rjasonha-833795) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/rjasonha-833795.md)
 
 ```text
 请用纯代码制作一支 15.00 秒、1920×1080、60fps 的东方神话电影级实拍短片：《九霄金鳞（Five-Clawed Golden Loong）》。
@@ -264,19 +242,13 @@ Inspect the opening, the eclipse, the first pilot pass, the closest hull detail 
 - **确定性时间轴与盲审自检**：单一时钟 `t ∈ [0, 15.0]`（支持 `?t=` 跳帧与 `←/→` 步进），纯净无弹窗直出。交付前先列 5 大假 CG 反例，跑完后站在**只看全尺寸原图不看代码**的盲审视角检查 `t=1s`（五爪破雾）、`t=6s`（惯性回眸）、`t=11.5s`（破云金芒）、`t=14.5s`（极近吐息）及连续相邻全尺寸帧（绝不靠缩略拼图或静帧吹丝滑），修掉塑料金/穿模/假平移缺陷后诚实汇报最弱处与未测项。
 ```
 
-> 看爪、须与云层的遮挡关系。1080p 和 60 fps 是指令中的交付要求。
-
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131943384541749639"></a>
 
 ## 废屋镜子里的房间突然变了
 
-[← 画廊](gallery.md#film) · [@Norwakar](https://x.com/Norwakar/status/2131943384541749639) · [▶ 35 秒](https://motionvideo.xyz/videos/norwakar-286feb) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/norwakar-286feb.md)
-
-**3 轮记录**
+[←](README.md#film) · [@Norwakar](https://x.com/Norwakar/status/2131943384541749639) · [▶ 35 秒](https://motionvideo.xyz/videos/norwakar-286feb) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/norwakar-286feb.md)
 
 **1 / 3**
 
@@ -296,19 +268,13 @@ increase the time to 30 to 40 seconds that's on par of what current video editor
 Broooo, make it more terrific and bone chilling with the unexpected shock movement and improve the shape and face of the creepyness and and more natural feel. Push the bar of quality and detailing. Impress me.
 ```
 
-> 三个文本框按原记录顺序排列。第二、三段是针对前一版的反馈。
-
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131727793323168154"></a>
 
 ## 白龙停在崖边，呼吸吹开薄雾
 
-[← 画廊](gallery.md#film) · [@Untethered_X](https://x.com/Untethered_X/status/2131727793323168154) · [▶ 12 秒](https://motionvideo.xyz/videos/untethered_x-7e363d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/untethered_x-7e363d.md)
-
-**社区收录**
+[←](README.md#film) · [@Untethered_X](https://x.com/Untethered_X/status/2131727793323168154) · [▶ 12 秒](https://motionvideo.xyz/videos/untethered_x-7e363d) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/untethered_x-7e363d.md)
 
 ```text
 请用纯代码制作一支 12 秒的东方神话短片《天鉴》。观众站在山巅，一条原本路过的上古白龙忽然注意到了自己。最动人的一刻，是你发现它也在看你。
@@ -326,19 +292,13 @@ Broooo, make it more terrific and bone chilling with the unexpected shock moveme
 在当前本地项目的独立作品目录内交付源码、必要依赖、运行说明和成片。完成本次制作与必要自检后停止，说明未测项。不自动分派、监控、追加版本或上传。
 ```
 
-> 比较停住前和停住后的动作。头已经靠近镜头，须、雾和呼吸还能继续讲故事。
-
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131566036822434154"></a>
 
 ## 一镜到底跟拍座头鲸跃海
 
-[← 画廊](gallery.md#film) · [@YFeng2022](https://x.com/YFeng2022/status/2131566036822434154) · [▶ 30 秒](https://motionvideo.xyz/videos/yfeng2022-35b680) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yfeng2022-35b680.md)
-
-**社区收录**　Three.js
+[←](README.md#film) · [@YFeng2022](https://x.com/YFeng2022/status/2131566036822434154) · [▶ 30 秒](https://motionvideo.xyz/videos/yfeng2022-35b680) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yfeng2022-35b680.md) · Three.js
 
 ```text
 用 Three.js + TypeScript 做一支 16:9、1080p、30 fps 短片。一头座头鲸，一次跃出，一次落水，全片一镜到底。使用程序化几何、材质、海面和音效，不加载外部模型、贴图、视频或音频。不配旁白。交付可播放预览和 1080p MP4。
@@ -352,17 +312,13 @@ Broooo, make it more terrific and bone chilling with the unexpected shock moveme
 19–30 秒｜留下海面。 镜头不再追鲸，停在浪峰高度。近处水滴先落，外缘泡沫被浪拉开，最后只剩扩散的涌浪和没入海下的背影。水下低频、出水时开阔的风声、落水重响和后续浪声都程序合成，重响对齐第一次入水接触帧。
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131507544271245449"></a>
 
 ## 暴风雨下的深海巨怪苏醒
 
-[← 画廊](gallery.md#film) · [@PikoCosmicPanda](https://x.com/PikoCosmicPanda/status/2131507544271245449) · [▶ 作品](https://motionvideo.xyz/videos/pikocosmicpanda-d26657) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pikocosmicpanda-d26657.md)
-
-**社区收录**
+[←](README.md#film) · [@PikoCosmicPanda](https://x.com/PikoCosmicPanda/status/2131507544271245449) · [▶ 原片](https://motionvideo.xyz/videos/pikocosmicpanda-d26657) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/pikocosmicpanda-d26657.md)
 
 ```text
 Create a photorealistic, cinematic animation of a colossal Kraken awakening from the depths of a dark, restless ocean. Open with a high, sweeping aerial shot of the vast sea beneath heavy storm clouds, slowly descending toward a mysterious circular disturbance forming on the water’s surface. As the camera approaches, reveal an enormous, indistinct shadow moving beneath the waves, dwarfing everything around it.
@@ -376,17 +332,13 @@ Suddenly, return to real-time speed as the Kraken unleashes a thunderous movemen
 End with a slow aerial pullback over a gigantic, swirling whirlpool surrounded by white foam and drifting sea mist. As the ocean gradually settles, reveal one final tentacle silently slipping beneath the surface, leaving an eerie sense that something immense is still lurking below.
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131478414574112987"></a>
 
 ## 鹈鹕从骑单车到开太空船
 
-[← 画廊](gallery.md#film) · [@Densitylucky](https://x.com/Densitylucky/status/2131478414574112987) · [▶ 20 秒](https://motionvideo.xyz/videos/densitylucky-48e53b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-48e53b.md)
-
-**社区收录**
+[←](README.md#film) · [@Densitylucky](https://x.com/Densitylucky/status/2131478414574112987) · [▶ 20 秒](https://motionvideo.xyz/videos/densitylucky-48e53b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-48e53b.md)
 
 ```text
 请生成一个独立的单文件 HTML（不依赖任何外部图片、字体或第三方库），用 HTML5 Canvas 制作一段 60fps 流畅播放、总时长约 20 秒且支持无缝循环的四段式变身动画：《鹈鹕进化史：从自行车到星际飞船》。
@@ -424,17 +376,13 @@ End with a slow aerial pullback over a gigantic, swirling whirlpool surrounded b
 以及给我录制成视频
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131677747907031503"></a>
 
 ## 青绿山水间的水墨青龙
 
-[← 画廊](gallery.md#film) · [@0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) · [▶ 18 秒](https://motionvideo.xyz/videos/0xtanlang-54d572) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/0xtanlang-54d572.md)
-
-**社区收录**
+[←](README.md#film) · [@0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) · [▶ 18 秒](https://motionvideo.xyz/videos/0xtanlang-54d572) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/0xtanlang-54d572.md)
 
 ```text
 请用纯代码制作一部电影级东方水墨动画《青龙》。
@@ -500,23 +448,17 @@ End with a slow aerial pullback over a gigantic, swirling whirlpool surrounded b
 最终交付完整源码、可独立播放的HTML和高清MP4视频。
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131545110831911318"></a>
 
 ## 浣熊大厨的厨房短片
 
-[← 画廊](gallery.md#film) · [@gavinpurcell](https://x.com/gavinpurcell/status/2131545110831911318) · [▶ 作品](https://motionvideo.xyz/videos/gavinpurcell-dfcdb5) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/gavinpurcell-dfcdb5.md)
-
-**社区收录**　Blender
+[←](README.md#film) · [@gavinpurcell](https://x.com/gavinpurcell/status/2131545110831911318) · [▶ 原片](https://motionvideo.xyz/videos/gavinpurcell-dfcdb5) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/gavinpurcell-dfcdb5.md) · Blender
 
 ```text
 hey chat, i've got blender installed on this computer, connect the blender MCP and build me a 90 second scene that will blow me away. make it about a racoon chef in the style of something like pixar (big eyes) but he's a bit of a dirtbag and is working the rest of his kitchen crew rough. think about creating the enviroment (the commerical kitchen) the characters and have something happen that's funny. give it almost a looney toones story vibe. set a goal to make the best possible version of this and don't come back until you're happy.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -524,15 +466,11 @@ hey chat, i've got blender installed on this computer, connect the blender MCP a
 
 ## 夕阳下的屋顶双人格斗
 
-[← 画廊](gallery.md#film) · [@talkaboutdesign](https://x.com/talkaboutdesign/status/2131729356477145139) · [▶ 30 秒](https://motionvideo.xyz/videos/talkaboutdesign-351a58) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/talkaboutdesign-351a58.md)
-
-**提示词原文**
+[←](README.md#film) · [@talkaboutdesign](https://x.com/talkaboutdesign/status/2131729356477145139) · [▶ 30 秒](https://motionvideo.xyz/videos/talkaboutdesign-351a58) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/talkaboutdesign-351a58.md)
 
 ```text
 Can you render a 30 second clip of a fighting game where the world is rendered in a Spider Verse style animation and 3d. Two characters fighting on the roof top, sunset in the background. I want you to look at my system specs and create a custom renderer so that this can be offloaded to my GPUs.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -540,15 +478,11 @@ Can you render a 30 second clip of a fighting game where the world is rendered i
 
 ## 把猫咪照片剪成趣味动画
 
-[← 画廊](gallery.md#film) · [@brainyface](https://x.com/brainyface/status/2131769450437226545) · [▶ 20 秒](https://motionvideo.xyz/videos/brainyface-74da8a) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/brainyface-74da8a.md)
-
-**提示词原文**　照片
+[←](README.md#film) · [@brainyface](https://x.com/brainyface/status/2131769450437226545) · [▶ 20 秒](https://motionvideo.xyz/videos/brainyface-74da8a) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/brainyface-74da8a.md) · 照片
 
 ```text
 i want to see your creativity in producing a video animation that captures the spirit of the photos in a playful 20 second mp4 with animation and graphical effects. please be creative with the way the images are handled and you can use additional graphical elements celebrating "caturday". this will be posted to x/twitter for the 'caturday' theme. if you have any questions let me know before rolling, but you can be as creative as you want. you've got access to python and its libraries, and the 4090 laptop gpu. btw, music and timed sound effects to show off what you're capable of would be great.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -556,15 +490,11 @@ i want to see your creativity in producing a video animation that captures the s
 
 ## YouTube 青春成长动画试播集
 
-[← 画廊](gallery.md#film) · [@cheicolate](https://x.com/cheicolate/status/2131814540878971204) · [▶ 520 秒](https://motionvideo.xyz/videos/cheicolate-c48650) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cheicolate-c48650.md)
-
-**提示词原文**　试播集资料
+[←](README.md#film) · [@cheicolate](https://x.com/cheicolate/status/2131814540878971204) · [▶ 8:40](https://motionvideo.xyz/videos/cheicolate-c48650) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cheicolate-c48650.md) · 试播集资料
 
 ```text
 make a coming of age animation relevant to our project that you think would be cool and give us short series like contents we can run on youtube, think of styles hey arnold, daria, mission hill, etc., before picking the show idea and script for pilot, set up 11 digital twins for CX research between ages of 20-35 backed by real research and data. once you come up with some ideas run it by our twins panel and ask for their opinion on show theme, script, characters, and more. when they sign off and agree on a potential banger, make the pilot.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -572,15 +502,11 @@ make a coming of age animation relevant to our project that you think would be c
 
 ## 开场就抓人的竖屏短片
 
-[← 画廊](gallery.md#film) · [@gavinpurcell](https://x.com/gavinpurcell/status/2131559222446014765) · [▶ 60 秒](https://motionvideo.xyz/videos/gavinpurcell-b86fb0) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/gavinpurcell-b86fb0.md)
-
-**提示词原文**
+[←](README.md#film) · [@gavinpurcell](https://x.com/gavinpurcell/status/2131559222446014765) · [▶ 1:00](https://motionvideo.xyz/videos/gavinpurcell-b86fb0) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/gavinpurcell-b86fb0.md)
 
 ```text
 create the most compelling 60 second vertical video you can think of. make it insanely watchable and hook the viewer immediately. i leave the topic and style of video up to you but avoid all ai cliches and truly push it to be something special
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -588,15 +514,11 @@ create the most compelling 60 second vertical video you can think of. make it in
 
 ## 网红穿越到历史现场拍日常
 
-[← 画廊](gallery.md#film) · [@jworthy](https://x.com/jworthy/status/2131895357797773493) · [▶ 60 秒](https://motionvideo.xyz/videos/jworthy-335015) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jworthy-335015.md)
-
-**提示词原文**
+[←](README.md#film) · [@jworthy](https://x.com/jworthy/status/2131895357797773493) · [▶ 1:00](https://motionvideo.xyz/videos/jworthy-335015) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/jworthy-335015.md)
 
 ```text
 create a short historical fiction documentary about a modern day influencer that has time travelled back to some interesting PIVOTAL time in history and does a day in the life/POV video.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -604,15 +526,11 @@ create a short historical fiction documentary about a modern day influencer that
 
 ## 蒸汽怪车从隧道深处冲来
 
-[← 画廊](gallery.md#film) · [@itnavi2022](https://x.com/itnavi2022/status/2131946430701187417) · [▶ 30 秒](https://motionvideo.xyz/videos/itnavi2022-814689) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/itnavi2022-814689.md)
-
-**提示词原文**
+[←](README.md#film) · [@itnavi2022](https://x.com/itnavi2022/status/2131946430701187417) · [▶ 30 秒](https://motionvideo.xyz/videos/itnavi2022-814689) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/itnavi2022-814689.md)
 
 ```text
 最高レベルのモーショングラフィックデザイナーとして、トンネルの中をグロテスクな汽車がこちらへ向かって走ってくるスチームパンク風の30秒間の音響とBGM付き実写風動画を全力で作成して。最後に驚くような結末を用意して。動画生成モデルは使わず、Pythonで作って
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -620,15 +538,11 @@ create a short historical fiction documentary about a modern day influencer that
 
 ## OpenAI模型的功夫训练营
 
-[← 画廊](gallery.md#film) · [@hungryturbo](https://x.com/hungryturbo/status/2131589116232106151) · [▶ 30 秒](https://motionvideo.xyz/videos/hungryturbo-311bef) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hungryturbo-311bef.md)
-
-**提示词原文**
+[←](README.md#film) · [@hungryturbo](https://x.com/hungryturbo/status/2131589116232106151) · [▶ 30 秒](https://motionvideo.xyz/videos/hungryturbo-311bef) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hungryturbo-311bef.md)
 
 ```text
 创作一个完全用代码编写的 30 秒动画，以功夫熊猫的训练片段为灵感。展现 OpenAI 模型作为主角，自其首次发布以来在各项技能方面不断提升。比如搜索互联网，编写代码，创建 3D 模型以及解决人类最棘手的问题，并配以具有情感冲击力的音乐。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -636,15 +550,11 @@ create a short historical fiction documentary about a modern day influencer that
 
 ## 从手绘主角到三阶段变身
 
-[← 画廊](gallery.md#film) · [@FumiShingai](https://x.com/FumiShingai/status/2131691677408764223) · [▶ 45 秒](https://motionvideo.xyz/videos/fumishingai-ddb75d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/fumishingai-ddb75d.md)
-
-**提示词原文**
+[←](README.md#film) · [@FumiShingai](https://x.com/FumiShingai/status/2131691677408764223) · [▶ 45 秒](https://motionvideo.xyz/videos/fumishingai-ddb75d) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/fumishingai-ddb75d.md)
 
 ```text
 漫画やアニメを仕上げる手描きタイムラプスの後、3段階変身していくアニメーションの流れで、ドラゴンボールのスーパーサイヤ人みたいに、ノーマル状態から段階的に変身して強くなるキャラクターを描いて動画にしてみて
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -652,15 +562,11 @@ create a short historical fiction documentary about a modern day influencer that
 
 ## 镜头穿过不同世界的战场
 
-[← 画廊](gallery.md#film) · [@OtherYouStudio](https://x.com/OtherYouStudio/status/2131491829883519129) · [▶ 92 秒](https://motionvideo.xyz/videos/otheryoustudio-7d7c2e) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/otheryoustudio-7d7c2e.md)
-
-**提示词原文**
+[←](README.md#film) · [@OtherYouStudio](https://x.com/OtherYouStudio/status/2131491829883519129) · [▶ 1:32](https://motionvideo.xyz/videos/otheryoustudio-7d7c2e) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/otheryoustudio-7d7c2e.md)
 
 ```text
 Create an animation of a cinematic camera moving through different worlds,  include fight scenes. Wow me
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -668,9 +574,7 @@ Create an animation of a cinematic camera moving through different worlds,  incl
 
 ## 鹈鹕骑着老单车穿过雨夜
 
-[← 画廊](gallery.md#film) · [@Densitylucky](https://x.com/Densitylucky/status/2131477261463462016) · [▶ 12 秒](https://motionvideo.xyz/videos/densitylucky-8a7f5f) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-8a7f5f.md)
-
-**社区收录**
+[←](README.md#film) · [@Densitylucky](https://x.com/Densitylucky/status/2131477261463462016) · [▶ 12 秒](https://motionvideo.xyz/videos/densitylucky-8a7f5f) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-8a7f5f.md)
 
 ```text
 以及给我录制成视频
@@ -683,23 +587,17 @@ Create an animation of a cinematic camera moving through different worlds,  incl
 - 全屏自适应画布，适配高分屏 DPR，打开页面即自动播放，不要任何按钮或多余的 UI 控件。
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131475999376478544"></a>
 
 ## 翠鸟俯冲入水捕猎
 
-[← 画廊](gallery.md#film) · [@robertbuilt](https://x.com/robertbuilt/status/2131475999376478544) · [▶ 19 秒](https://motionvideo.xyz/videos/robertbuilt-a144b1) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/robertbuilt-a144b1.md)
-
-**提示词原文**　Three.js
+[←](README.md#film) · [@robertbuilt](https://x.com/robertbuilt/status/2131475999376478544) · [▶ 19 秒](https://motionvideo.xyz/videos/robertbuilt-a144b1) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/robertbuilt-a144b1.md) · Three.js
 
 ```text
 generate a realistic threejs animation without any models of a kingfisher bird hunting that dives at the end
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -707,15 +605,11 @@ generate a realistic threejs animation without any models of a kingfisher bird h
 
 ## 光明旅者风格的像素短片
 
-[← 画廊](gallery.md#film) · [@lukemiler](https://x.com/lukemiler/status/2131728506161922339) · [▶ 7 秒](https://motionvideo.xyz/videos/lukemiler-b96b50) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lukemiler-b96b50.md)
-
-**提示词原文**
+[←](README.md#film) · [@lukemiler](https://x.com/lukemiler/status/2131728506161922339) · [▶ 7 秒](https://motionvideo.xyz/videos/lukemiler-b96b50) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lukemiler-b96b50.md)
 
 ```text
 Generate a short video (6-8 seconds), in the style of the game Hyper Light Drifter.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -723,15 +617,11 @@ Generate a short video (6-8 seconds), in the style of the game Hyper Light Drift
 
 ## 让 AI 用一镜到底介绍自己
 
-[← 画廊](gallery.md#film) · [@kythadblevins](https://x.com/kythadblevins/status/2131944179009753168) · [▶ 28 秒](https://motionvideo.xyz/videos/kythadblevins-22bc0d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kythadblevins-22bc0d.md)
-
-**提示词原文**
+[←](README.md#film) · [@kythadblevins](https://x.com/kythadblevins/status/2131944179009753168) · [▶ 28 秒](https://motionvideo.xyz/videos/kythadblevins-22bc0d) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/kythadblevins-22bc0d.md)
 
 ```text
 Introduce yourself to the world in one continuous cinematic shot. Surprise me.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -739,15 +629,11 @@ Introduce yourself to the world in one continuous cinematic shot. Surprise me.
 
 ## 让 AI 拍下它眼中的自己和人类
 
-[← 画廊](gallery.md#film) · [@DrNassiriAfshar](https://x.com/DrNassiriAfshar/status/2131973347562950696) · [▶ 30 秒](https://motionvideo.xyz/videos/drnassiriafshar-4998a9) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/drnassiriafshar-4998a9.md)
-
-**提示词原文**
+[←](README.md#film) · [@DrNassiriAfshar](https://x.com/DrNassiriAfshar/status/2131973347562950696) · [▶ 30 秒](https://motionvideo.xyz/videos/drnassiriafshar-4998a9) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/drnassiriafshar-4998a9.md)
 
 ```text
 Create a short video about what you think of humanity and yourself.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -755,15 +641,11 @@ Create a short video about what you think of humanity and yourself.
 
 ## 像素忍者圣诞老人闯关送礼
 
-[← 画廊](gallery.md#film) · [@llllegend0620](https://x.com/llllegend0620/status/2131910488317682096) · [▶ 19 秒](https://motionvideo.xyz/videos/llllegend0620-c7d37d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/llllegend0620-c7d37d.md)
-
-**提示词原文**
+[←](README.md#film) · [@llllegend0620](https://x.com/llllegend0620/status/2131910488317682096) · [▶ 19 秒](https://motionvideo.xyz/videos/llllegend0620-c7d37d) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/llllegend0620-c7d37d.md)
 
 ```text
 忍者の格好をしたサンタクロースのドット絵で、敵を倒しながら次々とおうちにプレゼントを届けるアニメーションをプロのクオリティで作成してください
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -771,9 +653,7 @@ Create a short video about what you think of humanity and yourself.
 
 ## 骑车的鹈鹕突然换了画风
 
-[← 画廊](gallery.md#film) · [@Liasloo](https://x.com/Liasloo/status/2131598151492755477) · [▶ 14 秒](https://motionvideo.xyz/videos/liasloo-609dc7) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/liasloo-609dc7.md)
-
-**2 轮记录**
+[←](README.md#film) · [@Liasloo](https://x.com/Liasloo/status/2131598151492755477) · [▶ 14 秒](https://motionvideo.xyz/videos/liasloo-609dc7) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/liasloo-609dc7.md)
 
 **1 / 2**
 
@@ -787,23 +667,17 @@ Create a short video about what you think of humanity and yourself.
 在鱼加钱之后，画风做精致一些，前面是卡通风，后面华丽精致风
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131492031495340195"></a>
 
 ## 贴着浪尖仰拍座头鲸出水
 
-[← 画廊](gallery.md#film) · [@shenfanlaogou](https://x.com/shenfanlaogou/status/2131492031495340195) · [▶ 14 秒](https://motionvideo.xyz/videos/shenfanlaogou-82c46b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shenfanlaogou-82c46b.md)
-
-**社区收录**
+[←](README.md#film) · [@shenfanlaogou](https://x.com/shenfanlaogou/status/2131492031495340195) · [▶ 14 秒](https://motionvideo.xyz/videos/shenfanlaogou-82c46b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shenfanlaogou-82c46b.md)
 
 ```text
 我在对你进行测试，请在新的文件夹里完成这个任务：制作一段写实电影质感的鲸鱼跃海动画，以贴近海面的低机位广角开场，镜头掠过前景浪尖，侧向跟拍水下一道逐渐清晰的鲸影。座头鲸破水的瞬间，镜头顺势上摇，从贴水视角抬升至侧仰视，完整捕捉鲸身拱起、长胸鳍展开的姿态。跃至最高点时短暂切入慢动作，让侧逆光照亮湿润的皮肤纹理与沿鳍缘散开的水珠，远处的海平线保持稳定，衬出鲸身的尺度。随后镜头随鲸身下摇，平滑恢复实时速度，捕捉它侧身砸回海面的重量感。水柱冲起，白沫沿浪脊向外铺开，镜头停留在缓缓起伏的海面上，让水雾和余浪自然收尾
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -811,15 +685,11 @@ Create a short video about what you think of humanity and yourself.
 
 ## 东北雪原上突遇伏击
 
-[← 画廊](gallery.md#film) · [@leoncha48266927](https://x.com/leoncha48266927/status/2131568889230504251) · [▶ 32 秒](https://motionvideo.xyz/videos/leoncha48266927-d9cebd) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leoncha48266927-d9cebd.md)
-
-**提示词原文**
+[←](README.md#film) · [@leoncha48266927](https://x.com/leoncha48266927/status/2131568889230504251) · [▶ 32 秒](https://motionvideo.xyz/videos/leoncha48266927-d9cebd) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leoncha48266927-d9cebd.md)
 
 ```text
 大雪漫天的东北雪原，一支小队伍行进，遭遇敌军伏击，展开激烈的战斗；人物惟妙惟肖，真实逼真，全代码渲染，看看用什么风格，自己决定
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -827,15 +697,11 @@ Create a short video about what you think of humanity and yourself.
 
 ## 猫咪把智能家居告上法庭
 
-[← 画廊](gallery.md#film) · [@LukeElin](https://x.com/LukeElin/status/2131734739669360646) · [▶ 1505 秒](https://motionvideo.xyz/videos/lukeelin-cc19ea) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lukeelin-cc19ea.md)
-
-**社区收录**
+[←](README.md#film) · [@LukeElin](https://x.com/LukeElin/status/2131734739669360646) · [▶ 25:05](https://motionvideo.xyz/videos/lukeelin-cc19ea) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lukeelin-cc19ea.md)
 
 ```text
 Ok mean a video for X against that shows really what Astra 6.3 can do so for example can you one shot a 20-30 mins cartoon. That makes people laugh for real. Any topic maybe AI and Cats I guess 🤣
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -843,17 +709,11 @@ Ok mean a video for X against that shows really what Astra 6.3 can do so for exa
 
 ## 宇航员站在发光的传送门前
 
-[← 画廊](gallery.md#film) · [@suandao_island](https://x.com/suandao_island/status/2131895963925324241) · [▶ 12 秒](https://motionvideo.xyz/videos/suandao_island-1b8308) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/suandao_island-1b8308.md)
-
-**提示词原文**　云端 Blender
+[←](README.md#film) · [@suandao_island](https://x.com/suandao_island/status/2131895963925324241) · [▶ 12 秒](https://motionvideo.xyz/videos/suandao_island-1b8308) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/suandao_island-1b8308.md) · 云端 Blender
 
 ```text
 用我们插件云端算力调用的Blender做一个科幻的风格一位宇航员站在发光传送门前，镜头缓慢推进。
 ```
-
-> 这段指令假设环境里已经装好调用云端 Blender 的插件。
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -861,15 +721,11 @@ Ok mean a video for X against that shows really what Astra 6.3 can do so for exa
 
 ## 圣诞老人在深夜跑酷送礼
 
-[← 画廊](gallery.md#film) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131884299875930569) · [▶ 20 秒](https://motionvideo.xyz/videos/ayu_ai_0912-b33844) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-b33844.md)
-
-**提示词原文**
+[←](README.md#film) · [@Ayu_AI_0912](https://x.com/Ayu_AI_0912/status/2131884299875930569) · [▶ 20 秒](https://motionvideo.xyz/videos/ayu_ai_0912-b33844) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ayu_ai_0912-b33844.md)
 
 ```text
 パルクールでサンタが夜の街(寝静まった時間)を駆け巡ってプレゼントを届けまくる動画を++cで作って
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -877,15 +733,11 @@ Ok mean a video for X against that shows really what Astra 6.3 can do so for exa
 
 ## 和机器人交战的虚构游戏画面
 
-[← 画廊](gallery.md#film) · [@koe_ai414](https://x.com/koe_ai414/status/2131639003640418554) · [▶ 15 秒](https://motionvideo.xyz/videos/koe_ai414-81aa8b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/koe_ai414-81aa8b.md)
-
-**提示词原文**
+[←](README.md#film) · [@koe_ai414](https://x.com/koe_ai414/status/2131639003640418554) · [▶ 15 秒](https://motionvideo.xyz/videos/koe_ai414-81aa8b) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/koe_ai414-81aa8b.md)
 
 ```text
 なんかゲームの映像作って、架空のゲーム映像かな。ロボットと戦うとかでもいいし。なんかあの戦うやつ。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -893,15 +745,11 @@ Ok mean a video for X against that shows really what Astra 6.3 can do so for exa
 
 ## 少女和吉祥物的歌舞对战
 
-[← 画廊](gallery.md#film) · [@shiromamono](https://x.com/shiromamono/status/2131581060828086774) · [▶ 60 秒](https://motionvideo.xyz/videos/shiromamono-f7389b) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shiromamono-f7389b.md)
-
-**社区收录**
+[←](README.md#film) · [@shiromamono](https://x.com/shiromamono/status/2131581060828086774) · [▶ 1:00](https://motionvideo.xyz/videos/shiromamono-f7389b) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/shiromamono-f7389b.md)
 
 ```text
 GPT-6.3 Astraの動画作成能力を使って、日本の漫画アニメーションを作成して下さい。制作費10億の超豪華なコマ作画処理で、可愛い美少女アニメキャラクターやポケモンの様なマスコット達がが生き生きとダイナミックに歌い、踊り、そして戦う、壮大なアニメーション映画のプロモーション広告の様な美麗な映像をあなたのコーディング動画生成で全力で再現してみて下さい。長さは1分で。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -909,15 +757,11 @@ GPT-6.3 Astraの動画作成能力を使って、日本の漫画アニメーシ�
 
 ## 日式战队机器人大乱斗
 
-[← 画廊](gallery.md#film) · [@ikura_no_oyaji](https://x.com/ikura_no_oyaji/status/2131495196080927200) · [▶ 45 秒](https://motionvideo.xyz/videos/ikura_no_oyaji-200508) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ikura_no_oyaji-200508.md)
-
-**提示词原文**　Three.js
+[←](README.md#film) · [@ikura_no_oyaji](https://x.com/ikura_no_oyaji/status/2131495196080927200) · [▶ 45 秒](https://motionvideo.xyz/videos/ikura_no_oyaji-200508) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ikura_no_oyaji-200508.md) · Three.js
 
 ```text
 three.jsを用いて、日本のスーパー戦隊ロボバトルを表現して。最高精度。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -925,15 +769,11 @@ three.jsを用いて、日本のスーパー戦隊ロボバトルを表現して
 
 ## 搭迷你火箭穿过人体
 
-[← 画廊](gallery.md#film) · [@hataracox](https://x.com/hataracox/status/2131635501098827835) · [▶ 23 秒](https://motionvideo.xyz/videos/hataracox-f4511d) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hataracox-f4511d.md)
-
-**社区收录**
+[←](README.md#film) · [@hataracox](https://x.com/hataracox/status/2131635501098827835) · [▶ 23 秒](https://motionvideo.xyz/videos/hataracox-f4511d) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/hataracox-f4511d.md)
 
 ```text
 超かっこいい映像を作って実力をためしたい。で、イメージは小さな飛行機みたいな、ロケットみたいな乗り物に乗って、人間の体の中に入っていくっていう口から入って尻から出てくる感じのにしようかな。ちょっとコミカルな要素も入れたいな 。アンディの大冒険シリーズみたいな感じで。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -941,15 +781,11 @@ three.jsを用いて、日本のスーパー戦隊ロボバトルを表現して
 
 ## 北冥之鲲化作大鹏
 
-[← 画廊](gallery.md#film) · [@lanshu](https://x.com/lanshu/status/2131498828822085869) · [▶ 58 秒](https://motionvideo.xyz/videos/lanshu-1a2639) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lanshu-1a2639.md)
-
-**社区收录**
+[←](README.md#film) · [@lanshu](https://x.com/lanshu/status/2131498828822085869) · [▶ 58 秒](https://motionvideo.xyz/videos/lanshu-1a2639) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/lanshu-1a2639.md)
 
 ```text
 不要用目前的skill 和设计工具，不要受到任何设计限制，发挥你模型最大的能力和创造力，帮我做一个《庄子》逍遥游里“北冥有鱼，其名为鲲。化而为鸟，其名为鹏。” 那段画面，用代码渲染成完整惊艳的视频，要最极致、优美最具视觉体验的画面，同时要有真实感和身临其境的感觉
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -957,15 +793,11 @@ three.jsを用いて、日本のスーパー戦隊ロボバトルを表現して
 
 ## 把晨间日常的草图做成动画
 
-[← 画廊](gallery.md#film) · [@mattchinni](https://x.com/mattchinni/status/2131827729570111870) · [▶ 15 秒](https://motionvideo.xyz/videos/mattchinni-b6ac19) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mattchinni-b6ac19.md)
-
-**提示词原文**　分镜草图
+[←](README.md#film) · [@mattchinni](https://x.com/mattchinni/status/2131827729570111870) · [▶ 15 秒](https://motionvideo.xyz/videos/mattchinni-b6ac19) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/mattchinni-b6ac19.md) · 分镜草图
 
 ```text
 Take the sketch in LinkedIn URL and turn it into a short video.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -973,15 +805,11 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 机械兔骑车穿过霓虹夜城
 
-[← 画廊](gallery.md#film) · [@EarlyHareAI](https://x.com/EarlyHareAI/status/2131579335723360670) · [▶ 8 秒](https://motionvideo.xyz/videos/earlyhareai-e618ee) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/earlyhareai-e618ee.md)
-
-**社区收录**
+[←](README.md#film) · [@EarlyHareAI](https://x.com/EarlyHareAI/status/2131579335723360670) · [▶ 8 秒](https://motionvideo.xyz/videos/earlyhareai-e618ee) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/earlyhareai-e618ee.md)
 
 ```text
 做一段 9:16 竖屏的循环动画：一只银灰色的机械兔子，戴深灰色兜帽，耳朵上有发光的电路纹，骑着自行车穿过霓虹城市夜景。车轮要真的转，腿要真的蹬，耳朵随风摆动，背景向后滚动。用 HTML + SVG 实现，并导出成 MP4 视频。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -989,15 +817,11 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 三视图中的角色来到海边
 
-[← 画廊](gallery.md#film) · [@AI_tokusatsu](https://x.com/AI_tokusatsu/status/2131785553934983292) · [▶ 30 秒](https://motionvideo.xyz/videos/ai_tokusatsu-790b05) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ai_tokusatsu-790b05.md)
-
-**提示词原文**　角色三视图
+[←](README.md#film) · [@AI_tokusatsu](https://x.com/AI_tokusatsu/status/2131785553934983292) · [▶ 30 秒](https://motionvideo.xyz/videos/ai_tokusatsu-790b05) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ai_tokusatsu-790b05.md) · 角色三视图
 
 ```text
 この添付画像に忠実なキャラクターを作成し、動かせてみてください。浜辺のビーチを30秒程度の動画を作成してください。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1005,15 +829,11 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 羊群跑过日出的草原
 
-[← 画廊](gallery.md#film) · [@VolkersPlay](https://x.com/VolkersPlay/status/2131688187454214605) · [▶ 10 秒](https://motionvideo.xyz/videos/volkersplay-4998b2) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/volkersplay-4998b2.md)
-
-**提示词原文**　参考素材
+[←](README.md#film) · [@VolkersPlay](https://x.com/VolkersPlay/status/2131688187454214605) · [▶ 10 秒](https://motionvideo.xyz/videos/volkersplay-4998b2) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/volkersplay-4998b2.md) · 参考素材
 
 ```text
 添付の画像より、羊が草原を走りながら朝陽が昇っていくシーンの動画を生成して。 4K解像度で、長さは10秒。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1021,16 +841,12 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 把动画片头换成原创角色
 
-[← 画廊](gallery.md#film) · [@yaamao](https://x.com/yaamao/status/2131635410149556276) · [▶ 134 秒](https://motionvideo.xyz/videos/yaamao-084af8) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yaamao-084af8.md)
-
-**提示词原文**　自有角色与参考片
+[←](README.md#film) · [@yaamao](https://x.com/yaamao/status/2131635410149556276) · [▶ 2:14](https://motionvideo.xyz/videos/yaamao-084af8) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yaamao-084af8.md) · 自有角色与参考片
 
 ```text
 この動画のキャラだけ差し替えたMAD作ってみて
 キャラはGPTが生成してオリジナルにして
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1038,15 +854,11 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 彗星冲进大气层撞向地面
 
-[← 画廊](gallery.md#film) · [@cfenghub](https://x.com/cfenghub/status/2131925320290943045) · [▶ 30 秒](https://motionvideo.xyz/videos/cfenghub-7cc2d2) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cfenghub-7cc2d2.md)
-
-**社区收录**
+[←](README.md#film) · [@cfenghub](https://x.com/cfenghub/status/2131925320290943045) · [▶ 30 秒](https://motionvideo.xyz/videos/cfenghub-7cc2d2) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cfenghub-7cc2d2.md)
 
 ```text
 给我写一段30秒的彗星撞地球的短片，超现实写实风，参考彗星撞地球电影，要展示1/3彗星从地外冲进地球，2/3展示快速冲砸地面并爆炸的景象，必须是电影级4K画质。
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1054,15 +866,11 @@ Take the sketch in LinkedIn URL and turn it into a short video.
 
 ## 码头的猫和海鸥争抢芝麻面包圈
 
-[← 画廊](gallery.md#film) · [@cagkankantarci](https://x.com/cagkankantarci/status/2131891849627369685) · [▶ 作品](https://motionvideo.xyz/videos/cagkankantarci-b5ef91) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cagkankantarci-b5ef91.md)
-
-**社区收录**
+[←](README.md#film) · [@cagkankantarci](https://x.com/cagkankantarci/status/2131891849627369685) · [▶ 原片](https://motionvideo.xyz/videos/cagkankantarci-b5ef91) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cagkankantarci-b5ef91.md)
 
 ```text
 Vapur iskelesinde bir sokak kedisiyle bir martı tek simit için kapışıyor, sonu sürpriz olsun.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1070,9 +878,7 @@ Vapur iskelesinde bir sokak kedisiyle bir martı tek simit için kapışıyor, s
 
 ## 花精灵飞起来又坠下去
 
-[← 画廊](gallery.md#film) · [@zizVRC](https://x.com/zizVRC/status/2131589474031411490) · [▶ 作品](https://motionvideo.xyz/videos/zizvrc-6921c6) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zizvrc-6921c6.md)
-
-**社区收录**
+[←](README.md#film) · [@zizVRC](https://x.com/zizVRC/status/2131589474031411490) · [▶ 原片](https://motionvideo.xyz/videos/zizvrc-6921c6) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/zizvrc-6921c6.md)
 
 ```text
 花をちぎって投げたら、妖精になって踊り出す
@@ -1084,23 +890,17 @@ BGM付きで
 童謡的な物語的な感じで
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
 ---
 
 <a id="p-2131869200582947122"></a>
 
 ## 卡帕多奇亚日落时的剑客对峙
 
-[← 画廊](gallery.md#film) · [@cagkankantarci](https://x.com/cagkankantarci/status/2131869200582947122) · [▶ 作品](https://motionvideo.xyz/videos/cagkankantarci-856056) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cagkankantarci-856056.md)
-
-**社区收录**
+[←](README.md#film) · [@cagkankantarci](https://x.com/cagkankantarci/status/2131869200582947122) · [▶ 原片](https://motionvideo.xyz/videos/cagkankantarci-856056) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/cagkankantarci-856056.md)
 
 ```text
 Kapadokya'da gün batımında, peri bacalarının tepesinde iki kılıç ustası karşılaşıyor.
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1108,15 +908,11 @@ Kapadokya'da gün batımında, peri bacalarının tepesinde iki kılıç ustası
 
 ## 老虎奔跑时沿途四季变换
 
-[← 画廊](gallery.md#film) · [@atulahuja82](https://x.com/atulahuja82/status/2131963584217481527) · [▶ 作品](https://motionvideo.xyz/videos/atulahuja82-66f879) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/atulahuja82-66f879.md)
-
-**社区收录**
+[←](README.md#film) · [@atulahuja82](https://x.com/atulahuja82/status/2131963584217481527) · [▶ 原片](https://motionvideo.xyz/videos/atulahuja82-66f879) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/atulahuja82-66f879.md)
 
 ```text
 Make a tiger run towards the background with changing seasons and terrain
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1124,15 +920,11 @@ Make a tiger run towards the background with changing seasons and terrain
 
 ## 人类起源的电影预告
 
-[← 画廊](gallery.md#film) · [@Yobert88ace](https://x.com/Yobert88ace/status/2131698828067914010) · [▶ 60 秒](https://motionvideo.xyz/videos/yobert88ace-f4cfc0) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yobert88ace-f4cfc0.md)
-
-**提示词原文**
+[←](README.md#film) · [@Yobert88ace](https://x.com/Yobert88ace/status/2131698828067914010) · [▶ 1:00](https://motionvideo.xyz/videos/yobert88ace-f4cfc0) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yobert88ace-f4cfc0.md)
 
 ```text
 创建人类起源的宣传片，大片即视感
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1140,15 +932,11 @@ Make a tiger run towards the background with changing seasons and terrain
 
 ## 给美食拍一支 Netflix 预告片
 
-[← 画廊](gallery.md#film) · [@SecretSeoul](https://x.com/SecretSeoul/status/2131832288220721368) · [▶ 作品](https://motionvideo.xyz/videos/secretseoul-b3a620) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/secretseoul-b3a620.md)
-
-**社区收录**
+[←](README.md#film) · [@SecretSeoul](https://x.com/SecretSeoul/status/2131832288220721368) · [▶ 原片](https://motionvideo.xyz/videos/secretseoul-b3a620) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/secretseoul-b3a620.md)
 
 ```text
 Create a 1080p Netflix style movie trailer of any food you can think of
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1156,15 +944,11 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## 把一首古诗画成水墨动画
 
-[← 画廊](gallery.md#film) · [@codexnun](https://x.com/codexnun/status/2131634929490637062) · [▶ 作品](https://motionvideo.xyz/videos/codexnun-11a073) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/codexnun-11a073.md)
-
-**社区收录**
+[←](README.md#film) · [@codexnun](https://x.com/codexnun/status/2131634929490637062) · [▶ 原片](https://motionvideo.xyz/videos/codexnun-11a073) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/codexnun-11a073.md)
 
 ```text
 找一首适合水墨画风的古诗，并做出来中国水墨动画，全程不调用任何视频生成模型，从水墨画稿、物理动效、电影运镜，到配乐和音效，全部由你来完成
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1172,15 +956,11 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## 鹈鹕骑单车接连上演反转
 
-[← 画廊](gallery.md#film) · [@QQTeng](https://x.com/QQTeng/status/2131937470623428764) · [▶ 作品](https://motionvideo.xyz/videos/qqteng-f42d3f) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/qqteng-f42d3f.md)
-
-**社区收录**
+[←](README.md#film) · [@QQTeng](https://x.com/QQTeng/status/2131937470623428764) · [▶ 原片](https://motionvideo.xyz/videos/qqteng-f42d3f) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/qqteng-f42d3f.md)
 
 ```text
 制作一个动画，开头看起来就是传统的鹈鹕骑自行车测试，但后面要有多个让人惊艳赞叹的转折变化。所有功能都只用一个HTML文件实现
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1188,15 +968,11 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## 两位动画角色介绍 Astra
 
-[← 画廊](gallery.md#film) · [@negitorogatoooo](https://x.com/negitorogatoooo/status/2131790592191684979) · [▶ 作品](https://motionvideo.xyz/videos/negitorogatoooo-68e897) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/negitorogatoooo-68e897.md)
-
-**社区收录**　角色素材
+[←](README.md#film) · [@negitorogatoooo](https://x.com/negitorogatoooo/status/2131790592191684979) · [▶ 原片](https://motionvideo.xyz/videos/negitorogatoooo-68e897) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/negitorogatoooo-68e897.md) · 角色素材
 
 ```text
 6.3 Astra超高指定で二人のキャラシート読み込んで6.3 Astraを紹介する２Dアニメを作って。１分～２分くらいで。台本やらなんやかんやはよく分らんしめんどうだから全部任せる！あとは頼む！
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1204,15 +980,11 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## 飞船在流星中惊险脱身
 
-[← 画廊](gallery.md#film) · [@leoncha48266927](https://x.com/leoncha48266927/status/2131562878901854382) · [▶ 作品](https://motionvideo.xyz/videos/leoncha48266927-c88357) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leoncha48266927-c88357.md)
-
-**社区收录**
+[←](README.md#film) · [@leoncha48266927](https://x.com/leoncha48266927/status/2131562878901854382) · [▶ 原片](https://motionvideo.xyz/videos/leoncha48266927-c88357) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/leoncha48266927-c88357.md)
 
 ```text
 制作30秒的3D视频，全代码渲染，写实，电影级画质，表现一艘宇宙飞船在太空遭遇流星并化险为夷的场景
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1220,15 +992,11 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## 带对白气泡的奇幻动作漫画
 
-[← 画廊](gallery.md#film) · [@ai_teikoku](https://x.com/ai_teikoku/status/2131555385811341375) · [▶ 作品](https://motionvideo.xyz/videos/ai_teikoku-6dd424) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ai_teikoku-6dd424.md)
-
-**社区收录**
+[←](README.md#film) · [@ai_teikoku](https://x.com/ai_teikoku/status/2131555385811341375) · [▶ 原片](https://motionvideo.xyz/videos/ai_teikoku-6dd424) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/ai_teikoku-6dd424.md)
 
 ```text
 題材はお任せで、吹き出し付きのアクション多めのファンタジー漫画動画を作って
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1236,15 +1004,11 @@ Create a 1080p Netflix style movie trailer of any food you can think of
 
 ## Eggo的表情与动作练习
 
-[← 画廊](gallery.md#film) · [@johnlindquist](https://x.com/johnlindquist/status/2131478088290836577) · [▶ 作品](https://motionvideo.xyz/videos/johnlindquist-e0a5ea) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/johnlindquist-e0a5ea.md)
-
-**社区收录**　角色素材
+[←](README.md#film) · [@johnlindquist](https://x.com/johnlindquist/status/2131478088290836577) · [▶ 原片](https://motionvideo.xyz/videos/johnlindquist-e0a5ea) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/johnlindquist-e0a5ea.md) · 角色素材
 
 ```text
 Explore Eggo's animation and emotional range
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1252,15 +1016,11 @@ Explore Eggo's animation and emotional range
 
 ## 把《桃花源记》拍成三维短片
 
-[← 画廊](gallery.md#film) · [@yanyanwen541](https://x.com/yanyanwen541/status/2131899734227046412) · [▶ 作品](https://motionvideo.xyz/videos/yanyanwen541-9986c7) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yanyanwen541-9986c7.md)
-
-**社区收录**
+[←](README.md#film) · [@yanyanwen541](https://x.com/yanyanwen541/status/2131899734227046412) · [▶ 1:34](https://motionvideo.xyz/videos/yanyanwen541-9986c7) · [收录页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yanyanwen541-9986c7.md)
 
 ```text
 制作《桃花源记》3D 版视频
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1268,15 +1028,11 @@ Explore Eggo's animation and emotional range
 
 ## 抓娃娃机里竟然装着地球
 
-[← 画廊](gallery.md#film) · [@bonnieastra](https://x.com/bonnieastra/status/2131652775796977976) · [▶ 作品](https://motionvideo.xyz/videos/bonnieastra-030cae) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/bonnieastra-030cae.md)
-
-**社区收录**
+[←](README.md#film) · [@bonnieastra](https://x.com/bonnieastra/status/2131652775796977976) · [▶ 原片](https://motionvideo.xyz/videos/bonnieastra-030cae) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/bonnieastra-030cae.md)
 
 ```text
 给我一个带反转的科幻视频短片
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1284,15 +1040,11 @@ Explore Eggo's animation and emotional range
 
 ## 霍去病的戎马一生
 
-[← 画廊](gallery.md#film) · [@yongjunwang5](https://x.com/yongjunwang5/status/2131751361549340973) · [▶ 作品](https://motionvideo.xyz/videos/yongjunwang5-27a8af) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yongjunwang5-27a8af.md)
-
-**社区收录**
+[←](README.md#film) · [@yongjunwang5](https://x.com/yongjunwang5/status/2131751361549340973) · [▶ 原片](https://motionvideo.xyz/videos/yongjunwang5-27a8af) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/yongjunwang5-27a8af.md)
 
 ```text
 生成一个霍去病的生平视频
 ```
-
-[↑ 返回电影与叙事](gallery.md#film)
 
 ---
 
@@ -1300,16 +1052,10 @@ Explore Eggo's animation and emotional range
 
 ## 为角色拍一支出场短片
 
-[← 画廊](gallery.md#film) · [@Author_COTD](https://x.com/Author_COTD/status/2131710649449460142) · [▶ 作品](https://motionvideo.xyz/videos/author_cotd-389740) · [整理页](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/author_cotd-389740.md)
-
-**社区收录**　角色素材
+[←](README.md#film) · [@Author_COTD](https://x.com/Author_COTD/status/2131710649449460142) · [▶ 原片](https://motionvideo.xyz/videos/author_cotd-389740) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/author_cotd-389740.md) · 角色素材
 
 ```text
 このキャラのカッコいいショートムービーを作って。
 ```
 
-[↑ 返回电影与叙事](gallery.md#film)
-
----
-
-[回到画廊](gallery.md)
+[↑ 画廊](README.md)
