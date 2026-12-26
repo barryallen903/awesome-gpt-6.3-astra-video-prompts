@@ -13,7 +13,7 @@ X 和抖音清单以作品帖为单位。一个作品既有正文又有回复，
 | B 站 | [作品及教程](bilibili.md) | 按简介、章节、项目文档核对，未逐条观看成片 |
 | 抖音 | [公开作品清单](douyin.csv) | 只查看公开检索摘要中能确认的说明和作者回复 |
 
-Y 和 Z 提供了大量公开作品的初始线索。阅读原目录可分别查看 [yihui-dev 的项目说明与许可](https://github.com/yihui-dev/awesome-gpt-astra-6-3/blob/main/LICENSE) 和 [Jason Zhu 的筛选方式](https://github.com/zhuyansen/awesome-astra6-3-videos)。本库不镜像它们的图片、视频、整段原词或源码。
+Y 和 Z 提供了大量公开作品的初始线索。阅读原目录可分别查看 [yihui-dev 的项目说明与许可](https://github.com/yihui-dev/awesome-gpt-astra-6-3/blob/main/LICENSE) 和 [Jason Zhu 的筛选方式](https://github.com/zhuyansen/awesome-astra6-3-videos)。画廊只链接预览，不上传图片和视频。
 
 其他公开线索参考 S · [Sandbase](https://github.com/sandbase-lab/awesome-gpt-6-3-astra)、J · [JackChen](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) 与 V · [VibeClip](https://github.com/VibeClip/awesome-gpt-6-3-astra)。
 
@@ -37,4 +37,40 @@ Y 和 Z 提供了大量公开作品的初始线索。阅读原目录可分别查
 
 “作者直链”表示发布者直接在作品帖贴了文档地址。“项目选编”根据公开体验地址与仓库说明匹配。时间、费用和模型等表述来自原帖或项目说明。本目录没有逐条复测，也未把所有署名相似的账号视为同一人。
 
-平台可能要求登录，链接可能失效。作品、提示词和素材的使用条件请查看原作者说明。本目录只保存公开出处与编辑备注，不提供镜像下载。
+平台可能要求登录，链接可能失效。作品、提示词和素材的使用条件请查看原作者说明。标题和分类为编辑整理，代码块保留公开的提示词或其中标出的片段。
+
+## 首页与原词
+
+首页选了 123 组公开操作指令或片段，另有 12 个可替换主题的模板。相同的日落林道指令并列两条作品。作品、作者与回复从原帖和前述各目录交叉整理。保留原语言和原拼写，移除推文中的介绍、引号与推广。标注为作者整理、节选或建议的内容可能和成片输入有差别。
+
+[Sandbase 的预览](https://github.com/sandbase-lab/awesome-gpt-6-3-astra)与[指令索引](https://github.com/sandbase-lab/awesome-gpt-6-3-astra/blob/main/docs/prompts.md)、[VibeClip 的数据](https://github.com/VibeClip/awesome-gpt-6-3-astra/blob/main/data/cases.json)、[JackChen 的作品集](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender)、[熠辉的案例页](https://github.com/yihui-dev/awesome-gpt-astra-6-3)与原帖封面帮助定位作品。预览是外链，部分是动图，加载情况取决于来源。界面布局参考熠辉的 [Gemini](https://github.com/yihui-dev/awesome-gemini4-argon-videos) 与 [Opus](https://github.com/yihui-dev/awesome-opus5-5-videos) 画廊。
+
+文字、视频和预览的权利归各自作者。原作者如需调整署名、移除条目或更新链接，请[在此留言](https://github.com/barryallen903/awesome-gpt-6-3-astra-video-prompts/issues)。复制前请检查提示词中涉及的文件、工具和耗时，按自己的环境替换。
+
+<a id="anstap"></a>
+
+## 风格模板授权
+
+[anstapnever 的 12 个模板](https://github.com/anstapnever/astra-animation-styles/tree/815b85d62d90cc4f3bf617523820155df844d5fe)采用 MIT 许可，模板文字按原样保留。以下许可适用于该组模板。
+
+MIT License
+
+Copyright (c) 2026 anstap
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
