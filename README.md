@@ -1,6 +1,6 @@
-# Awesome GPT-6.3 Astra Video Prompts
+<a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/"><img src="./cover.svg" width="100%" alt="GPT-6.3 Astra · 视频提示词 · 点击进入画廊，预览并复制 · Open gallery"></a>
 
-[**一键复制提示词 ↗**](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　336 组提示词 · 点封面看原文
+336 组提示词　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　·　[English ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?lang=en)
 
 [精选](#picks) · [故事短片](#film) · [三维场景](#world) · [城市与车拍](#cities) · [自然与运镜](#camera) · [广告与界面](#brand) · [手绘与动效](#motion) · [科普与剪辑](#edit) · [音乐与节奏](#music) · [风格模板](#style)
 
