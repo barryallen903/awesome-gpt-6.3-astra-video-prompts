@@ -547,7 +547,7 @@ Make every decision serve that moment.
 
 ## 八十年代的地铁车厢
 
-[←](README.md#picks) · [@semichenkko](https://x.com/semichenkko/status/2134801075806830611) · [原词](https://x.com/semichenkko/status/2134801503160345040)
+[←](README.md#picks) · [@semichenkko](https://x.com/semichenkko/status/2134801075806830611) · [原词](https://x.com/semichenkko/status/2134801503160345040) · Blender Python
 
 ```text
 Act as a senior environment artist, cinematographer and Blender technical director specializing in photorealistic real-time environments.

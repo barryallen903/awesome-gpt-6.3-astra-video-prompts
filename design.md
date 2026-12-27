@@ -127,9 +127,9 @@ Execute the entire production autonomously and deliver the finished MP4. Do not 
 
 <a id="p-2131481879480340545"></a>
 
-## 十二万颗粒子画出的雨夜
+## 雨夜骑车的鹈鹕
 
-[←](README.md#picks) · [@Densitylucky](https://x.com/Densitylucky/status/2131481879480340545) · [▶ 25 秒](https://motionvideo.xyz/videos/densitylucky-173c3f) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-173c3f.md)
+[←](README.md#picks) · [@Densitylucky](https://x.com/Densitylucky/status/2131481879480340545) · [▶ 25 秒](https://motionvideo.xyz/videos/densitylucky-173c3f) · [社区整理](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design/blob/main/prompts/densitylucky-173c3f.md) · WebGPU 浏览器
 
 ```text
 请生成一个独立的单文件 HTML 3D 视觉奇观：《流体光影 · WebGPU 12 万粒子雨夜鹈鹕骑行（WebGPU Pelican）》。
