@@ -133,7 +133,7 @@ html[lang=en] nav{gap:18px}
 </head>
 <body>
 <header>
-<details id="collections"><summary><h1><svg viewBox="0 0 34 30" fill="currentColor" aria-hidden="true"><path d="M0 5h6v20H0zM11 2l23 13-23 13z"/></svg>GPT-6.3 Astra <small>视频提示词</small><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></h1></summary><div id="menuList"><span class="here" aria-current="page">GPT-6.3 Astra<small>354</small></span><a href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/">Kling 4.5<small>252</small></a><a href="https://barryallen903.github.io/awesome-astra-video-workflows/">Astra × Video<small>13</small></a></div></details>
+<details id="collections"><summary><h1><svg viewBox="0 0 34 30" fill="currentColor" aria-hidden="true"><path d="M0 5h6v20H0zM11 2l23 13-23 13z"/></svg>GPT-6.3 Astra <small>视频提示词</small><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></h1></summary><div id="menuList"><span class="here" aria-current="page">GPT-6.3 Astra<small>354</small></span><a href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/">Kling 4.5<small>260</small></a><a href="https://barryallen903.github.io/awesome-astra-video-workflows/">Astra × Video<small>13</small></a><a href="https://barryallen903.github.io/awesome-magi-2-video-prompts/">MAGI-2<small>36</small></a></div></details>
 <span id="count" class="count">354</span>
 <label class="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input aria-label="搜索画面、作者或提示词" type="search" placeholder="搜画面、作者、原词" autocomplete="off" maxlength="100"></label>
 <button id="lang" type="button" aria-label="Switch to English" translate="no">EN</button>
@@ -182,7 +182,7 @@ const picker=$('#collections');
 function connectGalleries(){
  picker.querySelector('summary').title=tr('切换画廊');
  for(const a of picker.querySelectorAll('a')){
-  const h=new URL(a.href);if(en)h.searchParams.set('lang','en');else h.searchParams.delete('lang');a.href=h.href
+  const h=new URL(a.href);if(en&&!h.pathname.includes('awesome-magi-2-video-prompts'))h.searchParams.set('lang','en');else h.searchParams.delete('lang');a.href=h.href
  }
 }
 document.addEventListener('click',e=>{if(picker.open&&!picker.contains(e.target))picker.open=false});

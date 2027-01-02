@@ -712,11 +712,12 @@
 
 [回目录 ↑](#catalog)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　·　[来源与署名](sources.md)　·　[补充提示词](https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts/issues)
 
-## 另外两个提示词库
+## 更多提示词
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-kling-4-5-preview-video-prompts/main/p/social.jpg" alt="可灵 4.5 · 动作与运镜" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><b>可灵 4.5 · 动作与运镜</b></a><br><sub>243 组作品 · 9 组官方示例</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-astra-video-workflows/main/p/social.jpg" alt="Astra × Video · 联动与观察" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme"><b>Astra × Video · 联动与观察</b></a><br><sub>6 组短片 · 7 项看视频练习</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-kling-4-5-preview-video-prompts/main/p/social.jpg" alt="可灵 4.5 · 动作与运镜" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><b>可灵 4.5 · 动作与运镜</b></a><br><sub>251 组作品 · 9 组官方示例</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-astra-video-workflows/main/p/social.jpg" alt="Astra × Video · 视频联动" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme"><b>Astra × Video · 视频联动</b></a><br><sub>6 组短片 · 7 个看视频的玩法</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/barryallen903/awesome-magi-2-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-magi-2-video-prompts/main/gallery.svg" alt="MAGI-2 · 电影短片" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-magi-2-video-prompts#readme"><b>MAGI-2 · 电影短片</b></a><br><sub>36 条中文提示词</sub></td>
 </tr>
 </table>
