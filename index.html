@@ -122,7 +122,13 @@ html[lang=en] nav{gap:18px}
  @media(max-width:360px){footer{font-size:12px}#lang,header .gh{min-height:34px}}
  #tail:has(+ #wall){padding:14px 8px;margin:-10px 0 18px;border:1px solid var(--edge);border-radius:8px;color:var(--text)}
  #tail .again{min-height:42px;padding:8px 13px}
- </style>
+ /* Keep the whole setup visible on narrow cards. */
+.info .by{white-space:normal;overflow-wrap:anywhere;overflow:visible;line-height:1.5}
+.info .by span{display:inline-block;max-width:100%;white-space:normal;vertical-align:top}
+.info .by .setup-hint{display:block;color:#bfc9bb;font-size:12.5px}
+.info .by .setup-hint:before{content:none}
+.info .by .setup-hint:only-child{margin-top:1px}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/","name":"GPT-6.3 Astra 视频提示词 · 336 组短片、运镜与动效","description":"飞船挡住太阳，北京在百年后重回荒野。预览作品，复制原词。336 GPT-6.3 Astra video prompts.","inLanguage":["zh-CN","en"],"image":"https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/social.jpg","hasPart":[{"@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/explore.html","name":"作品目录"},{"@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/en.html","inLanguage":"en","name":"How to shoot starships, miniature towns, and espresso"}]}</script>
 </head>
 <body>
@@ -201,9 +207,72 @@ function notice(str){
  const el=$('#toast');(dlg.open?dlg:document.body).append(el);el.textContent=str;clearTimeout(toastUntil);
  toastUntil=setTimeout(()=>{el.textContent=''},1650);
 }
+const prepByPage={
+ "eclipse": [
+  "用代码做画面和立体声",
+  "Code for visuals and stereo sound"
+ ],
+ "beijing": [
+  "Blender 建模，多轮试渲",
+  "Blender and multiple test renders"
+ ],
+ "tiny-cove": [
+  "Three.js 生成模型和纹理",
+  "Models and textures in Three.js"
+ ],
+ "espresso": [
+  "Three.js 网页动画",
+  "Three.js web animation"
+ ],
+ "keeper": [
+  "Blender、Python 和 FFmpeg",
+  "Blender, Python and FFmpeg"
+ ],
+ "nantianmen": [
+  "三维建模，可用 Blender",
+  "3D modeling, Blender optional"
+ ],
+ "stained-glass": [
+  "要填项目路径，导出需显卡",
+  "Project path and a GPU for export"
+ ],
+ "subway": [
+  "Blender 脚本建模",
+  "Model with Blender Python"
+ ],
+ "rain": [
+  "需 WebGPU 浏览器",
+  "Browser with WebGPU support"
+ ],
+ "ink-dragon": [
+  "用代码画龙和模拟水墨",
+  "Procedural dragon and ink simulation"
+ ],
+ "alpine-sunset": [
+  "自制绘画工具，逐笔作画",
+  "Custom stroke-by-stroke painting tool"
+ ],
+ "cat": [
+  "自备猫咪照片",
+  "Supply your cat photos"
+ ],
+ "flight": [
+  "制作可操作的三维网页游戏",
+  "Interactive 3D browser game"
+ ],
+ "leviathan": [
+  "巨怪出水的分镜描述",
+  "Sea monster shot plan"
+ ],
+ "machine": [
+  "纯代码建模，不用 Blender",
+  "Code only, no Blender"
+ ]
+};
+function prepFor(c){return prepByPage[c.page]?.[en?1:0]||''}
 function indexCards(list){
  for(const c of list){
-  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(c.parts||[])].join(' '));
+  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(prepByPage[c.page]||[]),...(c.parts||[])].join(' '));
   if(c.inline){wordRows.set(c.id,c.inline);delete c.inline}
  }
 }
@@ -558,8 +627,13 @@ function card(c,i){
  }
  const info=draw('div','info'),label=draw('div','label'),by=draw('div','by');
  if(c.post)by.append(link('@'+c.by,c.post));else by.append(document.createTextNode(tr(c.kind)));
- if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
- label.append(buttonFor(c,'name',title(c)),by);info.append(label,copyBtn(c));article.append(info);
+ const prepared=prepFor(c);
+ if(prepared){
+  const hint=draw('span','setup-hint',prepared);hint.id='setup-'+c.id;by.append(hint)
+ }else if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
+ label.append(buttonFor(c,'name',title(c)),by);const copy=copyBtn(c);
+ if(prepared)copy.setAttribute('aria-describedby','setup-'+c.id);
+ info.append(label,copy);article.append(info);
  if(!c.img)article.append(draw('p','',wordRows.get(c.id)?.[0]||''));
  return article
 }
@@ -598,10 +672,14 @@ async function detail(c,from){
  meta.replaceChildren();
  if(c.post)add(link('@'+c.by,c.post));
  if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
- if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need)add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need&&(!prepFor(c)||c.frameSource))add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
  const first=draw('pre'),custom=c.slot?()=>first.textContent||wordRows.get(c.id)?.[0]||words(c).then(v=>v[0]):null;
  $('#tools').replaceChildren(shareBtn(c),copyBtn(c,0,custom));main.replaceChildren();
  const sample=c.img?makeSample(c):null;
+ if(prepFor(c)){
+  const prep=draw('span','setup-hint',prepFor(c));prep.id='reader-setup';add(prep);
+  $('#tools .copy')?.setAttribute('aria-describedby',prep.id)
+ }
  if(c.note)main.append(draw('p','input-note',tr(c.note)));
  if(c.parts?.length&&c.first)main.append(draw('p','input-note',tr(c.first)));
  const busy=draw('p','input-note',tr('载入原词…'));busy.setAttribute('role','status');main.append(busy);
