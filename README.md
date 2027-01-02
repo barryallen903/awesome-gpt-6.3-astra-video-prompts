@@ -1,14 +1,55 @@
 <a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/"><img src="./cover.svg" width="100%" alt="GPT-6.3 Astra · 视频提示词 · 点击进入画廊，预览并复制 · Open gallery"></a>
 
-336 组提示词　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　·　[English gallery ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?lang=en)　·　[English shot guide](p/README.md)
+354 组提示词　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　·　[English gallery ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?lang=en)　·　[English shot guide](p/README.md)
 
 [巨舰遮日](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/eclipse.html)　·　[百年后的北京](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/beijing.html)　·　[猫咪照片动画](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/cat.html)
 
 <a id="catalog"></a>
 
-[精选](#picks) · [故事短片](#film) · [三维场景](#world) · [城市与车拍](#cities) · [自然与运镜](#camera) · [广告与界面](#brand) · [手绘与动效](#motion) · [科普与剪辑](#edit) · [音乐与节奏](#music) · [风格模板](#style)
+[3D 建模](#models) · [精选](#picks) · [故事短片](#film) · [三维场景](#world) · [城市与车拍](#cities) · [自然与运镜](#camera) · [广告与界面](#brand) · [手绘与动效](#motion) · [科普与剪辑](#edit) · [音乐与节奏](#music) · [风格模板](#style)
 
-点封面看预览、复制提示词，点标题在 GitHub 读全文。
+点封面看演示，点标题读提示词。
+
+<a id="models"></a>
+
+## 3D 建模 · 18
+
+[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models)　·　[回目录 ↑](#catalog)
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#v12-720"><img src="https://media.liaocaoxuezhe.com/gpt-6.3-astra/2026-12-13/v12-engine-cutaway/round1/v12-engine-cutaway_r1_chat_20mb.poster.webp" alt="剖开 V12，看十二缸轮流点火" width="100%"></a><br><a href="prompts/v12-720.md"><b>剖开 V12，看十二缸轮流点火</b></a><br><sub><a href="https://www.liaocaoxuezhe.com/showcase/v12-engine-cutaway-gpt-6-3-astra/">@潦草学者</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#ink-orbit"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/inside-ballpoint-pen-tip-explainer.jpg" alt="钻进圆珠笔，看墨水怎么滚出来" width="100%"></a><br><a href="prompts/ink-orbit.md"><b>钻进圆珠笔，看墨水怎么滚出来</b></a><br><sub><a href="https://x.com/xiaoyuboi/status/2131655290156417501">@xiaoyuboi</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#drydock-walker"><img src="https://raw.githubusercontent.com/Riyoway/astra-6.3-threejs-modeling-test/main/render/pilot.png" alt="船坞里的八米步行机" width="100%"></a><br><a href="prompts/drydock-walker.md"><b>船坞里的八米步行机</b></a><br><sub><a href="https://x.com/riyoway/status/2131812931507827166">@riyoway</a> · 中文复刻</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#watch-one-tick"><img src="https://media.liaocaoxuezhe.com/gpt-6.3-astra/2026-12-12/mechanical-watch-exploded/round1/mechanical-watch-exploded_r1_notion.poster.webp" alt="拆开机械表，看一秒怎么走" width="100%"></a><br><a href="prompts/watch-one-tick.md"><b>拆开机械表，看一秒怎么走</b></a><br><sub><a href="https://www.liaocaoxuezhe.com/showcase/mechanical-watch-exploded-gpt-6-3-astra/">@潦草学者</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#steam-quarter"><img src="https://media.liaocaoxuezhe.com/gpt-6.3-astra/2026-12-13/steam-locomotive-dusk/round1/steam-locomotive-dusk_r1_chat_20mb.poster.webp" alt="贴着蒸汽机车的连杆追火车" width="100%"></a><br><a href="prompts/steam-quarter.md"><b>贴着蒸汽机车的连杆追火车</b></a><br><sub><a href="https://www.liaocaoxuezhe.com/showcase/steam-locomotive-dusk-gpt-6-3-astra/">@潦草学者</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#grand-action"><img src="https://raw.githubusercontent.com/o-zhu/open_grand/main/src/open-grand.jpg" alt="按下琴键，钻进三角钢琴" width="100%"></a><br><a href="prompts/grand-action.md"><b>按下琴键，钻进三角钢琴</b></a><br><sub><a href="https://www.reddit.com/comments/1yn491h/">@o-zhu</a> · 中文复刻</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#thread-tide"><img src="https://shuaibird.com/projects/tuft-luck/og.jpg" alt="把一张照片织成地毯" width="100%"></a><br><a href="prompts/thread-tide.md"><b>把一张照片织成地毯</b></a><br><sub><a href="https://x.com/shuaibirdH/status/2131759916520284282">@shuaibirdH</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#floppy-night"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/usable-1995-computer-3d.jpg" alt="回到 1995 年，开一台老电脑" width="100%"></a><br><a href="prompts/floppy-night.md"><b>回到 1995 年，开一台老电脑</b></a><br><sub><a href="https://x.com/stevibe/status/2132082103840133228">@stevibe</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#docking-three-hooks"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/space-station-docking-4k-one-shot.jpg" alt="空间站还在转，飞船怎么对接？" width="100%"></a><br><a href="prompts/docking-three-hooks.md"><b>空间站还在转，飞船怎么对接？</b></a><br><sub><a href="https://x.com/pinganai/status/2132983796094116139">@pinganai</a> · 中文复刻</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#basilica-keystone"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/sagrada-familia-construction-timelapse.jpg" alt="圣家堂的石柱长成一片森林" width="100%"></a><br><a href="prompts/basilica-keystone.md"><b>圣家堂的石柱长成一片森林</b></a><br><sub><a href="https://x.com/krishnerkar/status/2131877531280347304">@krishnerkar</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#sideways-laundromat"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/sideways-gravity-disaster-film.jpg" alt="重力突然转了 90 度" width="100%"></a><br><a href="prompts/sideways-laundromat.md"><b>重力突然转了 90 度</b></a><br><sub><a href="https://x.com/Densitylucky/status/2133573191788282332">@Densitylucky</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#peacock-spider-fan"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/peacock-spider-courtship-dance-blender.jpg" alt="五毫米的孔雀蜘蛛开屏了" width="100%"></a><br><a href="prompts/peacock-spider-fan.md"><b>五毫米的孔雀蜘蛛开屏了</b></a><br><sub><a href="https://x.com/StanleyBuilds97/status/2131781204802523364">@StanleyBuilds97</a> · 中文复刻</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#feed-spring-test"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/most-complex-machine-gears.jpg" alt="钢丝绕到第八圈，切刀落下" width="100%"></a><br><a href="prompts/feed-spring-test.md"><b>钢丝绕到第八圈，切刀落下</b></a><br><sub><a href="https://x.com/lucian__03/status/2132117497143050627">@lucian__03</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#trigger-tension"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/ps5-controller-model.jpg" alt="捏住手柄扳机，能看见弹簧收紧" width="100%"></a><br><a href="prompts/trigger-tension.md"><b>捏住手柄扳机，能看见弹簧收紧</b></a><br><sub><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">@JaydenDavisNC</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#brass-water-counter"><img src="https://agentplugins.pro/gallery-media/gpt-6-3-astra/brass-and-glass-water-machine.jpg" alt="一滴水拨动十二只玻璃杯" width="100%"></a><br><a href="prompts/brass-water-counter.md"><b>一滴水拨动十二只玻璃杯</b></a><br><sub><a href="https://x.com/ivanainai/status/2131527191854751965">@ivanainai</a> · 中文复刻</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#six-ball-corner"><img src="https://raw.githubusercontent.com/frank-zy-dou/awesome-ai-3d-modeling-robotics/main/assets/images/s116-astra63-car-joint.jpg" alt="汽车拐弯时，六颗钢珠怎么传力？" width="100%"></a><br><a href="prompts/six-ball-corner.md"><b>汽车拐弯时，六颗钢珠怎么传力？</b></a><br><sub><a href="https://x.com/atareh/status/2132229301802295714">@atareh</a> · 中文复刻</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#black-sand-lighthouse"><img src="https://raw.githubusercontent.com/Phosphenq/volcanic-lighthouse-3d/4dd5033d3b8f142e40019404db6e49013d566881/docs/after_bluehour.webp" alt="黑沙滩上，灯塔扫过风暴" width="100%"></a><br><a href="prompts/black-sand-lighthouse.md"><b>黑沙滩上，灯塔扫过风暴</b></a><br><sub><a href="https://github.com/Phosphenq/volcanic-lighthouse-3d">@Phosphenq</a> · 作者场景词</sub></td>
+<td width="33%" valign="top"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=models#acrylic-comb"><img src="https://media.liaocaoxuezhe.com/gpt-6.3-astra/2026-12-13/acrylic-blender/round1/acrylic-blender_r1_chat_20mb.poster.webp" alt="透明展柜的每一块板都能拆开" width="100%"></a><br><a href="prompts/acrylic-comb.md"><b>透明展柜的每一块板都能拆开</b></a><br><sub><a href="https://www.liaocaoxuezhe.com/showcase/acrylic-blender-gpt-6-3-astra/">@潦草学者</a> · 中文复刻</sub></td>
+</tr>
+</table>
+
+<sub>演示归原作者。标「中文复刻」的提示词是照着画面写的。</sub>
 
 <a id="picks"></a>
 
@@ -675,7 +716,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-kling-4-5-preview-video-prompts/main/p/social.jpg" alt="可灵 4.5 · 动作与运镜" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><b>可灵 4.5 · 动作与运镜</b></a><br><sub>221 组作品 · 9 组官方示例</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-kling-4-5-preview-video-prompts/main/p/social.jpg" alt="可灵 4.5 · 动作与运镜" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme"><b>可灵 4.5 · 动作与运镜</b></a><br><sub>243 组作品 · 9 组官方示例</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme"><img src="https://raw.githubusercontent.com/barryallen903/awesome-astra-video-workflows/main/p/social.jpg" alt="Astra × Video · 联动与观察" width="100%"></a><br><a href="https://github.com/barryallen903/awesome-astra-video-workflows#readme"><b>Astra × Video · 联动与观察</b></a><br><sub>6 组短片 · 7 项看视频练习</sub></td>
 </tr>
 </table>
