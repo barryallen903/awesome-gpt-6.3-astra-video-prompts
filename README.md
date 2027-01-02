@@ -1,6 +1,8 @@
 <a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/"><img src="./cover.svg" width="100%" alt="GPT-6.3 Astra · 视频提示词 · 点击进入画廊，预览并复制 · Open gallery"></a>
 
-336 组提示词　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　·　[English ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?lang=en)
+336 组提示词　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/)　·　[English gallery ↗](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?lang=en)　·　[English shot guide](p/README.md)
+
+[巨舰遮日](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/eclipse.html)　·　[百年后的北京](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/beijing.html)　·　[猫咪照片动画](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/p/cat.html)
 
 [精选](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=picks) · [故事短片](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=film) · [三维场景](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=world) · [城市与车拍](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=cities) · [自然与运镜](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=camera) · [广告与界面](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=brand) · [手绘与动效](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=motion) · [科普与剪辑](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=edit) · [音乐与节奏](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=music) · [风格模板](https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/?group=style)
 
@@ -474,3 +476,5 @@
 <li><a href="styles.md#p-style-20">掌机像素动画</a>　<sub><a href="https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md">@anstapnever</a> · <a href="https://github.com/anstapnever/astra-animation-styles/blob/main/prompts/11-game-boy.md">模板</a></sub></li>
 </ul>
 </details>
+
+[可灵动作与运镜](https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme)　·　[视频联动与观察](https://github.com/barryallen903/awesome-astra-video-workflows#readme)
